@@ -1,0 +1,581 @@
+{
+  "project": "Explainable AI-Based Network Intrusion Detection System (XAI-NIDS)",
+  "experiment": "Phase 1 \u2014 Prompt 03: Paired Statistical Performance Validation and Robustness Analysis",
+  "timestamp_utc": "2026-11-13T14:10:00Z",
+  "execution_mode": "CONTROLLED EVALUATION ONLY (Read-Only, Frozen Models)",
+  "artifacts_verified": {
+    "decision_tree_model": {
+      "path": "models/decision_tree.joblib",
+      "sha256": "af8fab2fa6b4f0384627ad6a9d7d9232e0607153f92fd2f537765fb013240cc5",
+      "hyperparameters": {
+        "criterion": "gini",
+        "max_depth": 20,
+        "min_samples_split": 10,
+        "min_samples_leaf": 5,
+        "class_weight": "balanced",
+        "random_state": 42
+      }
+    },
+    "random_forest_model": {
+      "path": "models/random_forest.joblib",
+      "sha256": "130d38413c4627606470e419079d343f12a7942292c637490bc1518e5490158a",
+      "hyperparameters": {
+        "n_estimators": 30,
+        "max_depth": 15,
+        "max_features": "sqrt",
+        "min_samples_split": 10,
+        "min_samples_leaf": 5,
+        "class_weight": "balanced",
+        "random_state": 42
+      }
+    },
+    "preprocessor": {
+      "path": "models/preprocessor.joblib",
+      "sha256": "e92c14deb718c28e2a87df91d36d672696a7a42271df4e486e7e842702a04408",
+      "num_features": 76
+    },
+    "test_features": {
+      "path": "dataset/processed/test_features.parquet",
+      "sha256": "012ee4aad1ddd1bbaa4ca2f10776c52985e091bca6b0da7cefc953a000d7e09f",
+      "shape": [
+        386379,
+        76
+      ]
+    },
+    "test_labels": {
+      "path": "dataset/processed/test_labels.parquet",
+      "sha256": "e360ad111fcf9c980eb4a67180f7ebd6c9667900c481e38b5d8d1415af94f191",
+      "shape": [
+        386379,
+        1
+      ]
+    }
+  },
+  "full_test_evaluation": {
+    "sample_count": 386379,
+    "class_support": {
+      "Normal": 340965,
+      "Port Scan": 23840,
+      "DDoS": 19204,
+      "Brute Force": 2075,
+      "Botnet": 295
+    },
+    "decision_tree": {
+      "accuracy": 0.9986489948987911,
+      "macro_precision": 0.9124211116646549,
+      "macro_recall": 0.9867909304193568,
+      "macro_f1": 0.943335571531448,
+      "weighted_f1": 0.9987010427848679,
+      "balanced_accuracy": 0.9867909304193568,
+      "normal_false_positive_rate": 0.001416567697564266,
+      "normal_false_alarm_count": 483,
+      "confusion_matrix": [
+        [
+          340482,
+          171,
+          21,
+          128,
+          163
+        ],
+        [
+          4,
+          23834,
+          0,
+          2,
+          0
+        ],
+        [
+          9,
+          0,
+          19195,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          2069,
+          0
+        ],
+        [
+          18,
+          0,
+          0,
+          0,
+          277
+        ]
+      ],
+      "per_class": {
+        "Normal": {
+          "precision": 0.9998913423333206,
+          "recall": 0.9985834323024358,
+          "f1": 0.9992369628795551,
+          "support": 340965
+        },
+        "Port Scan": {
+          "precision": 0.9928764840658197,
+          "recall": 0.999748322147651,
+          "f1": 0.9963009091879786,
+          "support": 23840
+        },
+        "DDoS": {
+          "precision": 0.9989071606994172,
+          "recall": 0.9995313476359092,
+          "f1": 0.9992191566895627,
+          "support": 19204
+        },
+        "Brute Force": {
+          "precision": 0.940882219190541,
+          "recall": 0.9971084337349397,
+          "f1": 0.9681796911558259,
+          "support": 2075
+        },
+        "Botnet": {
+          "precision": 0.6295454545454545,
+          "recall": 0.9389830508474576,
+          "f1": 0.7537414965986395,
+          "support": 295
+        }
+      }
+    },
+    "random_forest": {
+      "accuracy": 0.989036671247661,
+      "macro_precision": 0.7758838562795325,
+      "macro_recall": 0.993300588665089,
+      "macro_f1": 0.8050415746710045,
+      "weighted_f1": 0.9929759881829631,
+      "balanced_accuracy": 0.993300588665089,
+      "normal_false_positive_rate": 0.012338509817723227,
+      "normal_false_alarm_count": 4207,
+      "confusion_matrix": [
+        [
+          336758,
+          171,
+          39,
+          476,
+          3521
+        ],
+        [
+          4,
+          23835,
+          0,
+          1,
+          0
+        ],
+        [
+          11,
+          0,
+          19192,
+          0,
+          1
+        ],
+        [
+          7,
+          0,
+          0,
+          2068,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0,
+          290
+        ]
+      ],
+      "per_class": {
+        "Normal": {
+          "precision": 0.999922799412088,
+          "recall": 0.9876614901822768,
+          "f1": 0.9937541487843606,
+          "support": 340965
+        },
+        "Port Scan": {
+          "precision": 0.9928767808047988,
+          "recall": 0.9997902684563758,
+          "f1": 0.9963215286595912,
+          "support": 23840
+        },
+        "DDoS": {
+          "precision": 0.997972024335708,
+          "recall": 0.9993751299951475,
+          "f1": 0.9986730872886737,
+          "support": 19204
+        },
+        "Brute Force": {
+          "precision": 0.812573673870334,
+          "recall": 0.9966265060240964,
+          "f1": 0.8952380952380953,
+          "support": 2075
+        },
+        "Botnet": {
+          "precision": 0.07607555089192025,
+          "recall": 0.9830508474576272,
+          "f1": 0.14122230338446554,
+          "support": 295
+        }
+      }
+    },
+    "reconciliation_notes": {
+      "decision_tree": "Reconciles 100.0% with historical reports (accuracy 99.865%, macro F1 94.33%).",
+      "random_forest": "Reconciles 100.0% with historical reports (accuracy 98.904%, macro F1 80.50%)."
+    }
+  },
+  "paired_significance_testing_full_test": {
+    "mcnemar_test": {
+      "n11_both_correct": 381984,
+      "n10_dt_correct_rf_incorrect": 3873,
+      "n01_rf_correct_dt_incorrect": 159,
+      "n00_both_incorrect": 363,
+      "discordant_pairs": 4032,
+      "mcnemar_statistic_corrected": 3419.2383,
+      "mcnemar_statistic_uncorrected": 3421.0804,
+      "p_value_chi2": 0.0,
+      "p_value_exact_binomial": 0.0,
+      "alpha": 0.05,
+      "significance_verdict": "Statistically significant (p < 1e-300). Decision Tree outperforms Random Forest on paired test samples."
+    },
+    "stratified_bootstrap_ci_95": {
+      "dt_accuracy": {
+        "mean": 0.9986492782992864,
+        "std_err": 5.9081799969476044e-05,
+        "ci_lower": 0.9985351170741681,
+        "ci_upper": 0.9987654608557919
+      },
+      "rf_accuracy": {
+        "mean": 0.9890450115042485,
+        "std_err": 0.00016688165988845341,
+        "ci_lower": 0.9887131547004366,
+        "ci_upper": 0.9893783047215299
+      },
+      "paired_diff_accuracy": {
+        "mean": 0.009604266795038034,
+        "std_err": 0.00016183987914417323,
+        "ci_lower": 0.009283630839150181,
+        "ci_upper": 0.009935969604973362
+      },
+      "dt_macro_f1": {
+        "mean": 0.9434159593712202,
+        "std_err": 0.0029987231899130076,
+        "ci_lower": 0.9375639267425128,
+        "ci_upper": 0.9492929760764421
+      },
+      "rf_macro_f1": {
+        "mean": 0.8050864887435487,
+        "std_err": 0.0009920080568526838,
+        "ci_lower": 0.8031877571896195,
+        "ci_upper": 0.8070058735578736
+      },
+      "paired_diff_macro_f1": {
+        "mean": 0.13832947062767154,
+        "std_err": 0.0030519747351066286,
+        "ci_lower": 0.13244635030738192,
+        "ci_upper": 0.14436571033959297
+      }
+    },
+    "group_bootstrap_ci_95": {
+      "dt_accuracy": {
+        "mean": 0.9986489785178676,
+        "std_err": 9.128693869024257e-05,
+        "ci_lower": 0.9984626986531447,
+        "ci_upper": 0.9988127252197225
+      },
+      "rf_accuracy": {
+        "mean": 0.9890353577899398,
+        "std_err": 0.0002698313208014469,
+        "ci_lower": 0.9884878914763341,
+        "ci_upper": 0.9895418331389736
+      },
+      "paired_diff_accuracy": {
+        "mean": 0.009613620727927819,
+        "std_err": 0.0002621179994205317,
+        "ci_lower": 0.009123186064576318,
+        "ci_upper": 0.010154638770537525
+      },
+      "dt_macro_f1": {
+        "mean": 0.9433552981101077,
+        "std_err": 0.003755703687064361,
+        "ci_lower": 0.9353302551238957,
+        "ci_upper": 0.9501502949230759
+      },
+      "rf_macro_f1": {
+        "mean": 0.8050399408302392,
+        "std_err": 0.002978446290022244,
+        "ci_lower": 0.799122292829828,
+        "ci_upper": 0.8105207228836813
+      },
+      "paired_diff_macro_f1": {
+        "mean": 0.1383153572798684,
+        "std_err": 0.0037444950456806333,
+        "ci_lower": 0.1313752691590431,
+        "ci_upper": 0.14596094269483256
+      }
+    }
+  },
+  "non_overlapping_subset_evaluation": {
+    "full_test_records": 386379,
+    "overlapping_with_train_records": 89086,
+    "non_overlapping_records": 297293,
+    "class_support": {
+      "Normal": 276327,
+      "DDoS": 19199,
+      "Brute Force": 1286,
+      "Port Scan": 270,
+      "Botnet": 211
+    },
+    "duplicate_exclusion_by_class": {
+      "Normal": {
+        "full_support": 340965,
+        "subset_support": 276327,
+        "excluded_duplicates": 64638,
+        "pct_excluded": 18.9574
+      },
+      "Port Scan": {
+        "full_support": 23840,
+        "subset_support": 270,
+        "excluded_duplicates": 23570,
+        "pct_excluded": 98.8674
+      },
+      "DDoS": {
+        "full_support": 19204,
+        "subset_support": 19199,
+        "excluded_duplicates": 5,
+        "pct_excluded": 0.026
+      },
+      "Brute Force": {
+        "full_support": 2075,
+        "subset_support": 1286,
+        "excluded_duplicates": 789,
+        "pct_excluded": 38.0241
+      },
+      "Botnet": {
+        "full_support": 295,
+        "subset_support": 211,
+        "excluded_duplicates": 84,
+        "pct_excluded": 28.4746
+      }
+    },
+    "decision_tree": {
+      "accuracy": 0.9988496179190226,
+      "macro_precision": 0.9079317183631154,
+      "macro_recall": 0.9772481979261356,
+      "macro_f1": 0.9240698126989352,
+      "weighted_f1": 0.9989254346892572,
+      "balanced_accuracy": 0.9772481979261356,
+      "normal_false_positive_rate": 0.0010965269373242608,
+      "normal_false_alarm_count": 303,
+      "delta_from_full_test": {
+        "accuracy": 0.0002006230202315,
+        "macro_f1": -0.0192657588325128,
+        "weighted_f1": 0.0002243919043893,
+        "normal_fpr": -0.00032004076024
+      },
+      "confusion_matrix": [
+        [
+          276024,
+          10,
+          21,
+          125,
+          147
+        ],
+        [
+          4,
+          264,
+          0,
+          2,
+          0
+        ],
+        [
+          9,
+          0,
+          19190,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          1280,
+          0
+        ],
+        [
+          18,
+          0,
+          0,
+          0,
+          193
+        ]
+      ],
+      "per_class": {
+        "Normal": {
+          "precision": 0.9998659716511931,
+          "recall": 0.998903473059093,
+          "f1": 0.9993844906116716,
+          "support": 276327
+        },
+        "Port Scan": {
+          "precision": 0.9635036496350365,
+          "recall": 0.9777777777777777,
+          "f1": 0.9705882352941176,
+          "support": 270
+        },
+        "DDoS": {
+          "precision": 0.9989068762688044,
+          "recall": 0.9995312255846659,
+          "f1": 0.9992189533975527,
+          "support": 19199
+        },
+        "Brute Force": {
+          "precision": 0.9097370291400142,
+          "recall": 0.995334370139969,
+          "f1": 0.9506126995915336,
+          "support": 1286
+        },
+        "Botnet": {
+          "precision": 0.5676470588235294,
+          "recall": 0.9146919431279621,
+          "f1": 0.7005444646098004,
+          "support": 211
+        }
+      }
+    },
+    "random_forest": {
+      "accuracy": 0.9936460663417906,
+      "macro_precision": 0.7888422460714842,
+      "macro_recall": 0.9890164807477833,
+      "macro_f1": 0.819578164642654,
+      "weighted_f1": 0.9958300267324314,
+      "balanced_accuracy": 0.9890164807477833,
+      "normal_false_positive_rate": 0.006738392556644849,
+      "normal_false_alarm_count": 1862,
+      "delta_from_full_test": {
+        "accuracy": 0.0046093950941297,
+        "macro_f1": 0.0145365899716495,
+        "weighted_f1": 0.0028540385494683,
+        "normal_fpr": -0.0056001172610784
+      },
+      "confusion_matrix": [
+        [
+          274465,
+          10,
+          39,
+          190,
+          1623
+        ],
+        [
+          4,
+          265,
+          0,
+          1,
+          0
+        ],
+        [
+          10,
+          0,
+          19189,
+          0,
+          0
+        ],
+        [
+          7,
+          0,
+          0,
+          1279,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0,
+          206
+        ]
+      ],
+      "per_class": {
+        "Normal": {
+          "precision": 0.9999052792259127,
+          "recall": 0.993261606719575,
+          "f1": 0.9965723705470773,
+          "support": 276327
+        },
+        "Port Scan": {
+          "precision": 0.9636363636363636,
+          "recall": 0.9814814814814815,
+          "f1": 0.9724770642201835,
+          "support": 270
+        },
+        "DDoS": {
+          "precision": 0.9979717079259414,
+          "recall": 0.9994791395385176,
+          "f1": 0.9987248549197179,
+          "support": 19199
+        },
+        "Brute Force": {
+          "precision": 0.8700680272108844,
+          "recall": 0.994556765163297,
+          "f1": 0.9281567489114659,
+          "support": 1286
+        },
+        "Botnet": {
+          "precision": 0.11262985237834883,
+          "recall": 0.976303317535545,
+          "f1": 0.2019607843137255,
+          "support": 211
+        }
+      }
+    },
+    "mcnemar_test_subset": {
+      "n11_both_correct": 295248,
+      "n10_dt_correct_rf_incorrect": 1703,
+      "n01_rf_correct_dt_incorrect": 156,
+      "n00_both_incorrect": 186,
+      "discordant_pairs": 1859,
+      "mcnemar_statistic_corrected": 1285.6998,
+      "p_value_chi2": 1.448306513315394e-281,
+      "p_value_exact_binomial": 0.0,
+      "alpha": 0.05,
+      "significance_verdict": "Statistically significant (p = 1.45e-281). Decision Tree advantage remains robust on non-overlapping records."
+    },
+    "stratified_bootstrap_ci_95": {
+      "dt_accuracy": {
+        "mean": 0.9988488376786536,
+        "std_err": 6.33676554590022e-05,
+        "ci_lower": 0.9987285270759823,
+        "ci_upper": 0.9989707123948428
+      },
+      "rf_accuracy": {
+        "mean": 0.9936477734087248,
+        "std_err": 0.00014962295292257407,
+        "ci_lower": 0.9933465470091795,
+        "ci_upper": 0.993925184918582
+      },
+      "paired_diff_accuracy": {
+        "mean": 0.005201064269928993,
+        "std_err": 0.0001493748248184852,
+        "ci_lower": 0.004914343761878048,
+        "ci_upper": 0.00549962494912426
+      },
+      "dt_macro_f1": {
+        "mean": 0.9241572413346218,
+        "std_err": 0.004044586078374861,
+        "ci_lower": 0.9163323740734884,
+        "ci_upper": 0.9323026233418182
+      },
+      "rf_macro_f1": {
+        "mean": 0.8195993548144627,
+        "std_err": 0.0019596858721426104,
+        "ci_lower": 0.815501933109553,
+        "ci_upper": 0.8233836291996318
+      },
+      "paired_diff_macro_f1": {
+        "mean": 0.1045578865201592,
+        "std_err": 0.003927594093915054,
+        "ci_lower": 0.09670174327067471,
+        "ci_upper": 0.11211675606474722
+      }
+    }
+  }
+}

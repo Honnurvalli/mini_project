@@ -1,0 +1,382 @@
+{
+  "selected_champion_model": "Decision Tree",
+  "selection_rationale": "Superior Macro F1-score and balanced rare-attack detection on Validation partition",
+  "models": {
+    "decision_tree": {
+      "validation": {
+        "model_name": "Decision Tree",
+        "split": "validation",
+        "total_samples": 386378,
+        "accuracy": 0.998788750912319,
+        "precision_macro": 0.917740250480392,
+        "recall_macro": 0.9871845605910046,
+        "f1_macro": 0.9471236286828155,
+        "precision_weighted": 0.9989252952555511,
+        "recall_weighted": 0.998788750912319,
+        "f1_weighted": 0.9988322833272533,
+        "false_positive_rate_normal": 0.0012904550320414119,
+        "normal_false_alarms": 440,
+        "per_class": {
+          "Normal": {
+            "precision": 0.9999207169536517,
+            "recall": 0.9987095449679586,
+            "f1_score": 0.9993147639750732,
+            "support": 340965
+          },
+          "Port Scan": {
+            "precision": 0.9938704028021016,
+            "recall": 0.9998322077268342,
+            "f1_score": 0.9968423914179962,
+            "support": 23839
+          },
+          "DDoS": {
+            "precision": 0.9987516254876463,
+            "recall": 0.999843782545303,
+            "f1_score": 0.9992974056051419,
+            "support": 19204
+          },
+          "Brute Force": {
+            "precision": 0.9443938012762079,
+            "recall": 0.9985542168674699,
+            "f1_score": 0.9707191379714218,
+            "support": 2075
+          },
+          "Botnet": {
+            "precision": 0.6517647058823529,
+            "recall": 0.9389830508474576,
+            "f1_score": 0.7694444444444445,
+            "support": 295
+          }
+        },
+        "confusion_matrix": [
+          [
+            340525,
+            146,
+            24,
+            122,
+            148
+          ],
+          [
+            4,
+            23835,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            19201,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            0,
+            2072,
+            0
+          ],
+          [
+            18,
+            0,
+            0,
+            0,
+            277
+          ]
+        ],
+        "classes": [
+          "Normal",
+          "Port Scan",
+          "DDoS",
+          "Brute Force",
+          "Botnet"
+        ],
+        "training_time_sec": 83.35978937149048,
+        "prediction_time_sec": 0.08009743690490723,
+        "prediction_throughput_fps": 4823849.737647826
+      },
+      "test": {
+        "model_name": "Decision Tree",
+        "split": "test",
+        "total_samples": 386379,
+        "accuracy": 0.9986489948987911,
+        "precision_macro": 0.9124205321669105,
+        "recall_macro": 0.9867909173366115,
+        "f1_macro": 0.943335571531448,
+        "precision_weighted": 0.9988099419140085,
+        "recall_weighted": 0.9986489948987911,
+        "f1_weighted": 0.99870067040896,
+        "false_positive_rate_normal": 0.0014165676829000044,
+        "normal_false_alarms": 483,
+        "per_class": {
+          "Normal": {
+            "precision": 0.9998913423333206,
+            "recall": 0.9985834323171,
+            "f1_score": 0.999236959341672,
+            "support": 340965
+          },
+          "Port Scan": {
+            "precision": 0.9928764840658196,
+            "recall": 0.999748322147651,
+            "f1_score": 0.996300553871878,
+            "support": 23840
+          },
+          "DDoS": {
+            "precision": 0.9989071606994172,
+            "recall": 0.9995313476359092,
+            "f1_score": 0.9992191566892243,
+            "support": 19204
+          },
+          "Brute Force": {
+            "precision": 0.9408822191905412,
+            "recall": 0.9971084337349397,
+            "f1_score": 0.9681796911558259,
+            "support": 2075
+          },
+          "Botnet": {
+            "precision": 0.6295454545454545,
+            "recall": 0.9389830508474576,
+            "f1_score": 0.7537414965986394,
+            "support": 295
+          }
+        },
+        "confusion_matrix": [
+          [
+            340482,
+            171,
+            21,
+            128,
+            163
+          ],
+          [
+            4,
+            23834,
+            0,
+            2,
+            0
+          ],
+          [
+            9,
+            0,
+            19195,
+            0,
+            0
+          ],
+          [
+            6,
+            0,
+            0,
+            2069,
+            0
+          ],
+          [
+            18,
+            0,
+            0,
+            0,
+            277
+          ]
+        ],
+        "classes": [
+          "Normal",
+          "Port Scan",
+          "DDoS",
+          "Brute Force",
+          "Botnet"
+        ],
+        "training_time_sec": 83.35978937149048,
+        "prediction_time_sec": 0.07944273948669434,
+        "prediction_throughput_fps": 4863616.266212895
+      }
+    },
+    "random_forest": {
+      "validation": {
+        "model_name": "Random Forest",
+        "split": "validation",
+        "total_samples": 386378,
+        "accuracy": 0.9895309774366036,
+        "precision_macro": 0.7759403761947705,
+        "recall_macro": 0.9970856067583431,
+        "f1_macro": 0.8063314069046156,
+        "precision_weighted": 0.9977539911090866,
+        "recall_weighted": 0.9895309774366036,
+        "f1_weighted": 0.9932586286785954,
+        "false_positive_rate_normal": 0.011828193509597759,
+        "normal_false_alarms": 4033,
+        "per_class": {
+          "Normal": {
+            "precision": 0.9999643857733036,
+            "recall": 0.9881718064904023,
+            "f1_score": 0.9940331224397375,
+            "support": 340965
+          },
+          "Port Scan": {
+            "precision": 0.994036448559156,
+            "recall": 0.9998741557951256,
+            "f1_score": 0.9969467564515454,
+            "support": 23839
+          },
+          "DDoS": {
+            "precision": 0.9978172747115684,
+            "recall": 0.9997917100604041,
+            "f1_score": 0.9988035166207148,
+            "support": 19204
+          },
+          "Brute Force": {
+            "precision": 0.8070175438596491,
+            "recall": 0.9975903614457832,
+            "f1_score": 0.8922413793103449,
+            "support": 2075
+          },
+          "Botnet": {
+            "precision": 0.08086622807017543,
+            "recall": 1.0,
+            "f1_score": 0.1496322597007355,
+            "support": 295
+          }
+        },
+        "confusion_matrix": [
+          [
+            336932,
+            143,
+            42,
+            495,
+            3353
+          ],
+          [
+            3,
+            23836,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            19200,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            0,
+            2070,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            295
+          ]
+        ],
+        "classes": [
+          "Normal",
+          "Port Scan",
+          "DDoS",
+          "Brute Force",
+          "Botnet"
+        ],
+        "training_time_sec": 141.29967379570007,
+        "prediction_time_sec": 1.351855754852295,
+        "prediction_throughput_fps": 285813.037828297
+      },
+      "test": {
+        "model_name": "Random Forest",
+        "split": "test",
+        "total_samples": 386379,
+        "accuracy": 0.9890366712476609,
+        "precision_macro": 0.7758835720122935,
+        "recall_macro": 0.9933008484603176,
+        "f1_macro": 0.8050415746710045,
+        "precision_weighted": 0.9976769823426914,
+        "recall_weighted": 0.9890366712476609,
+        "f1_weighted": 0.9929759286298921,
+        "false_positive_rate_normal": 0.012338509817723227,
+        "normal_false_alarms": 4207,
+        "per_class": {
+          "Normal": {
+            "precision": 0.9999198301587066,
+            "recall": 0.9876614901822768,
+            "f1_score": 0.9937528587237182,
+            "support": 340965
+          },
+          "Port Scan": {
+            "precision": 0.9928767808047988,
+            "recall": 0.9997902684563759,
+            "f1_score": 0.9963215315804874,
+            "support": 23840
+          },
+          "DDoS": {
+            "precision": 0.997972024335708,
+            "recall": 0.9993751301812123,
+            "f1_score": 0.9986730844282555,
+            "support": 19204
+          },
+          "Brute Force": {
+            "precision": 0.812573673870334,
+            "recall": 0.9966265060240964,
+            "f1_score": 0.8952380952380953,
+            "support": 2075
+          },
+          "Botnet": {
+            "precision": 0.07607555089192025,
+            "recall": 0.9830508474576272,
+            "f1_score": 0.14122230338446554,
+            "support": 295
+          }
+        },
+        "confusion_matrix": [
+          [
+            336758,
+            171,
+            39,
+            476,
+            3521
+          ],
+          [
+            4,
+            23835,
+            0,
+            1,
+            0
+          ],
+          [
+            11,
+            0,
+            19192,
+            0,
+            1
+          ],
+          [
+            7,
+            0,
+            0,
+            2068,
+            0
+          ],
+          [
+            5,
+            0,
+            0,
+            0,
+            290
+          ]
+        ],
+        "classes": [
+          "Normal",
+          "Port Scan",
+          "DDoS",
+          "Brute Force",
+          "Botnet"
+        ],
+        "training_time_sec": 141.29967379570007,
+        "prediction_time_sec": 1.4046366214752197,
+        "prediction_throughput_fps": 275073.9900218502
+      }
+    }
+  }
+}

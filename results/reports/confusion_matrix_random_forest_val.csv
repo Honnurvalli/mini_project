@@ -1,0 +1,6 @@
+,Pred_Normal,Pred_Port Scan,Pred_DDoS,Pred_Brute Force,Pred_Botnet
+True_Normal,336932,143,42,495,3353
+True_Port Scan,3,23836,0,0,0
+True_DDoS,4,0,19200,0,0
+True_Brute Force,5,0,0,2070,0
+True_Botnet,0,0,0,0,295

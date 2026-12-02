@@ -1,0 +1,472 @@
+{
+  "pipeline": "Phase 5 SHAP Explainability",
+  "model_name": "DecisionTreeClassifier",
+  "model_classes": [
+    "Botnet",
+    "Brute Force",
+    "DDoS",
+    "Normal",
+    "Port Scan"
+  ],
+  "feature_count": 76,
+  "background_sample": {
+    "total_samples": 200,
+    "per_class_counts": {
+      "Normal": 40,
+      "DDoS": 40,
+      "Port Scan": 40,
+      "Botnet": 40,
+      "Brute Force": 40
+    },
+    "selection_time_sec": 6.748364210128784
+  },
+  "validation_sample": {
+    "total_samples": 500,
+    "per_class_counts": {
+      "DDoS": 100,
+      "Normal": 100,
+      "Port Scan": 100,
+      "Botnet": 100,
+      "Brute Force": 100
+    },
+    "selection_time_sec": 2.5336809158325195
+  },
+  "explainer_config": {
+    "type": "TreeExplainer",
+    "model_output": "probability",
+    "feature_perturbation": "interventional",
+    "shap_version": "0.54.1",
+    "init_time_sec": 0.001211404800415039,
+    "computation_time_sec": 1.2292604446411133,
+    "shap_values_shape": [
+      500,
+      76,
+      5
+    ],
+    "base_values_shape": [
+      500,
+      5
+    ]
+  },
+  "additivity_verification": {
+    "max_absolute_error": 1.45672922169382e-07,
+    "mean_absolute_error": 1.85099123046224e-08,
+    "tolerance": 0.0001,
+    "additivity_holds": true,
+    "sample_size": 500,
+    "num_classes": 5
+  },
+  "visualization": {
+    "render_time_sec": 12.384043216705322,
+    "saved_plots": {
+      "global_bar": "results\\shap\\global_shap_bar_plot.png",
+      "global_summary": "results\\shap\\global_shap_summary_plot.png",
+      "per_class_botnet": "results\\shap\\per_class_shap_bar_botnet.png",
+      "per_class_brute_force": "results\\shap\\per_class_shap_bar_brute_force.png",
+      "per_class_ddos": "results\\shap\\per_class_shap_bar_ddos.png",
+      "per_class_normal": "results\\shap\\per_class_shap_bar_normal.png",
+      "per_class_port_scan": "results\\shap\\per_class_shap_bar_port_scan.png",
+      "local_botnet": "results\\shap\\local_explanation_botnet.png",
+      "local_brute_force": "results\\shap\\local_explanation_brute_force.png",
+      "local_ddos": "results\\shap\\local_explanation_ddos.png",
+      "local_normal": "results\\shap\\local_explanation_normal.png",
+      "local_port_scan": "results\\shap\\local_explanation_port_scan.png"
+    }
+  },
+  "top_10_global_features": [
+    {
+      "rank": 1,
+      "feature": "min_seg_size_forward",
+      "mean_abs_shap": 0.0803077295422554
+    },
+    {
+      "rank": 2,
+      "feature": "Bwd Packet Length Min",
+      "mean_abs_shap": 0.04134751483798027
+    },
+    {
+      "rank": 3,
+      "feature": "Init_Win_bytes_forward",
+      "mean_abs_shap": 0.03765588998794556
+    },
+    {
+      "rank": 4,
+      "feature": "Total Length of Bwd Packets",
+      "mean_abs_shap": 0.03365621343255043
+    },
+    {
+      "rank": 5,
+      "feature": "Fwd Packets/s",
+      "mean_abs_shap": 0.029534008353948593
+    },
+    {
+      "rank": 6,
+      "feature": "Init_Win_bytes_backward",
+      "mean_abs_shap": 0.029530810192227364
+    },
+    {
+      "rank": 7,
+      "feature": "Flow Bytes/s",
+      "mean_abs_shap": 0.026937607675790787
+    },
+    {
+      "rank": 8,
+      "feature": "ACK Flag Count",
+      "mean_abs_shap": 0.02417071908712387
+    },
+    {
+      "rank": 9,
+      "feature": "Total Length of Fwd Packets",
+      "mean_abs_shap": 0.022440295666456223
+    },
+    {
+      "rank": 10,
+      "feature": "Fwd Packet Length Max",
+      "mean_abs_shap": 0.0217141080647707
+    }
+  ],
+  "local_examples": {
+    "Botnet": {
+      "predicted_class": "Botnet",
+      "predicted_class_index": 0,
+      "predicted_probability": 0.9998078649022168,
+      "base_probability": 0.19996951520442963,
+      "probability_delta": 0.7998383496977872,
+      "top_positive_features": [
+        {
+          "feature": "Init_Win_bytes_forward",
+          "feature_value": 256.0,
+          "shap_attribution": 0.18990842998027802
+        },
+        {
+          "feature": "Init_Win_bytes_backward",
+          "feature_value": 237.0,
+          "shap_attribution": 0.16110162436962128
+        },
+        {
+          "feature": "Flow IAT Max",
+          "feature_value": 0.0,
+          "shap_attribution": 0.12088797986507416
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "feature_value": 20.0,
+          "shap_attribution": 0.09506101161241531
+        },
+        {
+          "feature": "Packet Length Mean",
+          "feature_value": 6.0,
+          "shap_attribution": 0.08704015612602234
+        }
+      ],
+      "top_negative_features": [
+        {
+          "feature": "URG Flag Count",
+          "feature_value": 0.0,
+          "shap_attribution": -0.03602040931582451
+        },
+        {
+          "feature": "Fwd IAT Max",
+          "feature_value": 0.0,
+          "shap_attribution": -0.03065442107617855
+        },
+        {
+          "feature": "Bwd Packet Length Max",
+          "feature_value": 6.0,
+          "shap_attribution": -0.02666666731238365
+        },
+        {
+          "feature": "Flow IAT Std",
+          "feature_value": 0.0,
+          "shap_attribution": -0.005532346200197935
+        },
+        {
+          "feature": "Fwd Packets/s",
+          "feature_value": 0.0,
+          "shap_attribution": -0.005532346200197935
+        }
+      ],
+      "all_class_probabilities": {
+        "Botnet": 0.9998078649022168,
+        "Brute Force": 0.0,
+        "DDoS": 0.0,
+        "Normal": 0.0001921350977832902,
+        "Port Scan": 0.0
+      },
+      "local_narrative": "The Decision Tree predicted 'Botnet' with probability 0.9998 (baseline background expectation: 0.2000, delta: +0.7998). The primary positive statistical contributors driving the probability increase were: Init_Win_bytes_forward (+0.1899, val=256.00), Init_Win_bytes_backward (+0.1611, val=237.00), Flow IAT Max (+0.1209, val=0.00). The primary mitigating contributors were: URG Flag Count (-0.0360, val=0.00), Fwd IAT Max (-0.0307, val=0.00), Bwd Packet Length Max (-0.0267, val=6.00). Note: SHAP feature attributions reflect internal tree split boundaries on the statistical netflow distribution and do not constitute causal proof or ground truth verification."
+    },
+    "Brute Force": {
+      "predicted_class": "Brute Force",
+      "predicted_class_index": 1,
+      "predicted_probability": 0.9995780008363985,
+      "base_probability": 0.1999388039112091,
+      "probability_delta": 0.7996391969251894,
+      "top_positive_features": [
+        {
+          "feature": "min_seg_size_forward",
+          "feature_value": 32.0,
+          "shap_attribution": 0.19269922375679016
+        },
+        {
+          "feature": "Bwd Packet Length Min",
+          "feature_value": 0.0,
+          "shap_attribution": 0.12027720361948013
+        },
+        {
+          "feature": "Fwd IAT Mean",
+          "feature_value": 616040.0,
+          "shap_attribution": 0.11209553480148315
+        },
+        {
+          "feature": "Flow Bytes/s",
+          "feature_value": 37.15802001953125,
+          "shap_attribution": 0.09061208367347717
+        },
+        {
+          "feature": "Average Packet Size",
+          "feature_value": 12.541666984558105,
+          "shap_attribution": 0.06983892619609833
+        }
+      ],
+      "top_negative_features": [
+        {
+          "feature": "Fwd Packet Length Min",
+          "feature_value": 0.0,
+          "shap_attribution": -0.006750000175088644
+        },
+        {
+          "feature": "Init_Win_bytes_forward",
+          "feature_value": 29200.0,
+          "shap_attribution": -0.005382633302360773
+        },
+        {
+          "feature": "Flow IAT Max",
+          "feature_value": 3130261.0,
+          "shap_attribution": -0.0014159930869936943
+        },
+        {
+          "feature": "SYN Flag Count",
+          "feature_value": 0.0,
+          "shap_attribution": -0.0010010104160755873
+        }
+      ],
+      "all_class_probabilities": {
+        "Botnet": 0.0,
+        "Brute Force": 0.9995780008363985,
+        "DDoS": 0.0,
+        "Normal": 0.00039526942624522663,
+        "Port Scan": 2.6729737352177282e-05
+      },
+      "local_narrative": "The Decision Tree predicted 'Brute Force' with probability 0.9996 (baseline background expectation: 0.1999, delta: +0.7996). The primary positive statistical contributors driving the probability increase were: min_seg_size_forward (+0.1927, val=32.00), Bwd Packet Length Min (+0.1203, val=0.00), Fwd IAT Mean (+0.1121, val=616040.00). The primary mitigating contributors were: Fwd Packet Length Min (-0.0068, val=0.00), Init_Win_bytes_forward (-0.0054, val=29200.00), Flow IAT Max (-0.0014, val=3130261.00). Note: SHAP feature attributions reflect internal tree split boundaries on the statistical netflow distribution and do not constitute causal proof or ground truth verification."
+    },
+    "DDoS": {
+      "predicted_class": "DDoS",
+      "predicted_class_index": 2,
+      "predicted_probability": 0.9999910741189549,
+      "base_probability": 0.19999359548091888,
+      "probability_delta": 0.799997478638036,
+      "top_positive_features": [
+        {
+          "feature": "min_seg_size_forward",
+          "feature_value": 20.0,
+          "shap_attribution": 0.1608145534992218
+        },
+        {
+          "feature": "Total Length of Fwd Packets",
+          "feature_value": 26.0,
+          "shap_attribution": 0.15704037249088287
+        },
+        {
+          "feature": "Fwd Packets/s",
+          "feature_value": 78.10059356689453,
+          "shap_attribution": 0.13144494593143463
+        },
+        {
+          "feature": "Fwd Packet Length Max",
+          "feature_value": 20.0,
+          "shap_attribution": 0.11622125655412674
+        },
+        {
+          "feature": "Init_Win_bytes_backward",
+          "feature_value": 229.0,
+          "shap_attribution": 0.09773668646812439
+        }
+      ],
+      "top_negative_features": [
+        {
+          "feature": "Flow Bytes/s",
+          "feature_value": 302691.875,
+          "shap_attribution": -0.004311639349907637
+        },
+        {
+          "feature": "Bwd Packet Length Min",
+          "feature_value": 0.0,
+          "shap_attribution": -0.0031666667200624943
+        },
+        {
+          "feature": "Flow IAT Std",
+          "feature_value": 9842.7919921875,
+          "shap_attribution": -0.0006471910164691508
+        },
+        {
+          "feature": "Min Packet Length",
+          "feature_value": 0.0,
+          "shap_attribution": -0.00041666667675599456
+        }
+      ],
+      "all_class_probabilities": {
+        "Botnet": 0.0,
+        "Brute Force": 0.0,
+        "DDoS": 0.9999910741189549,
+        "Normal": 8.925881045002927e-06,
+        "Port Scan": 0.0
+      },
+      "local_narrative": "The Decision Tree predicted 'DDoS' with probability 1.0000 (baseline background expectation: 0.2000, delta: +0.8000). The primary positive statistical contributors driving the probability increase were: min_seg_size_forward (+0.1608, val=20.00), Total Length of Fwd Packets (+0.1570, val=26.00), Fwd Packets/s (+0.1314, val=78.10). The primary mitigating contributors were: Flow Bytes/s (-0.0043, val=302691.88), Bwd Packet Length Min (-0.0032, val=0.00), Flow IAT Std (-0.0006, val=9842.79). Note: SHAP feature attributions reflect internal tree split boundaries on the statistical netflow distribution and do not constitute causal proof or ground truth verification."
+    },
+    "Normal": {
+      "predicted_class": "Normal",
+      "predicted_class_index": 3,
+      "predicted_probability": 1.0,
+      "base_probability": 0.20015589892864227,
+      "probability_delta": 0.7998441010713577,
+      "top_positive_features": [
+        {
+          "feature": "Fwd Packet Length Max",
+          "feature_value": 1375.0,
+          "shap_attribution": 0.12238013744354248
+        },
+        {
+          "feature": "Bwd IAT Total",
+          "feature_value": 6078866.0,
+          "shap_attribution": 0.0715579017996788
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "feature_value": 20.0,
+          "shap_attribution": 0.06768780946731567
+        },
+        {
+          "feature": "Init_Win_bytes_forward",
+          "feature_value": 229.0,
+          "shap_attribution": 0.05213778093457222
+        },
+        {
+          "feature": "Down/Up Ratio",
+          "feature_value": 6.0,
+          "shap_attribution": 0.042900554835796356
+        }
+      ],
+      "top_negative_features": [
+        {
+          "feature": "Bwd IAT Mean",
+          "feature_value": 1215773.25,
+          "shap_attribution": -0.015137314796447754
+        },
+        {
+          "feature": "Total Length of Fwd Packets",
+          "feature_value": 1375.0,
+          "shap_attribution": -0.009214761666953564
+        },
+        {
+          "feature": "Bwd Header Length",
+          "feature_value": 132.0,
+          "shap_attribution": -0.0016270529013127089
+        },
+        {
+          "feature": "SYN Flag Count",
+          "feature_value": 1.0,
+          "shap_attribution": -0.0007261629216372967
+        },
+        {
+          "feature": "Flow Packets/s",
+          "feature_value": 1.1499489545822144,
+          "shap_attribution": -0.000719680916517973
+        }
+      ],
+      "all_class_probabilities": {
+        "Botnet": 0.0,
+        "Brute Force": 0.0,
+        "DDoS": 0.0,
+        "Normal": 1.0,
+        "Port Scan": 0.0
+      },
+      "local_narrative": "The Decision Tree predicted 'Normal' with probability 1.0000 (baseline background expectation: 0.2002, delta: +0.7998). The primary positive statistical contributors driving the probability increase were: Fwd Packet Length Max (+0.1224, val=1375.00), Bwd IAT Total (+0.0716, val=6078866.00), min_seg_size_forward (+0.0677, val=20.00). The primary mitigating contributors were: Bwd IAT Mean (-0.0151, val=1215773.25), Total Length of Fwd Packets (-0.0092, val=1375.00), Bwd Header Length (-0.0016, val=132.00). Note: SHAP feature attributions reflect internal tree split boundaries on the statistical netflow distribution and do not constitute causal proof or ground truth verification."
+    },
+    "Port Scan": {
+      "predicted_class": "Port Scan",
+      "predicted_class_index": 4,
+      "predicted_probability": 0.9994125756725553,
+      "base_probability": 0.19994217157363892,
+      "probability_delta": 0.7994704040989163,
+      "top_positive_features": [
+        {
+          "feature": "Total Length of Bwd Packets",
+          "feature_value": 6.0,
+          "shap_attribution": 0.2012859582901001
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "feature_value": 24.0,
+          "shap_attribution": 0.18276388943195343
+        },
+        {
+          "feature": "Bwd Packet Length Min",
+          "feature_value": 6.0,
+          "shap_attribution": 0.1805485337972641
+        },
+        {
+          "feature": "ACK Flag Count",
+          "feature_value": 0.0,
+          "shap_attribution": 0.13616740703582764
+        },
+        {
+          "feature": "Flow Bytes/s",
+          "feature_value": 163265.3125,
+          "shap_attribution": 0.1144721731543541
+        }
+      ],
+      "top_negative_features": [
+        {
+          "feature": "Init_Win_bytes_backward",
+          "feature_value": 0.0,
+          "shap_attribution": -0.01546238362789154
+        },
+        {
+          "feature": "Bwd Packet Length Std",
+          "feature_value": 0.0,
+          "shap_attribution": -0.010833333246409893
+        },
+        {
+          "feature": "Init_Win_bytes_forward",
+          "feature_value": 1024.0,
+          "shap_attribution": -0.0010549859143793583
+        },
+        {
+          "feature": "Total Fwd Packets",
+          "feature_value": 1.0,
+          "shap_attribution": -0.0009642857476137578
+        },
+        {
+          "feature": "Bwd Packets/s",
+          "feature_value": 20408.1640625,
+          "shap_attribution": -0.0008423880208283663
+        }
+      ],
+      "all_class_probabilities": {
+        "Botnet": 0.0,
+        "Brute Force": 0.0,
+        "DDoS": 0.0,
+        "Normal": 0.0005874243274452808,
+        "Port Scan": 0.9994125756725553
+      },
+      "local_narrative": "The Decision Tree predicted 'Port Scan' with probability 0.9994 (baseline background expectation: 0.1999, delta: +0.7995). The primary positive statistical contributors driving the probability increase were: Total Length of Bwd Packets (+0.2013, val=6.00), min_seg_size_forward (+0.1828, val=24.00), Bwd Packet Length Min (+0.1805, val=6.00). The primary mitigating contributors were: Init_Win_bytes_backward (-0.0155, val=0.00), Bwd Packet Length Std (-0.0108, val=0.00), Init_Win_bytes_forward (-0.0011, val=1024.00). Note: SHAP feature attributions reflect internal tree split boundaries on the statistical netflow distribution and do not constitute causal proof or ground truth verification."
+    }
+  },
+  "saved_artifacts": {
+    "global_importance_csv": "results\\shap\\global_feature_importance.csv",
+    "per_class_importance_csv": "results\\shap\\per_class_feature_importance.csv",
+    "validation_summary_csv": "results\\shap\\validation_samples_summary.csv",
+    "validation_shap_joblib": "results\\shap\\shap_values_validation_500.joblib",
+    "explainer_joblib": "models\\shap_explainer.joblib"
+  }
+}

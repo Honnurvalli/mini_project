@@ -1,0 +1,501 @@
+sample_id,partition_index,true_label,predicted_label,prediction_correct,predicted_probability,top_positive_feature_1,top_positive_attribution_1,top_positive_feature_2,top_positive_attribution_2,top_negative_feature_1,top_negative_attribution_1
+0,19201,DDoS,DDoS,True,0.9999910741189549,min_seg_size_forward,0.1608145534992218,Total Length of Fwd Packets,0.15704037249088287,Flow Bytes/s,-0.004311639349907637
+1,21267,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16116051375865936,Total Length of Fwd Packets,0.1503891795873642,Min Packet Length,-0.006639047991484404
+2,22862,DDoS,DDoS,True,0.9999910741189549,min_seg_size_forward,0.1608145534992218,Total Length of Fwd Packets,0.15704037249088287,Flow Bytes/s,-0.004311639349907637
+3,24587,DDoS,DDoS,True,1.0,min_seg_size_forward,0.1609569936990738,Total Length of Fwd Packets,0.1567663997411728,Flow Bytes/s,-0.00449778139591217
+4,24707,DDoS,DDoS,True,1.0,min_seg_size_forward,0.1693996638059616,Fwd Packets/s,0.1357448846101761,Fwd Packet Length Min,-0.005220639053732157
+5,24845,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16939899325370789,Fwd Packets/s,0.13586309552192688,Fwd Packet Length Min,-0.005220639053732157
+6,25258,DDoS,DDoS,True,1.0,min_seg_size_forward,0.17174533009529114,Fwd Packets/s,0.13586309552192688,Fwd Packet Length Min,-0.005220639053732157
+7,29658,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16116051375865936,Total Length of Fwd Packets,0.1503891795873642,Min Packet Length,-0.006639047991484404
+8,35957,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16089840233325958,Total Length of Fwd Packets,0.15727165341377258,Flow Bytes/s,-0.0037278973031789064
+9,36484,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16939899325370789,Fwd Packets/s,0.13586309552192688,Fwd Packet Length Min,-0.005220639053732157
+10,36537,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16939899325370789,Fwd Packets/s,0.13586309552192688,Fwd Packet Length Min,-0.005220639053732157
+11,38021,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16116051375865936,Total Length of Fwd Packets,0.15045544505119324,Min Packet Length,-0.0065727862529456615
+12,43284,DDoS,DDoS,True,1.0,min_seg_size_forward,0.1609569936990738,Total Length of Fwd Packets,0.15693075954914093,Flow Bytes/s,-0.00449778139591217
+13,45631,DDoS,DDoS,True,1.0,min_seg_size_forward,0.1693996638059616,Fwd Packets/s,0.1357448846101761,Fwd Packet Length Min,-0.005220639053732157
+14,46033,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16939899325370789,Fwd Packets/s,0.13586309552192688,Fwd Packet Length Min,-0.005220639053732157
+15,47823,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16116051375865936,Total Length of Fwd Packets,0.1503891795873642,Min Packet Length,-0.006639047991484404
+16,48471,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16116051375865936,Total Length of Fwd Packets,0.15045544505119324,Min Packet Length,-0.0065727862529456615
+17,48531,DDoS,DDoS,True,0.9987554708684911,min_seg_size_forward,0.1606999933719635,Total Length of Fwd Packets,0.15714792907238007,Flow Bytes/s,-0.004311639349907637
+18,54038,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16089840233325958,Total Length of Fwd Packets,0.15707358717918396,Flow Bytes/s,-0.003541755024343729
+19,55435,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16939899325370789,Fwd Packets/s,0.13586309552192688,Fwd Packet Length Min,-0.005220639053732157
+20,56804,DDoS,DDoS,True,1.0,min_seg_size_forward,0.1608980894088745,Total Length of Fwd Packets,0.15990635752677917,Flow Bytes/s,-0.004311639349907637
+21,57299,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16116051375865936,Total Length of Fwd Packets,0.1503891795873642,Min Packet Length,-0.006639047991484404
+22,57411,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16091051697731018,Total Length of Fwd Packets,0.15731069445610046,Flow Bytes/s,-0.00449778139591217
+23,62620,DDoS,DDoS,True,1.0,min_seg_size_forward,0.1608980894088745,Total Length of Fwd Packets,0.15990635752677917,Flow Bytes/s,-0.004311639349907637
+24,65650,DDoS,DDoS,True,1.0,min_seg_size_forward,0.1521577686071396,Total Length of Fwd Packets,0.14614258706569672,Fwd Packet Length Min,-0.005220639053732157
+25,65861,DDoS,DDoS,True,1.0,min_seg_size_forward,0.1609569936990738,Total Length of Fwd Packets,0.15693075954914093,Flow Bytes/s,-0.00449778139591217
+26,66808,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16116051375865936,Total Length of Fwd Packets,0.1503891795873642,Min Packet Length,-0.006639047991484404
+27,67962,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16116051375865936,Total Length of Fwd Packets,0.1503891795873642,Min Packet Length,-0.006639047991484404
+28,68049,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16116051375865936,Total Length of Fwd Packets,0.1503891795873642,Min Packet Length,-0.006639047991484404
+29,73445,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16091051697731018,Total Length of Fwd Packets,0.15676213800907135,Flow Bytes/s,-0.00449778139591217
+30,75518,DDoS,DDoS,True,0.9999910741189549,min_seg_size_forward,0.1608145534992218,Total Length of Fwd Packets,0.15704037249088287,Flow Bytes/s,-0.004311639349907637
+31,75842,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16091051697731018,Total Length of Fwd Packets,0.15731069445610046,Flow Bytes/s,-0.00449778139591217
+32,76615,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16116051375865936,Total Length of Fwd Packets,0.15045544505119324,Min Packet Length,-0.0065727862529456615
+33,76743,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16116051375865936,Total Length of Fwd Packets,0.1503891795873642,Min Packet Length,-0.006639047991484404
+34,83607,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16116051375865936,Total Length of Fwd Packets,0.1503891795873642,Min Packet Length,-0.006639047991484404
+35,83696,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16116051375865936,Total Length of Fwd Packets,0.1503891795873642,Min Packet Length,-0.006639047991484404
+36,83782,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16091051697731018,Total Length of Fwd Packets,0.15731069445610046,Flow Bytes/s,-0.00449778139591217
+37,83797,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16091051697731018,Total Length of Fwd Packets,0.15731069445610046,Flow Bytes/s,-0.00449778139591217
+38,83968,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16116051375865936,Total Length of Fwd Packets,0.1503891795873642,Min Packet Length,-0.006639047991484404
+39,84667,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16116051375865936,Total Length of Fwd Packets,0.1503891795873642,Min Packet Length,-0.006639047991484404
+40,85222,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16116051375865936,Total Length of Fwd Packets,0.1503891795873642,Min Packet Length,-0.006639047991484404
+41,85312,DDoS,DDoS,True,0.9999910741189549,min_seg_size_forward,0.1608145534992218,Total Length of Fwd Packets,0.15704037249088287,Flow Bytes/s,-0.004311639349907637
+42,86923,Normal,Normal,True,1.0,Fwd Packet Length Max,0.12238013744354248,Bwd IAT Total,0.0715579017996788,Bwd IAT Mean,-0.015137314796447754
+43,89789,DDoS,DDoS,True,0.9999910741189549,min_seg_size_forward,0.1608145534992218,Total Length of Fwd Packets,0.15742458403110504,Flow Bytes/s,-0.004311639349907637
+44,90825,DDoS,DDoS,True,1.0,min_seg_size_forward,0.1693996638059616,Fwd Packets/s,0.1357448846101761,Fwd Packet Length Min,-0.005220639053732157
+45,93906,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16116051375865936,Total Length of Fwd Packets,0.1503891795873642,Min Packet Length,-0.006639047991484404
+46,98394,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16116051375865936,Total Length of Fwd Packets,0.1503891795873642,Min Packet Length,-0.006639047991484404
+47,98783,DDoS,DDoS,True,1.0,min_seg_size_forward,0.1693996638059616,Fwd Packets/s,0.1357448846101761,Fwd Packet Length Min,-0.005220639053732157
+48,98858,DDoS,DDoS,True,1.0,min_seg_size_forward,0.15215709805488586,Total Length of Fwd Packets,0.14609791338443756,Fwd Packet Length Min,-0.005220639053732157
+49,99360,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16939899325370789,Fwd Packets/s,0.13586309552192688,Fwd Packet Length Min,-0.005220639053732157
+50,99984,DDoS,DDoS,True,1.0,min_seg_size_forward,0.1693996638059616,Fwd Packets/s,0.1357448846101761,Fwd Packet Length Min,-0.005220639053732157
+51,100484,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16939899325370789,Fwd Packets/s,0.13586309552192688,Fwd Packet Length Min,-0.005220639053732157
+52,100740,DDoS,DDoS,True,1.0,min_seg_size_forward,0.1693996638059616,Fwd Packets/s,0.1357448846101761,Fwd Packet Length Min,-0.005220639053732157
+53,101915,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16939899325370789,Fwd Packets/s,0.13586309552192688,Fwd Packet Length Min,-0.005220639053732157
+54,104437,Normal,Normal,True,1.0,Fwd Packet Length Max,0.11204396188259125,min_seg_size_forward,0.07243974506855011,Total Length of Fwd Packets,-0.01955094002187252
+55,105116,DDoS,DDoS,True,1.0,min_seg_size_forward,0.1693996638059616,Fwd Packets/s,0.1357448846101761,Fwd Packet Length Min,-0.005220639053732157
+56,105921,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16091051697731018,Total Length of Fwd Packets,0.15731069445610046,Flow Bytes/s,-0.00449778139591217
+57,106045,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16116051375865936,Total Length of Fwd Packets,0.1503891795873642,Min Packet Length,-0.006639047991484404
+58,106242,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16091051697731018,Total Length of Fwd Packets,0.15676213800907135,Flow Bytes/s,-0.00449778139591217
+59,107839,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16091051697731018,Total Length of Fwd Packets,0.15731069445610046,Flow Bytes/s,-0.00449778139591217
+60,108166,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16939899325370789,Fwd Packets/s,0.13586309552192688,Fwd Packet Length Min,-0.005220639053732157
+61,108327,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16116051375865936,Total Length of Fwd Packets,0.1503891795873642,Min Packet Length,-0.006639047991484404
+62,108875,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16091051697731018,Total Length of Fwd Packets,0.15731069445610046,Flow Bytes/s,-0.00449778139591217
+63,109250,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16091051697731018,Total Length of Fwd Packets,0.15731069445610046,Flow Bytes/s,-0.00449778139591217
+64,109342,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16091051697731018,Total Length of Fwd Packets,0.15731069445610046,Flow Bytes/s,-0.00449778139591217
+65,114878,DDoS,DDoS,True,0.9999910741189549,min_seg_size_forward,0.1608145534992218,Total Length of Fwd Packets,0.15704037249088287,Flow Bytes/s,-0.004311639349907637
+66,116410,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16089840233325958,Total Length of Fwd Packets,0.15707358717918396,Flow Bytes/s,-0.003541755024343729
+67,116816,DDoS,DDoS,True,1.0,min_seg_size_forward,0.1608980894088745,Total Length of Fwd Packets,0.15990635752677917,Flow Bytes/s,-0.004311639349907637
+68,123334,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16116051375865936,Total Length of Fwd Packets,0.1503891795873642,Min Packet Length,-0.006639047991484404
+69,124522,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16116051375865936,Total Length of Fwd Packets,0.15045544505119324,Min Packet Length,-0.0065727862529456615
+70,125429,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16116051375865936,Total Length of Fwd Packets,0.1503891795873642,Min Packet Length,-0.006639047991484404
+71,127567,DDoS,DDoS,True,1.0,min_seg_size_forward,0.1693996638059616,Fwd Packets/s,0.1357448846101761,Fwd Packet Length Min,-0.005220639053732157
+72,134067,DDoS,DDoS,True,1.0,min_seg_size_forward,0.1609569936990738,Total Length of Fwd Packets,0.1573149561882019,Flow Bytes/s,-0.00449778139591217
+73,134269,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16116051375865936,Total Length of Fwd Packets,0.1503891795873642,Min Packet Length,-0.006639047991484404
+74,136334,DDoS,DDoS,True,1.0,min_seg_size_forward,0.1693996638059616,Fwd Packets/s,0.1357448846101761,Fwd Packet Length Min,-0.005220639053732157
+75,137123,DDoS,DDoS,True,1.0,min_seg_size_forward,0.1609569936990738,Total Length of Fwd Packets,0.1573149561882019,Flow Bytes/s,-0.00449778139591217
+76,137176,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16091051697731018,Total Length of Fwd Packets,0.15731069445610046,Flow Bytes/s,-0.00449778139591217
+77,138266,Normal,Normal,True,1.0,Fwd Packet Length Max,0.12649115920066833,Bwd IAT Total,0.0715579017996788,Bwd IAT Mean,-0.018446985632181168
+78,140049,DDoS,DDoS,True,1.0,min_seg_size_forward,0.15215709805488586,Total Length of Fwd Packets,0.14609791338443756,Fwd Packet Length Min,-0.005220639053732157
+79,144817,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16091051697731018,Total Length of Fwd Packets,0.15731069445610046,Flow Bytes/s,-0.00449778139591217
+80,145118,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16089840233325958,Total Length of Fwd Packets,0.15707358717918396,Flow Bytes/s,-0.003541755024343729
+81,150716,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16116051375865936,Total Length of Fwd Packets,0.1503891795873642,Min Packet Length,-0.006639047991484404
+82,151223,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16116051375865936,Total Length of Fwd Packets,0.1503891795873642,Min Packet Length,-0.006639047991484404
+83,152013,DDoS,DDoS,True,0.9999910741189549,min_seg_size_forward,0.1608145534992218,Total Length of Fwd Packets,0.15742458403110504,Flow Bytes/s,-0.004311639349907637
+84,154160,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16091051697731018,Total Length of Fwd Packets,0.15731069445610046,Flow Bytes/s,-0.00449778139591217
+85,154583,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16939899325370789,Fwd Packets/s,0.13586309552192688,Fwd Packet Length Min,-0.005220639053732157
+86,160958,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16116051375865936,Total Length of Fwd Packets,0.1503891795873642,Min Packet Length,-0.006639047991484404
+87,167962,DDoS,DDoS,True,1.0,min_seg_size_forward,0.1693996638059616,Fwd Packets/s,0.1357448846101761,Fwd Packet Length Min,-0.005220639053732157
+88,170544,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16939899325370789,Fwd Packets/s,0.13586309552192688,Fwd Packet Length Min,-0.005220639053732157
+89,172036,DDoS,DDoS,True,1.0,min_seg_size_forward,0.1693996638059616,Fwd Packets/s,0.1357448846101761,Fwd Packet Length Min,-0.005220639053732157
+90,172203,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16091051697731018,Total Length of Fwd Packets,0.15676213800907135,Flow Bytes/s,-0.00449778139591217
+91,178289,DDoS,DDoS,True,1.0,min_seg_size_forward,0.1693996638059616,Fwd Packets/s,0.1357448846101761,Fwd Packet Length Min,-0.005220639053732157
+92,181655,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16939899325370789,Fwd Packets/s,0.13586309552192688,Fwd Packet Length Min,-0.005220639053732157
+93,182757,DDoS,DDoS,True,0.9999910741189549,min_seg_size_forward,0.1608145534992218,Total Length of Fwd Packets,0.15704037249088287,Flow Bytes/s,-0.004311639349907637
+94,187218,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16939899325370789,Fwd Packets/s,0.13586309552192688,Fwd Packet Length Min,-0.005220639053732157
+95,190667,DDoS,DDoS,True,1.0,min_seg_size_forward,0.1609569936990738,Total Length of Fwd Packets,0.15693075954914093,Flow Bytes/s,-0.00449778139591217
+96,190707,DDoS,DDoS,True,0.9999910741189549,min_seg_size_forward,0.1608145534992218,Total Length of Fwd Packets,0.15742458403110504,Flow Bytes/s,-0.004311639349907637
+97,190881,DDoS,DDoS,True,0.9999910741189549,min_seg_size_forward,0.1608145534992218,Total Length of Fwd Packets,0.15742458403110504,Flow Bytes/s,-0.004311639349907637
+98,193029,DDoS,DDoS,True,1.0,min_seg_size_forward,0.16091051697731018,Total Length of Fwd Packets,0.15676213800907135,Flow Bytes/s,-0.00449778139591217
+99,193151,DDoS,DDoS,True,1.0,min_seg_size_forward,0.1609569936990738,Total Length of Fwd Packets,0.15693075954914093,Flow Bytes/s,-0.00449778139591217
+100,196218,DDoS,DDoS,True,0.9999910741189549,min_seg_size_forward,0.1608145534992218,Total Length of Fwd Packets,0.15704037249088287,Flow Bytes/s,-0.004311639349907637
+101,196682,DDoS,DDoS,True,0.9987554708684911,min_seg_size_forward,0.15186506509780884,Total Length of Fwd Packets,0.14649029076099396,Fwd Packet Length Min,-0.005220639053732157
+102,196739,DDoS,DDoS,True,1.0,min_seg_size_forward,0.15215709805488586,Total Length of Fwd Packets,0.14609791338443756,Fwd Packet Length Min,-0.005220639053732157
+103,244908,Normal,Normal,True,1.0,Total Length of Bwd Packets,0.2802284359931946,Init_Win_bytes_forward,0.10033012926578522,ACK Flag Count,-0.03580393269658089
+104,265309,Normal,Normal,True,1.0,Init_Win_bytes_forward,0.2719544470310211,Flow Bytes/s,0.13687703013420105,ACK Flag Count,-0.018758831545710564
+105,277090,Normal,Normal,True,1.0,Flow Bytes/s,0.13732987642288208,Total Length of Bwd Packets,0.10637345910072327,ACK Flag Count,-0.012755842879414558
+106,299671,Normal,Normal,True,1.0,min_seg_size_forward,0.1471015363931656,Fwd Packet Length Max,0.14037162065505981,Total Length of Fwd Packets,-0.025266513228416443
+107,313852,Port Scan,Port Scan,True,0.9994125756725553,Total Length of Bwd Packets,0.2012859582901001,min_seg_size_forward,0.18276388943195343,Init_Win_bytes_backward,-0.01546238362789154
+108,316897,Port Scan,Port Scan,True,0.999722625111686,Total Length of Bwd Packets,0.2012951672077179,min_seg_size_forward,0.1827942579984665,Init_Win_bytes_backward,-0.015425398014485836
+109,317268,Port Scan,Port Scan,True,0.9998800609402836,Total Length of Bwd Packets,0.20134752988815308,min_seg_size_forward,0.18281438946723938,Init_Win_bytes_backward,-0.01546238362789154
+110,318604,Port Scan,Port Scan,True,0.9998800609402836,Total Length of Bwd Packets,0.20134752988815308,min_seg_size_forward,0.18281438946723938,Init_Win_bytes_backward,-0.01546238362789154
+111,319071,Port Scan,Port Scan,True,0.9989154962867911,Total Length of Bwd Packets,0.20125174522399902,min_seg_size_forward,0.1827274113893509,Init_Win_bytes_backward,-0.01546238362789154
+112,319262,Port Scan,Port Scan,True,0.9992343634669237,Total Length of Bwd Packets,0.20126748085021973,min_seg_size_forward,0.18274813890457153,Init_Win_bytes_backward,-0.01546238362789154
+113,320822,Port Scan,Port Scan,True,0.999722625111686,Total Length of Bwd Packets,0.2012951672077179,min_seg_size_forward,0.1827942579984665,Init_Win_bytes_backward,-0.015425398014485836
+114,326003,Port Scan,Port Scan,True,0.9992344737683111,Total Length of Bwd Packets,0.20126768946647644,min_seg_size_forward,0.18274852633476257,Init_Win_bytes_backward,-0.01546238362789154
+115,327362,Port Scan,Port Scan,True,0.9961528810327609,Total Length of Bwd Packets,0.20092009007930756,min_seg_size_forward,0.18243180215358734,Init_Win_bytes_backward,-0.01546238362789154
+116,332437,Port Scan,Port Scan,True,0.9981634353516977,Total Length of Bwd Packets,0.20113933086395264,min_seg_size_forward,0.18262594938278198,Init_Win_bytes_backward,-0.01546238362789154
+117,333365,Port Scan,Port Scan,True,0.9966174096205515,Total Length of Bwd Packets,0.20097942650318146,min_seg_size_forward,0.18248407542705536,Init_Win_bytes_backward,-0.01546238362789154
+118,333403,Port Scan,Port Scan,True,0.9999826034712647,Total Length of Bwd Packets,0.20135758817195892,min_seg_size_forward,0.18282312154769897,Init_Win_bytes_backward,-0.01546238362789154
+119,336015,Port Scan,Port Scan,True,0.9997882794681449,Total Length of Bwd Packets,0.2012999802827835,min_seg_size_forward,0.18279846012592316,Init_Win_bytes_backward,-0.015425398014485836
+120,340177,Port Scan,Port Scan,True,0.9995683724950608,Total Length of Bwd Packets,0.20131129026412964,min_seg_size_forward,0.1827833354473114,Init_Win_bytes_backward,-0.01546238362789154
+121,341225,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20086237788200378,min_seg_size_forward,0.18267697095870972,Init_Win_bytes_backward,-0.01547301560640335
+122,342411,Port Scan,Port Scan,True,0.9998439576893527,Total Length of Bwd Packets,0.20085245370864868,min_seg_size_forward,0.18266797065734863,Init_Win_bytes_backward,-0.01547301560640335
+123,342595,Port Scan,Port Scan,True,0.9992344737683111,Total Length of Bwd Packets,0.20126768946647644,min_seg_size_forward,0.18274852633476257,Init_Win_bytes_backward,-0.01546238362789154
+124,346743,Port Scan,Port Scan,True,0.9980800272509028,Total Length of Bwd Packets,0.20108813047409058,min_seg_size_forward,0.18259696662425995,Init_Win_bytes_backward,-0.01546238362789154
+125,348611,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.2008768916130066,min_seg_size_forward,0.1826849728822708,Init_Win_bytes_backward,-0.01547301560640335
+126,352063,Port Scan,Port Scan,True,0.9998800609402836,Total Length of Bwd Packets,0.20134752988815308,min_seg_size_forward,0.18281438946723938,Init_Win_bytes_backward,-0.01546238362789154
+127,355534,Port Scan,Port Scan,True,0.9994831233254329,Total Length of Bwd Packets,0.20129738748073578,min_seg_size_forward,0.18277259171009064,Init_Win_bytes_backward,-0.01546238362789154
+128,360445,Port Scan,Port Scan,True,0.9971870413558438,Total Length of Bwd Packets,0.20103690028190613,min_seg_size_forward,0.18253709375858307,Init_Win_bytes_backward,-0.01546238362789154
+129,360964,Port Scan,Port Scan,True,0.9975691079546285,Total Length of Bwd Packets,0.201096311211586,min_seg_size_forward,0.18258623778820038,Init_Win_bytes_backward,-0.01546238362789154
+130,362543,Port Scan,Port Scan,True,0.9997882794681449,Total Length of Bwd Packets,0.2012999802827835,min_seg_size_forward,0.18279846012592316,Init_Win_bytes_backward,-0.015425398014485836
+131,362597,Port Scan,Port Scan,True,0.9991608505252222,Total Length of Bwd Packets,0.20127320289611816,min_seg_size_forward,0.1827467978000641,Init_Win_bytes_backward,-0.01546238362789154
+132,366520,Port Scan,Port Scan,True,0.9995382010309444,Total Length of Bwd Packets,0.2012854367494583,min_seg_size_forward,0.1827649474143982,Init_Win_bytes_backward,-0.01546238362789154
+133,367830,Port Scan,Port Scan,True,0.9995382010309444,Total Length of Bwd Packets,0.2012854367494583,min_seg_size_forward,0.1827649474143982,Init_Win_bytes_backward,-0.01546238362789154
+134,369149,Port Scan,Port Scan,True,0.9997482583526653,Total Length of Bwd Packets,0.20085659623146057,min_seg_size_forward,0.18266931176185608,Init_Win_bytes_backward,-0.01547301560640335
+135,370266,Port Scan,Port Scan,True,0.9998800609402836,Total Length of Bwd Packets,0.20134752988815308,min_seg_size_forward,0.18281438946723938,Init_Win_bytes_backward,-0.01546238362789154
+136,372065,Port Scan,Port Scan,True,0.9999826034712647,Total Length of Bwd Packets,0.20135758817195892,min_seg_size_forward,0.18282312154769897,Init_Win_bytes_backward,-0.01546238362789154
+137,372614,Port Scan,Port Scan,True,0.9977496604394549,Total Length of Bwd Packets,0.2010798305273056,min_seg_size_forward,0.18258528411388397,Init_Win_bytes_backward,-0.01546238362789154
+138,375606,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20139236748218536,min_seg_size_forward,0.19486412405967712,Bwd Packet Length Std,-0.010833333246409893
+139,375964,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20137494802474976,min_seg_size_forward,0.19484733045101166,Bwd Packet Length Std,-0.010833333246409893
+140,377092,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20133087038993835,min_seg_size_forward,0.19480906426906586,Bwd Packet Length Std,-0.010833333246409893
+141,377515,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20136262476444244,min_seg_size_forward,0.1948423832654953,Bwd Packet Length Std,-0.010833333246409893
+142,379938,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20135705173015594,min_seg_size_forward,0.19483689963817596,Bwd Packet Length Std,-0.010833333246409893
+143,381397,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20139236748218536,min_seg_size_forward,0.19486412405967712,Bwd Packet Length Std,-0.010833333246409893
+144,381775,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20137786865234375,min_seg_size_forward,0.1948530077934265,Bwd Packet Length Std,-0.010833333246409893
+145,388596,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20123523473739624,min_seg_size_forward,0.194931760430336,Bwd Packet Length Std,-0.010833333246409893
+146,388919,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20137786865234375,min_seg_size_forward,0.1948530077934265,Bwd Packet Length Std,-0.010833333246409893
+147,391603,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20137467980384827,min_seg_size_forward,0.1950288712978363,Bwd Packet Length Std,-0.010833333246409893
+148,391678,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20136483013629913,min_seg_size_forward,0.194844588637352,Bwd Packet Length Std,-0.010833333246409893
+149,394767,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20139026641845703,min_seg_size_forward,0.19486209750175476,Bwd Packet Length Std,-0.010833333246409893
+150,394784,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20137909054756165,min_seg_size_forward,0.19485364854335785,Bwd Packet Length Std,-0.010833333246409893
+151,394789,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20137786865234375,min_seg_size_forward,0.1948530077934265,Bwd Packet Length Std,-0.010833333246409893
+152,395163,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.2013900727033615,min_seg_size_forward,0.19486190378665924,Bwd Packet Length Std,-0.010833333246409893
+153,396124,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.2013901025056839,min_seg_size_forward,0.19486193358898163,Bwd Packet Length Std,-0.010833333246409893
+154,396677,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.2013901025056839,min_seg_size_forward,0.19486193358898163,Bwd Packet Length Std,-0.010833333246409893
+155,397852,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20128706097602844,min_seg_size_forward,0.19495652616024017,Bwd Packet Length Std,-0.010833333246409893
+156,402339,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.2013695240020752,min_seg_size_forward,0.19484256207942963,Bwd Packet Length Std,-0.010833333246409893
+157,403601,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20139026641845703,min_seg_size_forward,0.19486209750175476,Bwd Packet Length Std,-0.010833333246409893
+158,403759,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20138958096504211,min_seg_size_forward,0.1948617398738861,Bwd Packet Length Std,-0.010833333246409893
+159,405627,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20137181878089905,min_seg_size_forward,0.1950152963399887,Bwd Packet Length Std,-0.010833333246409893
+160,406260,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20137210190296173,min_seg_size_forward,0.1948462873697281,Bwd Packet Length Std,-0.010833333246409893
+161,409991,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20139236748218536,min_seg_size_forward,0.19486412405967712,Bwd Packet Length Std,-0.010833333246409893
+162,412279,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20138958096504211,min_seg_size_forward,0.1948617398738861,Bwd Packet Length Std,-0.010833333246409893
+163,414381,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.2013900727033615,min_seg_size_forward,0.19486190378665924,Bwd Packet Length Std,-0.010833333246409893
+164,414678,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20136483013629913,min_seg_size_forward,0.194844588637352,Bwd Packet Length Std,-0.010833333246409893
+165,414924,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20138958096504211,min_seg_size_forward,0.1948617398738861,Bwd Packet Length Std,-0.010833333246409893
+166,414957,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.2013222873210907,min_seg_size_forward,0.19480076432228088,Bwd Packet Length Std,-0.010833333246409893
+167,416085,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.2013901025056839,min_seg_size_forward,0.19486193358898163,Bwd Packet Length Std,-0.010833333246409893
+168,422310,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20137467980384827,min_seg_size_forward,0.1950288712978363,Bwd Packet Length Std,-0.010833333246409893
+169,422560,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.201311856508255,min_seg_size_forward,0.19479170441627502,Bwd Packet Length Std,-0.010833333246409893
+170,424937,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20137830078601837,min_seg_size_forward,0.19485335052013397,Bwd Packet Length Std,-0.010833333246409893
+171,425138,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20138990879058838,min_seg_size_forward,0.19486165046691895,Bwd Packet Length Std,-0.010833333246409893
+172,425588,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20138990879058838,min_seg_size_forward,0.19486165046691895,Bwd Packet Length Std,-0.010833333246409893
+173,425997,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.2013900727033615,min_seg_size_forward,0.19486190378665924,Bwd Packet Length Std,-0.010833333246409893
+174,426261,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20137222111225128,min_seg_size_forward,0.19501562416553497,Bwd Packet Length Std,-0.010833333246409893
+175,427502,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20131628215312958,min_seg_size_forward,0.19479429721832275,Bwd Packet Length Std,-0.010833333246409893
+176,429744,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20137786865234375,min_seg_size_forward,0.1948530077934265,Bwd Packet Length Std,-0.010833333246409893
+177,429992,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.201377272605896,min_seg_size_forward,0.19485153257846832,Bwd Packet Length Std,-0.010833333246409893
+178,431350,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.2013695240020752,min_seg_size_forward,0.19484256207942963,Bwd Packet Length Std,-0.010833333246409893
+179,432282,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20136122405529022,min_seg_size_forward,0.19483716785907745,Bwd Packet Length Std,-0.010833333246409893
+180,432500,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20137585699558258,min_seg_size_forward,0.19501805305480957,Bwd Packet Length Std,-0.010833333246409893
+181,433658,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20136122405529022,min_seg_size_forward,0.19483716785907745,Bwd Packet Length Std,-0.010833333246409893
+182,434247,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20131628215312958,min_seg_size_forward,0.19479429721832275,Bwd Packet Length Std,-0.010833333246409893
+183,436299,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20139236748218536,min_seg_size_forward,0.19486412405967712,Bwd Packet Length Std,-0.010833333246409893
+184,444039,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20137494802474976,min_seg_size_forward,0.19484733045101166,Bwd Packet Length Std,-0.010833333246409893
+185,445872,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20138044655323029,min_seg_size_forward,0.1950216144323349,Bwd Packet Length Std,-0.010833333246409893
+186,445992,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20137786865234375,min_seg_size_forward,0.1948530077934265,Bwd Packet Length Std,-0.010833333246409893
+187,446625,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20134662091732025,min_seg_size_forward,0.19482360780239105,Bwd Packet Length Std,-0.010833333246409893
+188,447849,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20139026641845703,min_seg_size_forward,0.19486209750175476,Bwd Packet Length Std,-0.010833333246409893
+189,448784,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20139236748218536,min_seg_size_forward,0.19486412405967712,Bwd Packet Length Std,-0.010833333246409893
+190,449253,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20135420560836792,min_seg_size_forward,0.19483396410942078,Bwd Packet Length Std,-0.010833333246409893
+191,450682,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20134662091732025,min_seg_size_forward,0.19482360780239105,Bwd Packet Length Std,-0.010833333246409893
+192,451717,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20135653018951416,min_seg_size_forward,0.19483287632465363,Bwd Packet Length Std,-0.010833333246409893
+193,452141,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20137786865234375,min_seg_size_forward,0.1948530077934265,Bwd Packet Length Std,-0.010833333246409893
+194,452183,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20139236748218536,min_seg_size_forward,0.19486412405967712,Bwd Packet Length Std,-0.010833333246409893
+195,455666,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20139236748218536,min_seg_size_forward,0.19486412405967712,Bwd Packet Length Std,-0.010833333246409893
+196,456367,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.20124304294586182,min_seg_size_forward,0.19493889808654785,Bwd Packet Length Std,-0.010833333246409893
+197,467353,Port Scan,Port Scan,True,0.9971112201108292,Total Length of Bwd Packets,0.20103059709072113,min_seg_size_forward,0.18253116309642792,Init_Win_bytes_backward,-0.01546238362789154
+198,467653,Port Scan,Port Scan,True,0.9963160423104134,Total Length of Bwd Packets,0.20086586475372314,min_seg_size_forward,0.18260474503040314,Init_Win_bytes_backward,-0.01547301560640335
+199,469402,Port Scan,Port Scan,True,0.9992344737683111,Total Length of Bwd Packets,0.20126768946647644,min_seg_size_forward,0.18274852633476257,Init_Win_bytes_backward,-0.01546238362789154
+200,472660,Port Scan,Port Scan,True,0.9990208027766034,Total Length of Bwd Packets,0.20124098658561707,min_seg_size_forward,0.18272264301776886,Init_Win_bytes_backward,-0.01546238362789154
+201,473577,Port Scan,Port Scan,True,0.9992344737683111,Total Length of Bwd Packets,0.20126768946647644,min_seg_size_forward,0.18274852633476257,Init_Win_bytes_backward,-0.01546238362789154
+202,494618,Port Scan,Port Scan,True,0.9997882794681449,Total Length of Bwd Packets,0.2012999802827835,min_seg_size_forward,0.18279846012592316,Init_Win_bytes_backward,-0.015425398014485836
+203,496546,Port Scan,Port Scan,True,0.9994125756725553,Total Length of Bwd Packets,0.2012859582901001,min_seg_size_forward,0.18276388943195343,Init_Win_bytes_backward,-0.01546238362789154
+204,500402,Port Scan,Port Scan,True,0.9995213397369083,Total Length of Bwd Packets,0.20125029981136322,min_seg_size_forward,0.1827392727136612,Init_Win_bytes_backward,-0.01546238362789154
+205,502562,Port Scan,Port Scan,True,0.9997482583526653,Total Length of Bwd Packets,0.20085659623146057,min_seg_size_forward,0.18266931176185608,Init_Win_bytes_backward,-0.01547301560640335
+206,504119,Port Scan,Port Scan,True,1.0,Total Length of Bwd Packets,0.2013154923915863,min_seg_size_forward,0.1828119456768036,Init_Win_bytes_backward,-0.015425398014485836
+207,538226,Normal,Normal,True,1.0,Flow Bytes/s,0.14994210004806519,Total Length of Bwd Packets,0.10637345910072327,ACK Flag Count,-0.013636794872581959
+208,558778,Normal,Normal,True,1.0,Fwd Packet Length Max,0.15747153759002686,min_seg_size_forward,0.14584816992282867,Total Length of Fwd Packets,-0.02525813691318035
+209,573288,Botnet,Botnet,True,0.9998078649022168,Init_Win_bytes_forward,0.18990842998027802,Init_Win_bytes_backward,0.16110162436962128,URG Flag Count,-0.03602040931582451
+210,574097,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+211,575961,Normal,Normal,True,1.0,min_seg_size_forward,0.15945643186569214,ACK Flag Count,0.13564427196979523,Total Length of Bwd Packets,-0.017991460859775543
+212,576113,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+213,579993,Botnet,Botnet,True,0.99992671943031,Init_Win_bytes_backward,0.16445906460285187,URG Flag Count,0.1461309939622879,Fwd IAT Max,-0.03126686066389084
+214,588720,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+215,594351,Botnet,Botnet,True,0.99992671943031,Init_Win_bytes_backward,0.16445906460285187,URG Flag Count,0.1461309939622879,Fwd IAT Max,-0.03126686066389084
+216,596246,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+217,596415,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+218,597169,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+219,599855,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+220,600356,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+221,600366,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+222,602779,Botnet,Botnet,True,0.9998391376774116,Init_Win_bytes_forward,0.16812467575073242,Init_Win_bytes_backward,0.1612168550491333,Fwd IAT Max,-0.03126686066389084
+223,604685,Botnet,Botnet,True,0.99992671943031,Init_Win_bytes_backward,0.16445906460285187,URG Flag Count,0.1461309939622879,Fwd IAT Max,-0.03126686066389084
+224,608475,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+225,609692,Botnet,Botnet,True,0.9999757091829379,Init_Win_bytes_backward,0.16445447504520416,URG Flag Count,0.14613637328147888,Fwd IAT Max,-0.03126686066389084
+226,610188,Botnet,Botnet,True,0.9987045193069931,Init_Win_bytes_forward,0.18804627656936646,Init_Win_bytes_backward,0.15831442177295685,URG Flag Count,-0.036020200699567795
+227,610189,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,URG Flag Count,-0.014116653241217136
+228,612507,Botnet,Botnet,True,0.9999757091829379,Init_Win_bytes_backward,0.16446523368358612,URG Flag Count,0.14613637328147888,Fwd IAT Max,-0.03126686066389084
+229,612597,Botnet,Botnet,True,0.9999757091829379,Init_Win_bytes_backward,0.16445447504520416,URG Flag Count,0.14613637328147888,Fwd IAT Max,-0.03126686066389084
+230,612598,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+231,612833,Botnet,Botnet,True,0.9999757091829379,Init_Win_bytes_backward,0.16445447504520416,URG Flag Count,0.14613637328147888,Fwd IAT Max,-0.03126686066389084
+232,615692,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+233,616237,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+234,616244,Botnet,Botnet,True,0.9999757091829379,Init_Win_bytes_backward,0.16445447504520416,URG Flag Count,0.14613637328147888,Fwd IAT Max,-0.03126686066389084
+235,616508,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+236,616556,Botnet,Botnet,True,0.9999757091829379,Init_Win_bytes_backward,0.16363251209259033,Init_Win_bytes_forward,0.14742498099803925,Fwd IAT Max,-0.03126686066389084
+237,616559,Botnet,Botnet,True,0.99992671943031,Init_Win_bytes_backward,0.16445906460285187,URG Flag Count,0.1461309939622879,Fwd IAT Max,-0.03126686066389084
+238,617238,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+239,617667,Botnet,Botnet,True,0.99992671943031,Init_Win_bytes_backward,0.16445906460285187,URG Flag Count,0.1461309939622879,Fwd IAT Max,-0.03126686066389084
+240,617680,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+241,617881,Botnet,Botnet,True,1.0,Init_Win_bytes_backward,0.16208559274673462,Init_Win_bytes_forward,0.16066543757915497,Fwd IAT Max,-0.03126686066389084
+242,618070,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.014116601087152958
+243,618582,Botnet,Botnet,True,1.0,Init_Win_bytes_backward,0.16451366245746613,Init_Win_bytes_forward,0.1456303894519806,Fwd IAT Max,-0.03126686066389084
+244,618594,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+245,618655,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+246,618660,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+247,618777,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+248,618816,Botnet,Botnet,True,0.99992671943031,Init_Win_bytes_backward,0.16445906460285187,URG Flag Count,0.1461309939622879,Fwd IAT Max,-0.03126686066389084
+249,618832,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+250,619007,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+251,619883,Normal,Normal,True,1.0,Total Length of Bwd Packets,0.2724466025829315,Init_Win_bytes_forward,0.1045747846364975,ACK Flag Count,-0.035799793899059296
+252,621452,Botnet,Botnet,True,0.9998391376774116,Init_Win_bytes_backward,0.16362015902996063,Init_Win_bytes_forward,0.1499137580394745,Fwd IAT Max,-0.03126686066389084
+253,621858,Botnet,Botnet,True,0.9998391376774116,Init_Win_bytes_forward,0.16479551792144775,Init_Win_bytes_backward,0.1612168550491333,Fwd IAT Max,-0.03126686066389084
+254,623289,Botnet,Botnet,True,0.99992671943031,Init_Win_bytes_backward,0.16445906460285187,URG Flag Count,0.1461309939622879,Fwd IAT Max,-0.03126686066389084
+255,623330,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+256,623494,Botnet,Botnet,True,1.0,Init_Win_bytes_backward,0.16208559274673462,Init_Win_bytes_forward,0.16066543757915497,Fwd IAT Max,-0.03126686066389084
+257,623522,Botnet,Botnet,True,0.9998391376774116,Init_Win_bytes_forward,0.16479551792144775,Init_Win_bytes_backward,0.1612168550491333,Fwd IAT Max,-0.03126686066389084
+258,623609,Botnet,Botnet,True,0.9999757091829379,Init_Win_bytes_backward,0.16445447504520416,URG Flag Count,0.14613637328147888,Fwd IAT Max,-0.03126686066389084
+259,623618,Botnet,Botnet,True,0.99992671943031,Init_Win_bytes_backward,0.16445906460285187,URG Flag Count,0.1461309939622879,Fwd IAT Max,-0.03126686066389084
+260,623692,Botnet,Botnet,True,0.9999757091829379,Init_Win_bytes_backward,0.16445447504520416,URG Flag Count,0.14613637328147888,Fwd IAT Max,-0.03126686066389084
+261,623997,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+262,624627,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+263,624635,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+264,624662,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+265,624729,Botnet,Botnet,True,0.99992671943031,Init_Win_bytes_backward,0.16445906460285187,URG Flag Count,0.1461309939622879,Fwd IAT Max,-0.03126686066389084
+266,624787,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+267,624796,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+268,625305,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+269,625379,Botnet,Botnet,True,0.9998391376774116,Init_Win_bytes_backward,0.16362015902996063,Init_Win_bytes_forward,0.1499137580394745,Fwd IAT Max,-0.03126686066389084
+270,625403,Botnet,Botnet,True,0.9999757091829379,Init_Win_bytes_backward,0.16363251209259033,Init_Win_bytes_forward,0.14742498099803925,Fwd IAT Max,-0.03126686066389084
+271,625818,Botnet,Botnet,True,0.9998391376774116,Init_Win_bytes_backward,0.16362015902996063,Init_Win_bytes_forward,0.1499137580394745,Fwd IAT Max,-0.03126686066389084
+272,626042,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+273,626088,Botnet,Botnet,True,0.9998391376774116,Init_Win_bytes_backward,0.16362015902996063,Init_Win_bytes_forward,0.1499137580394745,Fwd IAT Max,-0.03126686066389084
+274,626101,Botnet,Botnet,True,0.9992144592925217,Init_Win_bytes_backward,0.18980471789836884,Init_Win_bytes_forward,0.17627505958080292,Fwd IAT Max,-0.03126686066389084
+275,626202,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.014116601087152958
+276,626211,Botnet,Botnet,True,0.9998391376774116,Init_Win_bytes_forward,0.16479551792144775,Init_Win_bytes_backward,0.1612168550491333,Fwd IAT Max,-0.03126686066389084
+277,626229,Botnet,Botnet,True,0.9998391376774116,Init_Win_bytes_backward,0.16362015902996063,Init_Win_bytes_forward,0.1499137580394745,Fwd IAT Max,-0.03126686066389084
+278,626233,Botnet,Botnet,True,1.0,Init_Win_bytes_forward,0.16274170577526093,Init_Win_bytes_backward,0.1608382761478424,Fwd IAT Max,-0.03126686066389084
+279,626254,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+280,626255,Botnet,Botnet,True,0.99992671943031,Init_Win_bytes_backward,0.16445906460285187,URG Flag Count,0.1461309939622879,Fwd IAT Max,-0.03126686066389084
+281,626337,Botnet,Botnet,True,1.0,Init_Win_bytes_backward,0.16451366245746613,Init_Win_bytes_forward,0.1456303894519806,Fwd IAT Max,-0.03126686066389084
+282,626356,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+283,626858,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+284,627387,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+285,629685,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+286,630933,Botnet,Botnet,True,0.9999757091829379,Init_Win_bytes_backward,0.16446523368358612,URG Flag Count,0.14613637328147888,Fwd IAT Max,-0.03126686066389084
+287,632577,Botnet,Botnet,True,1.0,Bwd Packet Length Max,0.17307738959789276,Fwd IAT Max,0.11538787931203842,Packet Length Mean,-0.013998015783727169
+288,638078,Botnet,Botnet,True,0.9988482958272695,Flow IAT Min,0.1836036890745163,Fwd IAT Max,0.14336423575878143,Flow Duration,-0.023497240617871284
+289,638439,Normal,Normal,True,1.0,Init_Win_bytes_backward,0.18493472039699554,Fwd Packets/s,0.0963086187839508,Fwd Packet Length Max,-0.004245118238031864
+290,644267,Botnet,Botnet,True,0.9988783439112122,Flow IAT Min,0.21208083629608154,Flow IAT Std,0.1393631100654602,Flow Duration,-0.023497240617871284
+291,644357,Normal,Normal,True,1.0,Flow IAT Min,0.11592509597539902,min_seg_size_forward,0.11349049210548401,Total Length of Fwd Packets,-0.01954880729317665
+292,644978,Normal,Normal,True,1.0,Init_Win_bytes_forward,0.14364102482795715,min_seg_size_forward,0.1150369644165039,Total Length of Fwd Packets,-0.011691458523273468
+293,645342,Botnet,Botnet,True,1.0,Flow IAT Min,0.14789684116840363,Flow IAT Std,0.139261856675148,Flow Duration,-0.023497240617871284
+294,646723,Botnet,Botnet,True,0.9978427286472467,Flow IAT Min,0.16279976069927216,Flow IAT Std,0.12351003289222717,Flow Duration,-0.023497240617871284
+295,647518,Botnet,Botnet,True,0.9990169141300869,Flow IAT Min,0.1810750663280487,Fwd IAT Max,0.14014896750450134,Flow Duration,-0.023497240617871284
+296,647604,Botnet,Botnet,True,0.998704519306994,Flow IAT Min,0.1691032499074936,Fwd IAT Max,0.13071581721305847,Flow Duration,-0.023497240617871284
+297,651840,Normal,Normal,True,1.0,min_seg_size_forward,0.15486936271190643,Fwd Packet Length Max,0.1095065101981163,Total Length of Fwd Packets,-0.015957536175847054
+298,654304,Botnet,Normal,False,1.0,Bwd IAT Max,0.1325230598449707,Flow Bytes/s,0.12455056607723236,Flow IAT Std,-0.02228778600692749
+299,664347,Botnet,Botnet,True,0.9997118250375874,Flow IAT Min,0.15985837578773499,Fwd IAT Max,0.12557782232761383,Flow Duration,-0.023497240617871284
+300,666418,Botnet,Botnet,True,0.9948381385036978,Flow IAT Min,0.16352364420890808,Fwd IAT Max,0.1274712085723877,Flow Duration,-0.023497240617871284
+301,672799,Botnet,Botnet,True,0.9990169141300869,Flow IAT Min,0.18178758025169373,Fwd IAT Max,0.1400301158428192,Flow Duration,-0.023497240617871284
+302,679329,Botnet,Botnet,True,0.998889382436907,Flow IAT Min,0.14896172285079956,Bwd Packet Length Min,0.11537811905145645,Flow Duration,-0.023497240617871284
+303,683973,Botnet,Normal,False,1.0,Flow Bytes/s,0.1249128133058548,Bwd IAT Min,0.11464038491249084,ACK Flag Count,-0.01710360497236252
+304,688843,Botnet,Normal,False,1.0,Fwd IAT Min,0.18670468032360077,Flow Bytes/s,0.12491104751825333,Fwd IAT Max,-0.030015170574188232
+305,692361,Botnet,Botnet,True,0.9988783439112122,Flow IAT Min,0.21307532489299774,Flow IAT Std,0.14026568830013275,Flow Duration,-0.023497240617871284
+306,692579,Botnet,Botnet,True,0.9990169141300869,Flow IAT Min,0.18361102044582367,Fwd IAT Max,0.14018534123897552,Flow Duration,-0.023497240617871284
+307,693003,Normal,Normal,True,1.0,min_seg_size_forward,0.1798275262117386,ACK Flag Count,0.12591463327407837,Total Length of Bwd Packets,-0.01730991341173649
+308,694256,Botnet,Botnet,True,0.9988783439112122,Flow IAT Min,0.22102318704128265,Flow IAT Std,0.1640523374080658,Flow Duration,-0.023497240617871284
+309,699052,Botnet,Normal,False,1.0,Flow Bytes/s,0.1249128133058548,Bwd IAT Min,0.11500950902700424,Bwd IAT Std,-0.018481524661183357
+310,700138,Botnet,Botnet,True,0.9956947448979911,Flow IAT Min,0.16210566461086273,Fwd IAT Max,0.1276339441537857,Flow Duration,-0.023497240617871284
+311,700339,Botnet,Botnet,True,0.9995677998310147,Flow IAT Min,0.21141687035560608,Flow IAT Std,0.13585905730724335,Flow Duration,-0.023497240617871284
+312,700594,Botnet,Normal,False,1.0,Fwd IAT Min,0.2156321257352829,Flow Bytes/s,0.1249128133058548,Fwd IAT Max,-0.019100647419691086
+313,700627,Botnet,Botnet,True,1.0,Flow IAT Min,0.16479499638080597,Fwd IAT Max,0.12559117376804352,Flow Duration,-0.023497240617871284
+314,701532,Botnet,Normal,False,1.0,Fwd IAT Min,0.19389857351779938,Fwd IAT Std,0.14574973285198212,Fwd IAT Max,-0.03724599629640579
+315,703212,Botnet,Botnet,True,0.9990169141300869,Flow IAT Min,0.18555603921413422,Fwd IAT Max,0.14338335394859314,Flow Duration,-0.023497240617871284
+316,705317,Normal,Normal,True,1.0,min_seg_size_forward,0.18032559752464294,Fwd Packet Length Max,0.10705187171697617,Total Length of Bwd Packets,-0.0092115243896842
+317,728385,Normal,Normal,True,1.0,min_seg_size_forward,0.14785677194595337,Fwd Packets/s,0.12318787723779678,Fwd Packet Length Max,-0.017532391473650932
+318,741804,Normal,Normal,True,1.0,Fwd Packet Length Max,0.15720808506011963,min_seg_size_forward,0.14014936983585358,Total Length of Fwd Packets,-0.025521593168377876
+319,753785,Normal,Normal,True,1.0,Fwd Packet Length Max,0.3171176314353943,min_seg_size_forward,0.10148193687200546,Total Length of Fwd Packets,-0.04181678593158722
+320,776965,Normal,Normal,True,1.0,Init_Win_bytes_forward,0.1834828108549118,Flow Bytes/s,0.13755644857883453,Fwd IAT Min,-0.013777820393443108
+321,874789,Normal,Normal,True,1.0,Init_Win_bytes_forward,0.2020999938249588,Fwd Packet Length Max,0.07370281964540482,Fwd Header Length,-0.00452149985358119
+322,876034,Normal,Normal,True,1.0,Init_Win_bytes_backward,0.21041123569011688,Bwd Packet Length Min,0.08581610023975372,Fwd Packet Length Max,-0.004245118238031864
+323,878630,Normal,Normal,True,1.0,ACK Flag Count,0.11457464098930359,Bwd Packet Length Min,0.11338043957948685,Total Length of Bwd Packets,-0.01638643629848957
+324,881783,Normal,Normal,True,1.0,min_seg_size_forward,0.13708260655403137,Init_Win_bytes_forward,0.13222606480121613,Fwd Packet Length Max,-0.016166530549526215
+325,890775,Normal,Normal,True,1.0,Init_Win_bytes_forward,0.22416971623897552,Fwd Packet Length Max,0.07358886301517487,ACK Flag Count,-0.005244754254817963
+326,937579,Normal,Normal,True,1.0,Init_Win_bytes_backward,0.14220617711544037,min_seg_size_forward,0.12527881562709808,Total Length of Fwd Packets,-0.008922471664845943
+327,939147,Normal,Normal,True,1.0,Init_Win_bytes_backward,0.1387939155101776,Bwd Packet Length Min,0.1122329905629158,ACK Flag Count,-0.008861887268722057
+328,941962,Normal,Normal,True,1.0,Fwd Packet Length Max,0.13966768980026245,Init_Win_bytes_forward,0.12388645857572556,Total Length of Fwd Packets,-0.0257799681276083
+329,943166,Normal,Normal,True,1.0,Init_Win_bytes_backward,0.12339559942483902,ACK Flag Count,0.11459721624851227,Total Length of Bwd Packets,-0.016390079632401466
+330,943200,Normal,Normal,True,1.0,Init_Win_bytes_backward,0.10855065286159515,min_seg_size_forward,0.09134405851364136,Total Length of Fwd Packets,-0.005247445311397314
+331,966283,Normal,Normal,True,1.0,Init_Win_bytes_backward,0.1949910670518875,Flow IAT Min,0.08347947150468826,Flow IAT Max,-0.008728725835680962
+332,1085413,Normal,Normal,True,1.0,min_seg_size_forward,0.14674492180347443,Fwd Packet Length Max,0.14037162065505981,Total Length of Fwd Packets,-0.025266513228416443
+333,1131424,Normal,Normal,True,1.0,min_seg_size_forward,0.17342494428157806,ACK Flag Count,0.1354503482580185,Total Length of Bwd Packets,-0.01805710792541504
+334,1139957,Normal,Normal,True,1.0,Fwd Packet Length Max,0.16345791518688202,Init_Win_bytes_forward,0.13981494307518005,Total Length of Fwd Packets,-0.019271764904260635
+335,1143230,Normal,Normal,True,1.0,Total Length of Bwd Packets,0.28229570388793945,Init_Win_bytes_forward,0.11044006049633026,ACK Flag Count,-0.03579822927713394
+336,1211422,Normal,Normal,True,1.0,Fwd Packet Length Max,0.15793997049331665,Init_Win_bytes_forward,0.134378582239151,Total Length of Fwd Packets,-0.025561491027474403
+337,1241312,Normal,Normal,True,1.0,min_seg_size_forward,0.14511676132678986,Fwd Packet Length Max,0.1406065970659256,Total Length of Fwd Packets,-0.025268632918596268
+338,1252049,Normal,Normal,True,1.0,Total Length of Bwd Packets,0.2802371084690094,Init_Win_bytes_forward,0.10507761687040329,ACK Flag Count,-0.03580450266599655
+339,1311111,Normal,Normal,True,1.0,min_seg_size_forward,0.14855660498142242,Fwd Packets/s,0.12388768047094345,Fwd Packet Length Max,-0.017532391473650932
+340,1311764,Normal,Normal,True,1.0,Bwd Packet Length Min,0.2812242805957794,Fwd Packets/s,0.10378612577915192,Total Length of Bwd Packets,-0.030557582154870033
+341,1323403,Normal,Normal,True,1.0,min_seg_size_forward,0.12010835856199265,Fwd Packet Length Max,0.09150950610637665,Bwd IAT Mean,-0.01146877370774746
+342,1328964,Normal,Normal,True,1.0,Fwd Packet Length Max,0.12827493250370026,Bwd IAT Total,0.1199931800365448,Total Length of Fwd Packets,-0.021314246580004692
+343,1356878,Normal,Normal,True,1.0,Total Length of Bwd Packets,0.28022757172584534,Init_Win_bytes_forward,0.10470058768987656,ACK Flag Count,-0.035804033279418945
+344,1367972,Normal,Normal,True,1.0,Total Length of Bwd Packets,0.2822951376438141,Fwd Packets/s,0.09764578193426132,ACK Flag Count,-0.04415855184197426
+345,1374117,Normal,Normal,True,1.0,Bwd Packet Length Min,0.2812242805957794,Fwd Packets/s,0.10378612577915192,Total Length of Bwd Packets,-0.030557582154870033
+346,1381052,Normal,Normal,True,1.0,Init_Win_bytes_forward,0.1760755032300949,Bwd Packet Length Min,0.07448478043079376,min_seg_size_forward,-0.010270098224282265
+347,1412220,Normal,Normal,True,1.0,Bwd Packet Length Min,0.28260284662246704,Fwd Packets/s,0.09614519774913788,Total Length of Bwd Packets,-0.030453503131866455
+348,1412377,Normal,Normal,True,1.0,Bwd Packet Length Min,0.2826038897037506,Fwd Packets/s,0.09614436328411102,Total Length of Bwd Packets,-0.030453503131866455
+349,1510688,Normal,Normal,True,1.0,Init_Win_bytes_forward,0.1803046315908432,min_seg_size_forward,0.12618452310562134,Fwd Packet Length Max,-0.010176142677664757
+350,1516238,Normal,Normal,True,1.0,min_seg_size_forward,0.1417258381843567,Fwd Packet Length Max,0.11340618133544922,Total Length of Fwd Packets,-0.01945001259446144
+351,1528089,Normal,Normal,True,1.0,min_seg_size_forward,0.10129215568304062,Fwd Packet Length Max,0.0868368148803711,Total Length of Fwd Packets,-0.009163197129964828
+352,1535112,Normal,Normal,True,1.0,min_seg_size_forward,0.18266211450099945,ACK Flag Count,0.1355770379304886,Total Length of Bwd Packets,-0.01807987317442894
+353,1572811,Normal,Normal,True,1.0,Fwd Packet Length Max,0.15747153759002686,min_seg_size_forward,0.14968053996562958,Total Length of Fwd Packets,-0.02525813691318035
+354,1596346,Normal,Normal,True,1.0,min_seg_size_forward,0.09919155389070511,Fwd Packet Length Max,0.08450992405414581,Total Length of Fwd Packets,-0.011490081436932087
+355,1694627,Normal,Normal,True,1.0,Init_Win_bytes_backward,0.1669735163450241,Fwd Packet Length Max,0.11682822555303574,Total Length of Fwd Packets,-0.014032909646630287
+356,1705431,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.19269922375679016,Bwd Packet Length Min,0.12027720361948013,Fwd Packet Length Min,-0.006750000175088644
+357,1706069,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.2120295614004135,Bwd Packet Length Min,0.16516713798046112,Flow Bytes/s,-0.03182736784219742
+358,1706295,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.19269922375679016,Bwd Packet Length Min,0.12027720361948013,Fwd Packet Length Min,-0.006750000175088644
+359,1707749,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.19269922375679016,Bwd Packet Length Min,0.12027720361948013,Fwd Packet Length Min,-0.006750000175088644
+360,1708057,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.2120295614004135,Bwd Packet Length Min,0.16516713798046112,Flow Bytes/s,-0.03182736784219742
+361,1709996,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.19269922375679016,Bwd Packet Length Min,0.12027720361948013,Fwd Packet Length Min,-0.006750000175088644
+362,1712151,Normal,Normal,True,1.0,min_seg_size_forward,0.14181524515151978,Fwd Packet Length Max,0.11340618133544922,Total Length of Fwd Packets,-0.01945001259446144
+363,1712261,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.1920325607061386,Bwd Packet Length Min,0.11561053991317749,Fwd Packet Length Min,-0.001416666666045785
+364,1713235,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.2120295614004135,Bwd Packet Length Min,0.16516713798046112,Flow Bytes/s,-0.03182736784219742
+365,1713761,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.19269922375679016,Bwd Packet Length Min,0.12027720361948013,Fwd Packet Length Min,-0.006750000175088644
+366,1714277,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.2120295614004135,Bwd Packet Length Min,0.16516713798046112,Flow Bytes/s,-0.03182736784219742
+367,1714773,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.19269922375679016,Bwd Packet Length Min,0.12027720361948013,Fwd Packet Length Min,-0.006750000175088644
+368,1716220,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.19329997897148132,Bwd Packet Length Min,0.12087796628475189,Init_Win_bytes_forward,-0.007127160206437111
+369,1716975,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.19269922375679016,Bwd Packet Length Min,0.12027720361948013,Fwd Packet Length Min,-0.006750000175088644
+370,1718621,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.2120295614004135,Bwd Packet Length Min,0.16516713798046112,Flow Bytes/s,-0.03182736784219742
+371,1723783,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.19269922375679016,Bwd Packet Length Min,0.12027720361948013,Fwd Packet Length Min,-0.006750000175088644
+372,1723837,Brute Force,Brute Force,True,1.0,Flow Duration,0.18767261505126953,Flow Bytes/s,0.1648094207048416,Fwd IAT Min,-0.04347677156329155
+373,1725436,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.21179711818695068,Bwd Packet Length Min,0.16386549174785614,Flow Bytes/s,-0.030920865014195442
+374,1725688,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.19269922375679016,Bwd Packet Length Min,0.12027720361948013,Fwd Packet Length Min,-0.006750000175088644
+375,1726409,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.2120295614004135,Bwd Packet Length Min,0.16516713798046112,Flow Bytes/s,-0.03182736784219742
+376,1726728,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.2120295614004135,Bwd Packet Length Min,0.16516713798046112,Flow Bytes/s,-0.03182736784219742
+377,1727139,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.19269922375679016,Bwd Packet Length Min,0.12027720361948013,Fwd Packet Length Min,-0.006750000175088644
+378,1727309,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.19269922375679016,Bwd Packet Length Min,0.12027720361948013,Fwd Packet Length Min,-0.006750000175088644
+379,1728269,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.19269922375679016,Bwd Packet Length Min,0.12027720361948013,Fwd Packet Length Min,-0.006750000175088644
+380,1728280,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.2120295614004135,Bwd Packet Length Min,0.16516713798046112,Flow Bytes/s,-0.03182736784219742
+381,1731925,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.2930889129638672,SYN Flag Count,0.19169695675373077,Bwd Packets/s,-0.07049940526485443
+382,1732233,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.19269922375679016,Bwd Packet Length Min,0.12027720361948013,Fwd Packet Length Min,-0.006750000175088644
+383,1733285,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.21220389008522034,Bwd Packet Length Min,0.1658179610967636,Flow Bytes/s,-0.032791975885629654
+384,1733982,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.19269922375679016,Bwd Packet Length Min,0.12027720361948013,Fwd Packet Length Min,-0.006750000175088644
+385,1735750,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.19269922375679016,Bwd Packet Length Min,0.12027720361948013,Fwd Packet Length Min,-0.006750000175088644
+386,1737450,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.19269922375679016,Bwd Packet Length Min,0.12027720361948013,Fwd Packet Length Min,-0.006750000175088644
+387,1738577,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.2120295614004135,Bwd Packet Length Min,0.16516713798046112,Flow Bytes/s,-0.03182736784219742
+388,1740731,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.2120295614004135,Bwd Packet Length Min,0.16516713798046112,Flow Bytes/s,-0.03182736784219742
+389,1742093,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.19269922375679016,Bwd Packet Length Min,0.12027720361948013,Fwd Packet Length Min,-0.006750000175088644
+390,1742192,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.19269922375679016,Bwd Packet Length Min,0.12027720361948013,Fwd Packet Length Min,-0.006750000175088644
+391,1744178,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.19269922375679016,Bwd Packet Length Min,0.12027720361948013,Fwd Packet Length Min,-0.006750000175088644
+392,1744738,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.19269922375679016,Bwd Packet Length Min,0.12027720361948013,Fwd Packet Length Min,-0.006750000175088644
+393,1746799,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.29982247948646545,SYN Flag Count,0.19169695675373077,Bwd Packets/s,-0.08745557814836502
+394,1749414,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.19269922375679016,Bwd Packet Length Min,0.12027720361948013,Fwd Packet Length Min,-0.006750000175088644
+395,1749650,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.19269922375679016,Bwd Packet Length Min,0.12027720361948013,Fwd Packet Length Min,-0.006750000175088644
+396,1749991,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.2120295614004135,Bwd Packet Length Min,0.16516713798046112,Flow Bytes/s,-0.03182736784219742
+397,1750134,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.19269922375679016,Bwd Packet Length Min,0.12027720361948013,Fwd Packet Length Min,-0.006750000175088644
+398,1750573,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.29982247948646545,SYN Flag Count,0.19169695675373077,Bwd Packets/s,-0.08745557814836502
+399,1750951,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.2930889129638672,SYN Flag Count,0.19169695675373077,Bwd Packets/s,-0.07049940526485443
+400,1751761,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.2930889129638672,SYN Flag Count,0.19169695675373077,Bwd Packets/s,-0.07049940526485443
+401,1751765,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.19269922375679016,Bwd Packet Length Min,0.12027720361948013,Fwd Packet Length Min,-0.006750000175088644
+402,1752600,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.2930889129638672,SYN Flag Count,0.19169695675373077,Bwd Packets/s,-0.07049940526485443
+403,1753345,Normal,Normal,True,1.0,Average Packet Size,0.21896381676197052,Bwd Packets/s,0.08455447107553482,Active Min,-0.02231629006564617
+404,1754318,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.2930889129638672,SYN Flag Count,0.19169695675373077,Bwd Packets/s,-0.07049940526485443
+405,1755084,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.29982247948646545,SYN Flag Count,0.19169695675373077,Bwd Packets/s,-0.08745557814836502
+406,1755235,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.29982247948646545,SYN Flag Count,0.19169695675373077,Bwd Packets/s,-0.08745557814836502
+407,1756423,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.19269922375679016,Bwd Packet Length Min,0.12027720361948013,Fwd Packet Length Min,-0.006750000175088644
+408,1757711,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.19269922375679016,Bwd Packet Length Min,0.12027720361948013,Fwd Packet Length Min,-0.006750000175088644
+409,1758299,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.18835431337356567,Fwd IAT Mean,0.11209553480148315,Init_Win_bytes_forward,-0.018442636355757713
+410,1834799,Normal,Normal,True,1.0,min_seg_size_forward,0.14999954402446747,Fwd Packets/s,0.11146025359630585,Fwd Packet Length Max,-0.020236747339367867
+411,1857038,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.18474234640598297,Fwd IAT Min,0.1126575767993927,Init_Win_bytes_forward,-0.008682777173817158
+412,1858165,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.31398263573646545,min_seg_size_forward,0.1555679589509964,Fwd IAT Mean,-0.0584026537835598
+413,1861720,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.24800163507461548,Flow Bytes/s,0.18335050344467163,Fwd IAT Mean,-0.09595286101102829
+414,1863293,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.31398263573646545,min_seg_size_forward,0.1555679589509964,Fwd IAT Mean,-0.0584026537835598
+415,1869017,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.31398263573646545,min_seg_size_forward,0.1555679589509964,Fwd IAT Mean,-0.0584026537835598
+416,1870038,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.31398263573646545,min_seg_size_forward,0.1555679589509964,Fwd IAT Mean,-0.0584026537835598
+417,1875492,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.1997079700231552,Bwd Packet Length Min,0.11600018292665482,Fwd Packet Length Min,-0.001416666666045785
+418,1876090,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.24800163507461548,Flow Bytes/s,0.18335050344467163,Fwd IAT Mean,-0.09595286101102829
+419,1878652,Normal,Normal,True,1.0,Fwd Packets/s,0.10950484871864319,Bwd Packet Length Min,0.0824233815073967,Fwd Packet Length Max,-0.0097259022295475
+420,1879396,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.24800163507461548,Flow Bytes/s,0.18335050344467163,Fwd IAT Mean,-0.09595286101102829
+421,1879466,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.1997079700231552,Bwd Packet Length Min,0.11600018292665482,Fwd Packet Length Min,-0.001416666666045785
+422,1883148,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.1997079700231552,Bwd Packet Length Min,0.11600018292665482,Fwd Packet Length Min,-0.001416666666045785
+423,1883935,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.24800163507461548,Flow Bytes/s,0.18335050344467163,Fwd IAT Mean,-0.09595286101102829
+424,1884534,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.24800163507461548,Flow Bytes/s,0.18335050344467163,Fwd IAT Mean,-0.09595286101102829
+425,1884671,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.1997079700231552,Bwd Packet Length Min,0.11600018292665482,Fwd Packet Length Min,-0.001416666666045785
+426,1887074,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.24800163507461548,Flow Bytes/s,0.18335050344467163,Fwd IAT Mean,-0.09595286101102829
+427,1887902,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.1997079700231552,Bwd Packet Length Min,0.11600018292665482,Fwd Packet Length Min,-0.001416666666045785
+428,1891259,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.1997079700231552,Bwd Packet Length Min,0.11600018292665482,Fwd Packet Length Min,-0.001416666666045785
+429,1892768,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.1997079700231552,Bwd Packet Length Min,0.11600018292665482,Fwd Packet Length Min,-0.001416666666045785
+430,1897100,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.31398263573646545,min_seg_size_forward,0.1555679589509964,Fwd IAT Mean,-0.0584026537835598
+431,1899195,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.1997079700231552,Bwd Packet Length Min,0.11600018292665482,Fwd Packet Length Min,-0.001416666666045785
+432,1899497,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.24800163507461548,Flow Bytes/s,0.18335050344467163,Fwd IAT Mean,-0.09595286101102829
+433,1923747,Normal,Normal,True,1.0,min_seg_size_forward,0.09170129150152206,Fwd Packet Length Max,0.0868368148803711,Total Length of Fwd Packets,-0.009163197129964828
+434,1929466,Normal,Normal,True,1.0,min_seg_size_forward,0.15897905826568604,Fwd Packets/s,0.1213950365781784,Fwd Packet Length Max,-0.022818922996520996
+435,1946059,Normal,Normal,True,1.0,Init_Win_bytes_backward,0.13653983175754547,min_seg_size_forward,0.08280420303344727,Total Length of Fwd Packets,-0.008919719606637955
+436,1963017,Normal,Normal,True,1.0,Init_Win_bytes_backward,0.11733489483594894,min_seg_size_forward,0.10012830048799515,Total Length of Fwd Packets,-0.005247445311397314
+437,1969935,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.1997079700231552,Bwd Packet Length Min,0.11600018292665482,Fwd Packet Length Min,-0.001416666666045785
+438,1970803,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.31398263573646545,min_seg_size_forward,0.1555679589509964,Fwd IAT Mean,-0.0584026537835598
+439,1971174,Normal,Normal,True,1.0,Fwd Packet Length Max,0.15783092379570007,min_seg_size_forward,0.14965838193893433,Total Length of Fwd Packets,-0.025290699675679207
+440,1972607,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.24800163507461548,Flow Bytes/s,0.18335050344467163,Fwd IAT Mean,-0.09595286101102829
+441,1974299,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.24800163507461548,Flow Bytes/s,0.18335050344467163,Fwd IAT Mean,-0.09595286101102829
+442,1976023,Normal,Normal,True,1.0,Total Length of Bwd Packets,0.28231310844421387,Bwd Packet Length Min,0.1726473569869995,ACK Flag Count,-0.03580427169799805
+443,1982749,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.1997079700231552,Bwd Packet Length Min,0.11600018292665482,Fwd Packet Length Min,-0.001416666666045785
+444,1984869,Normal,Normal,True,1.0,Fwd Packet Length Max,0.1754762828350067,min_seg_size_forward,0.16935592889785767,Fwd IAT Std,-0.008063944056630135
+445,1988433,Normal,Normal,True,1.0,Init_Win_bytes_backward,0.16995584964752197,Init_Win_bytes_forward,0.11621090024709702,Fwd Packet Length Max,-0.004375665448606014
+446,1991518,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.1997079700231552,Bwd Packet Length Min,0.11600018292665482,Fwd Packet Length Min,-0.001416666666045785
+447,1996361,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.1997079700231552,Bwd Packet Length Min,0.11600018292665482,Fwd Packet Length Min,-0.001416666666045785
+448,2000263,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.1997079700231552,Bwd Packet Length Min,0.11600018292665482,Fwd Packet Length Min,-0.001416666666045785
+449,2013518,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.1997079700231552,Bwd Packet Length Min,0.11600018292665482,Fwd Packet Length Min,-0.001416666666045785
+450,2022580,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.31398263573646545,min_seg_size_forward,0.1555679589509964,Fwd IAT Mean,-0.0584026537835598
+451,2022931,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.24800163507461548,Flow Bytes/s,0.18335050344467163,Fwd IAT Mean,-0.09595286101102829
+452,2037329,Normal,Normal,True,1.0,min_seg_size_forward,0.16771645843982697,Fwd Packet Length Max,0.10927152633666992,Total Length of Fwd Packets,-0.01595541462302208
+453,2041737,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.1997079700231552,Bwd Packet Length Min,0.11600018292665482,Fwd Packet Length Min,-0.001416666666045785
+454,2043285,Normal,Normal,True,1.0,Flow Bytes/s,0.15479600429534912,Init_Win_bytes_forward,0.12252505868673325,ACK Flag Count,-0.0136481411755085
+455,2045431,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.31398263573646545,min_seg_size_forward,0.1555679589509964,Fwd IAT Mean,-0.0584026537835598
+456,2049212,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.1997079700231552,Bwd Packet Length Min,0.11600018292665482,Fwd Packet Length Min,-0.001416666666045785
+457,2063297,Normal,Normal,True,1.0,Total Length of Bwd Packets,0.2802276015281677,Init_Win_bytes_forward,0.10507439076900482,ACK Flag Count,-0.03580393269658089
+458,2063371,Normal,Normal,True,1.0,Fwd Packets/s,0.13257284462451935,Init_Win_bytes_forward,0.11187645047903061,Fwd Packet Length Max,-0.009720288217067719
+459,2064044,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.31398263573646545,min_seg_size_forward,0.1555679589509964,Fwd IAT Mean,-0.0584026537835598
+460,2066548,Normal,Normal,True,1.0,Total Length of Fwd Packets,0.21855786442756653,min_seg_size_forward,0.11975980550050735,Fwd Packet Length Max,-0.039551764726638794
+461,2083954,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.31398263573646545,min_seg_size_forward,0.1555679589509964,Fwd IAT Mean,-0.0584026537835598
+462,2088459,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.1997079700231552,Bwd Packet Length Min,0.11600018292665482,Fwd Packet Length Min,-0.001416666666045785
+463,2093957,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.1997079700231552,Bwd Packet Length Min,0.11600018292665482,Fwd Packet Length Min,-0.001416666666045785
+464,2094989,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.1997079700231552,Bwd Packet Length Min,0.11600018292665482,Fwd Packet Length Min,-0.001416666666045785
+465,2097797,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.24800163507461548,Flow Bytes/s,0.18335050344467163,Fwd IAT Mean,-0.09595286101102829
+466,2105444,Brute Force,Brute Force,True,1.0,Flow Duration,0.18762613832950592,min_seg_size_forward,0.16289344429969788,Fwd IAT Min,-0.050021104514598846
+467,2105926,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.24800163507461548,Flow Bytes/s,0.18335050344467163,Fwd IAT Mean,-0.09595286101102829
+468,2111895,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.24800163507461548,Flow Bytes/s,0.18335050344467163,Fwd IAT Mean,-0.09595286101102829
+469,2114911,Normal,Normal,True,1.0,Init_Win_bytes_backward,0.18876056373119354,Init_Win_bytes_forward,0.1225070133805275,Fwd Packet Length Max,-0.004375665448606014
+470,2118202,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.24800163507461548,Flow Bytes/s,0.18335050344467163,Fwd IAT Mean,-0.09595286101102829
+471,2133074,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.1997079700231552,Bwd Packet Length Min,0.11600018292665482,Fwd Packet Length Min,-0.001416666666045785
+472,2136285,Brute Force,Brute Force,True,0.9995780008363985,min_seg_size_forward,0.1997079700231552,Bwd Packet Length Min,0.11600018292665482,Fwd Packet Length Min,-0.001416666666045785
+473,2137581,Brute Force,Brute Force,True,1.0,Init_Win_bytes_forward,0.24800163507461548,Flow Bytes/s,0.18335050344467163,Fwd IAT Mean,-0.09595286101102829
+474,2147811,Normal,Normal,True,1.0,min_seg_size_forward,0.1418246328830719,Fwd Packet Length Max,0.11330738663673401,Total Length of Fwd Packets,-0.01954880729317665
+475,2166771,Normal,Normal,True,1.0,Total Length of Bwd Packets,0.2814302146434784,Init_Win_bytes_forward,0.10739532858133316,ACK Flag Count,-0.035768941044807434
+476,2168786,Normal,Normal,True,1.0,Total Length of Bwd Packets,0.2814302146434784,Init_Win_bytes_forward,0.09719148278236389,ACK Flag Count,-0.035768941044807434
+477,2184826,Normal,Normal,True,1.0,min_seg_size_forward,0.13865317404270172,Fwd Packet Length Max,0.13864697515964508,Total Length of Fwd Packets,-0.025292975828051567
+478,2256649,Normal,Normal,True,1.0,min_seg_size_forward,0.17527510225772858,Total Length of Fwd Packets,0.07933056354522705,Fwd Packet Length Max,-0.01614213176071644
+479,2472826,Normal,Normal,True,1.0,min_seg_size_forward,0.16630218923091888,Average Packet Size,0.09007974714040756,Total Length of Fwd Packets,-0.008959189057350159
+480,2487685,Normal,Normal,True,1.0,min_seg_size_forward,0.16604232788085938,Fwd Packets/s,0.11317580938339233,Fwd Packet Length Max,-0.014950215816497803
+481,2495165,Normal,Normal,True,1.0,Init_Win_bytes_forward,0.1691034883260727,min_seg_size_forward,0.13136990368366241,Total Length of Bwd Packets,-0.00813997257500887
+482,2506629,Normal,Normal,True,1.0,Init_Win_bytes_backward,0.10855065286159515,min_seg_size_forward,0.09134405851364136,Total Length of Fwd Packets,-0.005247445311397314
+483,2515273,Normal,Normal,True,1.0,min_seg_size_forward,0.14785686135292053,Fwd Packets/s,0.1231878325343132,Fwd Packet Length Max,-0.017532391473650932
+484,2533688,Normal,Normal,True,1.0,min_seg_size_forward,0.17729239165782928,Fwd Packet Length Max,0.11199957132339478,Total Length of Fwd Packets,-0.011922996491193771
+485,2553991,Normal,Normal,True,1.0,Init_Win_bytes_backward,0.18855564296245575,min_seg_size_forward,0.12462230771780014,Fwd Packet Length Max,-0.011002955958247185
+486,2564056,Normal,Normal,True,1.0,Init_Win_bytes_backward,0.11499952524900436,min_seg_size_forward,0.10604176670312881,Total Length of Fwd Packets,-0.006340442690998316
+487,2590832,Normal,Normal,True,1.0,min_seg_size_forward,0.15151861310005188,Init_Win_bytes_forward,0.12527570128440857,Fwd Packet Length Max,-0.011297736316919327
+488,2593115,Normal,Normal,True,1.0,Fwd Packet Length Max,0.16345791518688202,min_seg_size_forward,0.1614529937505722,Total Length of Fwd Packets,-0.019271764904260635
+489,2604309,Normal,Normal,True,1.0,Init_Win_bytes_backward,0.188560351729393,min_seg_size_forward,0.15209366381168365,Total Length of Bwd Packets,-0.01798482984304428
+490,2623395,Normal,Normal,True,1.0,min_seg_size_forward,0.14944124221801758,Fwd Packet Length Max,0.11340618133544922,Total Length of Fwd Packets,-0.01945001259446144
+491,2630852,Normal,Normal,True,1.0,Fwd Packet Length Max,0.3171176314353943,min_seg_size_forward,0.10148192942142487,Total Length of Fwd Packets,-0.041816793382167816
+492,2636349,Normal,Normal,True,1.0,Init_Win_bytes_backward,0.18157997727394104,Fwd Packet Length Max,0.11699874699115753,Total Length of Fwd Packets,-0.014101778157055378
+493,2672372,Normal,Normal,True,1.0,min_seg_size_forward,0.14985352754592896,Init_Win_bytes_backward,0.1487477868795395,Total Length of Bwd Packets,-0.01863769069314003
+494,2701416,Normal,Normal,True,1.0,Flow Packets/s,0.08982373774051666,Flow IAT Min,0.08905816823244095,Flow IAT Max,-0.02326609008014202
+495,2737464,Normal,Normal,True,1.0,Init_Win_bytes_backward,0.19031578302383423,min_seg_size_forward,0.15729789435863495,Total Length of Fwd Packets,-0.014032585546374321
+496,2758508,Normal,Normal,True,1.0,Flow Bytes/s,0.14584043622016907,Init_Win_bytes_forward,0.1327592134475708,ACK Flag Count,-0.013647234067320824
+497,2763858,Normal,Normal,True,1.0,min_seg_size_forward,0.15337002277374268,Init_Win_bytes_backward,0.1356755793094635,Total Length of Bwd Packets,-0.01809656247496605
+498,2802549,Normal,Normal,True,1.0,min_seg_size_forward,0.14674492180347443,Fwd Packet Length Max,0.14037162065505981,Total Length of Fwd Packets,-0.025266513228416443
+499,2827432,Normal,Normal,True,1.0,Fwd Packets/s,0.13257256150245667,Init_Win_bytes_forward,0.1117088794708252,Fwd Packet Length Max,-0.009720288217067719

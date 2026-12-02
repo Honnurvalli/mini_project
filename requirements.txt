@@ -1,0 +1,11 @@
+# Runtime dependencies for XAI-NIDS Streamlit Dashboard
+# Supported Python version: 3.13 (verified on Python 3.13.7)
+pandas==3.1.0
+numpy==2.5.4
+scikit-learn==1.9.1
+shap==0.54.1
+streamlit==1.66.1
+pyarrow==26.0.0
+matplotlib==3.11.2
+plotly==7.1.0
+joblib==1.6.0

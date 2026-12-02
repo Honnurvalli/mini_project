@@ -1,0 +1,71 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local environment variables
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+!.env.example
+
+# IDE and operating system files
+.vscode/
+.idea/
+.history/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Build and packaging output
+build/
+dist/
+*.egg-info/
+
+# Dataset contents (retain folder markers)
+dataset/raw/*
+!dataset/raw/.gitkeep
+dataset/processed/*
+!dataset/processed/.gitkeep
+
+
+# Generated report figures (retain folder marker and approved publication assets only)
+results/figures/*
+!results/figures/.gitkeep
+!results/figures/fig_5_1_system_architecture.png
+!results/figures/fig_9_1_supervised_comparison.png
+!results/figures/fig_9_2_baseline_vs_h9_comparison.png
+!results/figures/source/
+results/figures/source/*
+!results/figures/source/fig_5_1_system_architecture.mmd
+!results/figures/source/generate_architecture_diagram.py
+!results/figures/source/generate_experimental_figures.py
+
+# Stage 2 screening model binaries (retain Candidate H9 benchmark and Stage-2 Cascade)
+models/experiments/*.joblib
+!models/experiments/if_candidate_H9.joblib
+!models/experiments/hgbc_regdeep_g0.5.joblib
+
+# Release build packages (created out-of-band, excluded from Git source tree)
+release/
+
+# Archived development scripts, screening binaries, and historical phase logs
+/archive/
+/docs/archive/
+
+# Temporary and log files
+*.tmp
+*.temp
+*.log
+# Temporary development scripts
+scratch/

@@ -1,0 +1,3917 @@
+{
+  "metadata": {
+    "experiment_id": "STAGE2_PROMPT07_HYPERPARAMETER_GRID",
+    "stage": "Stage 2 \u2014 Focused Hyperparameter Grid (H0\u2013H11)",
+    "execution_timestamp_utc": "2026-11-12T18:27:34.319351+00:00",
+    "fits_executed_count": 11,
+    "reused_fits_count": 1,
+    "random_seed": 42,
+    "base_representation": "T0 (Raw unscaled features)",
+    "base_feature_set": "F0 (All 76 baseline features)",
+    "base_subspace_ratio": "S2 (max_features = 0.50, 38 features/tree)",
+    "hyperparameters_fixed": {
+      "max_features": 0.5,
+      "contamination": "auto",
+      "bootstrap": false,
+      "random_state": 42,
+      "n_jobs": 1
+    },
+    "training_sampling": {
+      "source_partition": "dataset/processed/train_features.parquet",
+      "sample_size": 100000,
+      "class": "Normal",
+      "day_stratification_counts": {
+        "03/07/2017": 23344,
+        "6/7/2017": 20065,
+        "5/7/2017": 19359,
+        "4/7/2017": 19020,
+        "7/7/2017": 18212
+      }
+    },
+    "validation_partitions": {
+      "parent_validation_total": 386378,
+      "parent_validation_normal": 340965,
+      "parent_validation_attacks": 45413,
+      "V_cal_normal": 170482,
+      "V_eval_normal": 170483,
+      "V_attack": 45413,
+      "V_eval_pool_total": 215896,
+      "exact_normal_sample_weight": 1.999994134312512,
+      "attack_sample_weight": 1.0,
+      "unweighted_pool_attack_prevalence_pct": 21.034664838626004,
+      "reconstructed_weighted_attack_prevalence_pct": 11.753515986935074
+    },
+    "frozen_baseline_reference": {
+      "source_artifact": "results/experiments/baseline_validation_reference.json",
+      "sha256": "C810B6ACD473C9176B9C8FBFC24E5EBA51E29BB27E8C3469F72C76D70C68D957",
+      "wAP": 0.18001144965492344,
+      "roc_auc": 0.6352840482813571,
+      "recall_1pct": 0.01770418162200251,
+      "eval_fpr_1pct": 0.010229758978901122
+    },
+    "grid_evaluated": [
+      {
+        "cid": "H0",
+        "max_samples": 256,
+        "n_estimators": 100
+      },
+      {
+        "cid": "H1",
+        "max_samples": 256,
+        "n_estimators": 200
+      },
+      {
+        "cid": "H2",
+        "max_samples": 256,
+        "n_estimators": 300
+      },
+      {
+        "cid": "H3",
+        "max_samples": 512,
+        "n_estimators": 100
+      },
+      {
+        "cid": "H4",
+        "max_samples": 512,
+        "n_estimators": 200
+      },
+      {
+        "cid": "H5",
+        "max_samples": 512,
+        "n_estimators": 300
+      },
+      {
+        "cid": "H6",
+        "max_samples": 1024,
+        "n_estimators": 100
+      },
+      {
+        "cid": "H7",
+        "max_samples": 1024,
+        "n_estimators": 200
+      },
+      {
+        "cid": "H8",
+        "max_samples": 1024,
+        "n_estimators": 300
+      },
+      {
+        "cid": "H9",
+        "max_samples": 2048,
+        "n_estimators": 100
+      },
+      {
+        "cid": "H10",
+        "max_samples": 2048,
+        "n_estimators": 200
+      },
+      {
+        "cid": "H11",
+        "max_samples": 2048,
+        "n_estimators": 300
+      }
+    ]
+  },
+  "advancement_decision": {
+    "champion_candidate_id": "H9",
+    "champion_hyperparameters": {
+      "max_samples": 2048,
+      "n_estimators": 100,
+      "max_depth": 11,
+      "max_features": 0.5
+    },
+    "runner_up_candidate_id": "H10",
+    "runner_up_hyperparameters": {
+      "max_samples": 2048,
+      "n_estimators": 200,
+      "max_depth": 11,
+      "max_features": 0.5
+    },
+    "decision_rationale": "Candidate H9 (s=2048, n=100) achieves highest wAP (0.269529) among gate-qualified candidates.",
+    "qualified_candidates": [
+      "H0",
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "H5",
+      "H6",
+      "H7",
+      "H8",
+      "H9",
+      "H10",
+      "H11"
+    ],
+    "advancement_recommendation": "Advance Champion Candidate H9 (s=2048, n=100) and Runner-Up Candidate H10 (s=2048, n=200) to Funnel Stage 5 (Targeted Interaction Confirmation Matrix)."
+  },
+  "candidates": {
+    "H0": {
+      "candidate_id": "H0",
+      "max_samples": 256,
+      "max_depth": 8,
+      "n_estimators": 100,
+      "subspace_ratio": 0.5,
+      "effective_features": 38,
+      "model_artifact_path": "C:\\Users\\User\\OneDrive\\Documents\\Explainable_AI_NIDS\\models\\experiments\\if_candidate_S2.joblib",
+      "source": "Reused directly from if_candidate_S2 without refitting",
+      "telemetry": {
+        "training_fit_duration_sec": 8.598900599987246,
+        "val_scoring_duration_sec": 10.20014590001665,
+        "scoring_throughput_fps": 37879.654250766085,
+        "peak_python_allocation_mb": 11.146492958068848,
+        "process_rss_mb": 1130.7421875
+      },
+      "ranking_metrics": {
+        "prevalence_adjusted_average_precision_wAP": 0.19592594700015534,
+        "unweighted_pool_average_precision": 0.3219996794101492,
+        "roc_auc_score": 0.658476247547064,
+        "unweighted_pool_roc_auc": 0.6584762475471753
+      },
+      "multi_budget_threshold_evaluations": {
+        "budget_1.0pct": {
+          "nominal_budget_pct": 1.0,
+          "threshold_A": 0.147382915019989,
+          "threshold_raw_S": -0.147382915019989,
+          "cal_flagged_count": 1705,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.010001055829940991,
+          "achieved_cal_fpr_pct": 1.000105582994099,
+          "eval_flagged_count": 1705,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.010000997166872944,
+          "independent_eval_fpr_pct": 1.0000997166872945,
+          "alerts_per_100k_normal": 1000.0997166872944,
+          "attack_recall": 0.052562041706119396,
+          "attack_recall_pct": 5.25620417061194,
+          "prevalence_adjusted_precision": 0.41176541626094904,
+          "prevalence_adjusted_precision_pct": 41.1765416260949,
+          "unweighted_pool_precision": 0.5833333333333334,
+          "prevalence_adjusted_f1": 0.09322399789753817,
+          "unweighted_pool_f1": 0.09643470356529643,
+          "confusion_matrix_raw": {
+            "tn": 168778,
+            "fp": 1705,
+            "fn": 43026,
+            "tp": 2387
+          },
+          "confusion_matrix_weighted": {
+            "tn": 337555.01000099716,
+            "fp": 3409.989999002833,
+            "fn": 43026.0,
+            "tp": 2387.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 2387,
+              "recall": 0.12429702145386377,
+              "recall_pct": 12.429702145386377
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            }
+          }
+        },
+        "budget_1.5pct": {
+          "nominal_budget_pct": 1.5,
+          "threshold_A": 0.11646449565887451,
+          "threshold_raw_S": -0.11646449565887451,
+          "cal_flagged_count": 2558,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.015004516605858683,
+          "achieved_cal_fpr_pct": 1.5004516605858684,
+          "eval_flagged_count": 2628,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.015415026718206508,
+          "independent_eval_fpr_pct": 1.5415026718206508,
+          "alerts_per_100k_normal": 1541.502671820651,
+          "attack_recall": 0.06956157928346508,
+          "attack_recall_pct": 6.956157928346508,
+          "prevalence_adjusted_precision": 0.37540175719882934,
+          "prevalence_adjusted_precision_pct": 37.54017571988293,
+          "unweighted_pool_precision": 0.5458786936236392,
+          "prevalence_adjusted_f1": 0.11737389108496837,
+          "unweighted_pool_f1": 0.1233984375,
+          "confusion_matrix_raw": {
+            "tn": 167855,
+            "fp": 2628,
+            "fn": 42254,
+            "tp": 3159
+          },
+          "confusion_matrix_weighted": {
+            "tn": 335709.0154150267,
+            "fp": 5255.984584973282,
+            "fn": 42254.0,
+            "tp": 3159.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 3155,
+              "recall": 0.16428868985627995,
+              "recall_pct": 16.428868985627997
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 4,
+              "recall": 0.013559322033898305,
+              "recall_pct": 1.3559322033898304
+            }
+          }
+        },
+        "budget_2.0pct": {
+          "nominal_budget_pct": 2.0,
+          "threshold_A": 0.10099262744188309,
+          "threshold_raw_S": -0.10099262744188309,
+          "cal_flagged_count": 3410,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.020002111659881982,
+          "achieved_cal_fpr_pct": 2.000211165988198,
+          "eval_flagged_count": 3404,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.019966800208818476,
+          "independent_eval_fpr_pct": 1.9966800208818476,
+          "alerts_per_100k_normal": 1996.6800208818477,
+          "attack_recall": 0.06978178054742035,
+          "attack_recall_pct": 6.978178054742035,
+          "prevalence_adjusted_precision": 0.3176311859355063,
+          "prevalence_adjusted_precision_pct": 31.763118593550633,
+          "unweighted_pool_precision": 0.48212383995131597,
+          "prevalence_adjusted_f1": 0.11442502770719823,
+          "unweighted_pool_f1": 0.12191743931058362,
+          "confusion_matrix_raw": {
+            "tn": 167079,
+            "fp": 3404,
+            "fn": 42244,
+            "tp": 3169
+          },
+          "confusion_matrix_weighted": {
+            "tn": 334157.0199668002,
+            "fp": 6807.980033199791,
+            "fn": 42244.0,
+            "tp": 3169.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 2,
+              "recall": 8.389613658291036e-05,
+              "recall_pct": 0.008389613658291035
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 3161,
+              "recall": 0.16460112476567382,
+              "recall_pct": 16.46011247656738
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 6,
+              "recall": 0.020338983050847456,
+              "recall_pct": 2.0338983050847457
+            }
+          }
+        },
+        "budget_3.0pct": {
+          "nominal_budget_pct": 3.0,
+          "threshold_A": 0.0795770138502121,
+          "threshold_raw_S": -0.0795770138502121,
+          "cal_flagged_count": 5115,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.03000316748982297,
+          "achieved_cal_fpr_pct": 3.0003167489822973,
+          "eval_flagged_count": 5044,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.029586527688977786,
+          "independent_eval_fpr_pct": 2.9586527688977786,
+          "alerts_per_100k_normal": 2958.6527688977785,
+          "attack_recall": 0.07220399445092815,
+          "attack_recall_pct": 7.220399445092815,
+          "prevalence_adjusted_precision": 0.24530614631236086,
+          "prevalence_adjusted_precision_pct": 24.530614631236087,
+          "unweighted_pool_precision": 0.3939685209659978,
+          "prevalence_adjusted_f1": 0.11156861689227766,
+          "unweighted_pool_f1": 0.12204108977221974,
+          "confusion_matrix_raw": {
+            "tn": 165439,
+            "fp": 5044,
+            "fn": 42134,
+            "tp": 3279
+          },
+          "confusion_matrix_weighted": {
+            "tn": 330877.0295865277,
+            "fp": 10087.97041347231,
+            "fn": 42134.0,
+            "tp": 3279.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 3,
+              "recall": 0.00012584420487436553,
+              "recall_pct": 0.012584420487436554
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 3269,
+              "recall": 0.1702249531347636,
+              "recall_pct": 17.02249531347636
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        }
+      },
+      "mae_transitions": {
+        "1.0%_to_1.5%": {
+          "from_budget_pct": 1.0,
+          "to_budget_pct": 1.5,
+          "delta_recall": 0.016999537577345687,
+          "delta_recall_pct": 1.6999537577345687,
+          "delta_eval_fpr": 0.005414029551333565,
+          "delta_eval_fpr_pct": 0.5414029551333565,
+          "delta_f1_weighted": 0.024149893187430202,
+          "mae_ratio": 3.1399048372682823,
+          "decision": "REJECTED (MAE 3.14 < hurdle 10.0)"
+        },
+        "1.5%_to_2.0%": {
+          "from_budget_pct": 1.5,
+          "to_budget_pct": 2.0,
+          "delta_recall": 0.00022020126395526363,
+          "delta_recall_pct": 0.022020126395526363,
+          "delta_eval_fpr": 0.004551773490611968,
+          "delta_eval_fpr_pct": 0.4551773490611968,
+          "delta_f1_weighted": -0.0029488633777701445,
+          "mae_ratio": 0.048377025880006704,
+          "decision": "REJECTED (Recall gain below 0.50% hurdle)"
+        },
+        "2.0%_to_3.0%": {
+          "from_budget_pct": 2.0,
+          "to_budget_pct": 3.0,
+          "delta_recall": 0.0024222139035078027,
+          "delta_recall_pct": 0.24222139035078027,
+          "delta_eval_fpr": 0.00961972748015931,
+          "delta_eval_fpr_pct": 0.961972748015931,
+          "delta_f1_weighted": -0.0028564108149205653,
+          "mae_ratio": 0.2517965200681225,
+          "decision": "REJECTED (Recall gain below 0.50% hurdle)"
+        }
+      },
+      "advancement_gates": {
+        "gate_1_wAP": {
+          "value": 0.19592594700015534,
+          "target": 0.18001144965492344,
+          "passed": true
+        },
+        "gate_2_recall_1pct": {
+          "value": 0.052562041706119396,
+          "target": 0.01770418162200251,
+          "passed": true
+        },
+        "gate_3_eval_fpr_1pct": {
+          "value": 0.010000997166872944,
+          "target": 0.011,
+          "passed": true
+        },
+        "all_gates_passed": true
+      }
+    },
+    "H1": {
+      "candidate_id": "H1",
+      "max_samples": 256,
+      "max_depth": 8,
+      "n_estimators": 200,
+      "subspace_ratio": 0.5,
+      "effective_features": 38,
+      "model_artifact_path": "C:\\Users\\User\\OneDrive\\Documents\\Explainable_AI_NIDS\\models\\experiments\\if_candidate_H1.joblib",
+      "source": "Fitted in Stage 2 Prompt 07 (New fit #1)",
+      "telemetry": {
+        "training_fit_duration_sec": 16.99952149996534,
+        "val_scoring_duration_sec": 20.36353600001894,
+        "scoring_throughput_fps": 18974.01315761863,
+        "peak_python_allocation_mb": 11.134627342224121,
+        "process_rss_mb": 1136.4609375
+      },
+      "ranking_metrics": {
+        "prevalence_adjusted_average_precision_wAP": 0.19933293672774816,
+        "unweighted_pool_average_precision": 0.32726258461007196,
+        "roc_auc_score": 0.6741602459960784,
+        "unweighted_pool_roc_auc": 0.6741602459961016
+      },
+      "multi_budget_threshold_evaluations": {
+        "budget_1.0pct": {
+          "nominal_budget_pct": 1.0,
+          "threshold_A": 0.14346937835216522,
+          "threshold_raw_S": -0.14346937835216522,
+          "cal_flagged_count": 1705,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.010001055829940991,
+          "achieved_cal_fpr_pct": 1.000105582994099,
+          "eval_flagged_count": 1723,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.01010657954165518,
+          "independent_eval_fpr_pct": 1.010657954165518,
+          "alerts_per_100k_normal": 1010.657954165518,
+          "attack_recall": 0.04936912337876819,
+          "attack_recall_pct": 4.936912337876819,
+          "prevalence_adjusted_precision": 0.39416385085236855,
+          "prevalence_adjusted_precision_pct": 39.416385085236854,
+          "unweighted_pool_precision": 0.5654476670870113,
+          "prevalence_adjusted_f1": 0.08774781093971198,
+          "unweighted_pool_f1": 0.09080967232370692,
+          "confusion_matrix_raw": {
+            "tn": 168760,
+            "fp": 1723,
+            "fn": 43171,
+            "tp": 2242
+          },
+          "confusion_matrix_weighted": {
+            "tn": 337519.0101065795,
+            "fp": 3445.9898934204584,
+            "fn": 43171.0,
+            "tp": 2242.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 2239,
+              "recall": 0.11659029368881484,
+              "recall_pct": 11.659029368881484
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 3,
+              "recall": 0.010169491525423728,
+              "recall_pct": 1.0169491525423728
+            }
+          }
+        },
+        "budget_1.5pct": {
+          "nominal_budget_pct": 1.5,
+          "threshold_A": 0.11287655681371689,
+          "threshold_raw_S": -0.11287655681371689,
+          "cal_flagged_count": 2558,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.015004516605858683,
+          "achieved_cal_fpr_pct": 1.5004516605858684,
+          "eval_flagged_count": 2589,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.015186264906178328,
+          "independent_eval_fpr_pct": 1.5186264906178328,
+          "alerts_per_100k_normal": 1518.6264906178328,
+          "attack_recall": 0.06938541827230088,
+          "attack_recall_pct": 6.938541827230088,
+          "prevalence_adjusted_precision": 0.3783174144829513,
+          "prevalence_adjusted_precision_pct": 37.83174144829513,
+          "unweighted_pool_precision": 0.5489547038327526,
+          "prevalence_adjusted_f1": 0.11726399800532444,
+          "unweighted_pool_f1": 0.1231990303599007,
+          "confusion_matrix_raw": {
+            "tn": 167894,
+            "fp": 2589,
+            "fn": 42262,
+            "tp": 3151
+          },
+          "confusion_matrix_weighted": {
+            "tn": 335787.0151862649,
+            "fp": 5177.984813735094,
+            "fn": 42262.0,
+            "tp": 3151.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 3145,
+              "recall": 0.16376796500729016,
+              "recall_pct": 16.376796500729014
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 6,
+              "recall": 0.020338983050847456,
+              "recall_pct": 2.0338983050847457
+            }
+          }
+        },
+        "budget_2.0pct": {
+          "nominal_budget_pct": 2.0,
+          "threshold_A": 0.09809659421443939,
+          "threshold_raw_S": -0.09809659421443939,
+          "cal_flagged_count": 3410,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.020002111659881982,
+          "achieved_cal_fpr_pct": 2.000211165988198,
+          "eval_flagged_count": 3372,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.01977909820920561,
+          "independent_eval_fpr_pct": 1.977909820920561,
+          "alerts_per_100k_normal": 1977.909820920561,
+          "attack_recall": 0.07022218307533085,
+          "attack_recall_pct": 7.022218307533085,
+          "prevalence_adjusted_precision": 0.32105168127583295,
+          "prevalence_adjusted_precision_pct": 32.1051681275833,
+          "unweighted_pool_precision": 0.48605395518975764,
+          "prevalence_adjusted_f1": 0.11523872148516662,
+          "unweighted_pool_f1": 0.12271520375572402,
+          "confusion_matrix_raw": {
+            "tn": 167111,
+            "fp": 3372,
+            "fn": 42224,
+            "tp": 3189
+          },
+          "confusion_matrix_weighted": {
+            "tn": 334221.0197790982,
+            "fp": 6743.980220901791,
+            "fn": 42224.0,
+            "tp": 3189.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 3,
+              "recall": 0.00012584420487436553,
+              "recall_pct": 0.012584420487436554
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 3179,
+              "recall": 0.16553842949385544,
+              "recall_pct": 16.553842949385544
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        },
+        "budget_3.0pct": {
+          "nominal_budget_pct": 3.0,
+          "threshold_A": 0.07547647505998611,
+          "threshold_raw_S": -0.07547647505998611,
+          "cal_flagged_count": 5115,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.03000316748982297,
+          "achieved_cal_fpr_pct": 3.0003167489822973,
+          "eval_flagged_count": 5062,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.029692110063760022,
+          "independent_eval_fpr_pct": 2.9692110063760024,
+          "alerts_per_100k_normal": 2969.2110063760024,
+          "attack_recall": 0.07330500077070443,
+          "attack_recall_pct": 7.330500077070442,
+          "prevalence_adjusted_precision": 0.24745464561442165,
+          "prevalence_adjusted_precision_pct": 24.745464561442166,
+          "unweighted_pool_precision": 0.3967345965915862,
+          "prevalence_adjusted_f1": 0.11310439571753265,
+          "unweighted_pool_f1": 0.12374544643520928,
+          "confusion_matrix_raw": {
+            "tn": 165421,
+            "fp": 5062,
+            "fn": 42084,
+            "tp": 3329
+          },
+          "confusion_matrix_weighted": {
+            "tn": 330841.0296921101,
+            "fp": 10123.970307889937,
+            "fn": 42084.0,
+            "tp": 3329.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 8,
+              "recall": 0.00033558454633164143,
+              "recall_pct": 0.03355845463316414
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 3314,
+              "recall": 0.17256821495521765,
+              "recall_pct": 17.256821495521766
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        }
+      },
+      "mae_transitions": {
+        "1.0%_to_1.5%": {
+          "from_budget_pct": 1.0,
+          "to_budget_pct": 1.5,
+          "delta_recall": 0.02001629489353269,
+          "delta_recall_pct": 2.001629489353269,
+          "delta_eval_fpr": 0.005079685364523148,
+          "delta_eval_fpr_pct": 0.5079685364523148,
+          "delta_f1_weighted": 0.02951618706561246,
+          "mae_ratio": 3.940459586990917,
+          "decision": "REJECTED (MAE 3.94 < hurdle 10.0)"
+        },
+        "1.5%_to_2.0%": {
+          "from_budget_pct": 1.5,
+          "to_budget_pct": 2.0,
+          "delta_recall": 0.0008367648030299657,
+          "delta_recall_pct": 0.08367648030299657,
+          "delta_eval_fpr": 0.004592833303027281,
+          "delta_eval_fpr_pct": 0.45928333030272817,
+          "delta_f1_weighted": -0.002025276520157826,
+          "mae_ratio": 0.182189238716421,
+          "decision": "REJECTED (Recall gain below 0.50% hurdle)"
+        },
+        "2.0%_to_3.0%": {
+          "from_budget_pct": 2.0,
+          "to_budget_pct": 3.0,
+          "delta_recall": 0.0030828176953735797,
+          "delta_recall_pct": 0.308281769537358,
+          "delta_eval_fpr": 0.009913011854554413,
+          "delta_eval_fpr_pct": 0.9913011854554412,
+          "delta_f1_weighted": -0.0021343257676339628,
+          "mae_ratio": 0.31098698766886035,
+          "decision": "REJECTED (Recall gain below 0.50% hurdle)"
+        }
+      },
+      "advancement_gates": {
+        "gate_1_wAP": {
+          "value": 0.19933293672774816,
+          "target": 0.18001144965492344,
+          "passed": true
+        },
+        "gate_2_recall_1pct": {
+          "value": 0.04936912337876819,
+          "target": 0.01770418162200251,
+          "passed": true
+        },
+        "gate_3_eval_fpr_1pct": {
+          "value": 0.01010657954165518,
+          "target": 0.011,
+          "passed": true
+        },
+        "all_gates_passed": true
+      }
+    },
+    "H2": {
+      "candidate_id": "H2",
+      "max_samples": 256,
+      "max_depth": 8,
+      "n_estimators": 300,
+      "subspace_ratio": 0.5,
+      "effective_features": 38,
+      "model_artifact_path": "C:\\Users\\User\\OneDrive\\Documents\\Explainable_AI_NIDS\\models\\experiments\\if_candidate_H2.joblib",
+      "source": "Fitted in Stage 2 Prompt 07 (New fit #2)",
+      "telemetry": {
+        "training_fit_duration_sec": 25.604206899995916,
+        "val_scoring_duration_sec": 31.23652179999044,
+        "scoring_throughput_fps": 12369.430965265738,
+        "peak_python_allocation_mb": 11.135682106018066,
+        "process_rss_mb": 1136.6015625
+      },
+      "ranking_metrics": {
+        "prevalence_adjusted_average_precision_wAP": 0.19449384694126426,
+        "unweighted_pool_average_precision": 0.32074831500179135,
+        "roc_auc_score": 0.6699396272012879,
+        "unweighted_pool_roc_auc": 0.6699396272013177
+      },
+      "multi_budget_threshold_evaluations": {
+        "budget_1.0pct": {
+          "nominal_budget_pct": 1.0,
+          "threshold_A": 0.13690370321273804,
+          "threshold_raw_S": -0.13690370321273804,
+          "cal_flagged_count": 1705,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.010001055829940991,
+          "achieved_cal_fpr_pct": 1.000105582994099,
+          "eval_flagged_count": 1738,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.01019456485397371,
+          "independent_eval_fpr_pct": 1.0194564853973709,
+          "alerts_per_100k_normal": 1019.4564853973709,
+          "attack_recall": 0.054808094598462996,
+          "attack_recall_pct": 5.4808094598462995,
+          "prevalence_adjusted_precision": 0.41726810626433014,
+          "prevalence_adjusted_precision_pct": 41.726810626433014,
+          "unweighted_pool_precision": 0.5888336881949373,
+          "prevalence_adjusted_f1": 0.09688973856025368,
+          "unweighted_pool_f1": 0.10028203062046737,
+          "confusion_matrix_raw": {
+            "tn": 168745,
+            "fp": 1738,
+            "fn": 42924,
+            "tp": 2489
+          },
+          "confusion_matrix_weighted": {
+            "tn": 337489.0101945648,
+            "fp": 3475.989805435146,
+            "fn": 42924.0,
+            "tp": 2489.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 2486,
+              "recall": 0.12945219745886274,
+              "recall_pct": 12.945219745886275
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 3,
+              "recall": 0.010169491525423728,
+              "recall_pct": 1.0169491525423728
+            }
+          }
+        },
+        "budget_1.5pct": {
+          "nominal_budget_pct": 1.5,
+          "threshold_A": 0.11397310346364975,
+          "threshold_raw_S": -0.11397310346364975,
+          "cal_flagged_count": 2558,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.015004516605858683,
+          "achieved_cal_fpr_pct": 1.5004516605858684,
+          "eval_flagged_count": 2589,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.015186264906178328,
+          "independent_eval_fpr_pct": 1.5186264906178328,
+          "alerts_per_100k_normal": 1518.6264906178328,
+          "attack_recall": 0.06938541827230088,
+          "attack_recall_pct": 6.938541827230088,
+          "prevalence_adjusted_precision": 0.3783174144829513,
+          "prevalence_adjusted_precision_pct": 37.83174144829513,
+          "unweighted_pool_precision": 0.5489547038327526,
+          "prevalence_adjusted_f1": 0.11726399800532444,
+          "unweighted_pool_f1": 0.1231990303599007,
+          "confusion_matrix_raw": {
+            "tn": 167894,
+            "fp": 2589,
+            "fn": 42262,
+            "tp": 3151
+          },
+          "confusion_matrix_weighted": {
+            "tn": 335787.0151862649,
+            "fp": 5177.984813735094,
+            "fn": 42262.0,
+            "tp": 3151.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 3,
+              "recall": 0.00012584420487436553,
+              "recall_pct": 0.012584420487436554
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 3142,
+              "recall": 0.16361174755259322,
+              "recall_pct": 16.361174755259324
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 6,
+              "recall": 0.020338983050847456,
+              "recall_pct": 2.0338983050847457
+            }
+          }
+        },
+        "budget_2.0pct": {
+          "nominal_budget_pct": 2.0,
+          "threshold_A": 0.09834951907396317,
+          "threshold_raw_S": -0.09834951907396317,
+          "cal_flagged_count": 3410,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.020002111659881982,
+          "achieved_cal_fpr_pct": 2.000211165988198,
+          "eval_flagged_count": 3368,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.019755635459254003,
+          "independent_eval_fpr_pct": 1.9755635459254004,
+          "alerts_per_100k_normal": 1975.5635459254004,
+          "attack_recall": 0.06978178054742035,
+          "attack_recall_pct": 6.978178054742035,
+          "prevalence_adjusted_precision": 0.3199400626571792,
+          "prevalence_adjusted_precision_pct": 31.99400626571792,
+          "unweighted_pool_precision": 0.4847789505889552,
+          "prevalence_adjusted_f1": 0.1145739589913122,
+          "unweighted_pool_f1": 0.12200192492781521,
+          "confusion_matrix_raw": {
+            "tn": 167115,
+            "fp": 3368,
+            "fn": 42244,
+            "tp": 3169
+          },
+          "confusion_matrix_weighted": {
+            "tn": 334229.01975563547,
+            "fp": 6735.98024436454,
+            "fn": 42244.0,
+            "tp": 3169.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 3,
+              "recall": 0.00012584420487436553,
+              "recall_pct": 0.012584420487436554
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 3160,
+              "recall": 0.16454905228077485,
+              "recall_pct": 16.454905228077486
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 6,
+              "recall": 0.020338983050847456,
+              "recall_pct": 2.0338983050847457
+            }
+          }
+        },
+        "budget_3.0pct": {
+          "nominal_budget_pct": 3.0,
+          "threshold_A": 0.07436593621969223,
+          "threshold_raw_S": -0.07436593621969223,
+          "cal_flagged_count": 5115,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.03000316748982297,
+          "achieved_cal_fpr_pct": 3.0003167489822973,
+          "eval_flagged_count": 5042,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.02957479631400198,
+          "independent_eval_fpr_pct": 2.957479631400198,
+          "alerts_per_100k_normal": 2957.4796314001983,
+          "attack_recall": 0.07193975293418184,
+          "attack_recall_pct": 7.193975293418184,
+          "prevalence_adjusted_precision": 0.2447013135339482,
+          "prevalence_adjusted_precision_pct": 24.47013135339482,
+          "unweighted_pool_precision": 0.393188109279095,
+          "prevalence_adjusted_f1": 0.11119058077120152,
+          "unweighted_pool_f1": 0.12162614943598525,
+          "confusion_matrix_raw": {
+            "tn": 165441,
+            "fp": 5042,
+            "fn": 42146,
+            "tp": 3267
+          },
+          "confusion_matrix_weighted": {
+            "tn": 330881.0295747963,
+            "fp": 10083.970425203686,
+            "fn": 42146.0,
+            "tp": 3267.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 8,
+              "recall": 0.00033558454633164143,
+              "recall_pct": 0.03355845463316414
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 3252,
+              "recall": 0.16933972089148094,
+              "recall_pct": 16.933972089148096
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        }
+      },
+      "mae_transitions": {
+        "1.0%_to_1.5%": {
+          "from_budget_pct": 1.0,
+          "to_budget_pct": 1.5,
+          "delta_recall": 0.014577323673837884,
+          "delta_recall_pct": 1.4577323673837885,
+          "delta_eval_fpr": 0.004991700052204619,
+          "delta_eval_fpr_pct": 0.4991700052204619,
+          "delta_f1_weighted": 0.020374259445070764,
+          "mae_ratio": 2.9203124228988293,
+          "decision": "REJECTED (MAE 2.92 < hurdle 10.0)"
+        },
+        "1.5%_to_2.0%": {
+          "from_budget_pct": 1.5,
+          "to_budget_pct": 2.0,
+          "delta_recall": 0.0003963622751194662,
+          "delta_recall_pct": 0.03963622751194662,
+          "delta_eval_fpr": 0.004569370553075675,
+          "delta_eval_fpr_pct": 0.4569370553075675,
+          "delta_f1_weighted": -0.002690039014012241,
+          "mae_ratio": 0.08674329877945049,
+          "decision": "REJECTED (Recall gain below 0.50% hurdle)"
+        },
+        "2.0%_to_3.0%": {
+          "from_budget_pct": 2.0,
+          "to_budget_pct": 3.0,
+          "delta_recall": 0.002157972386761492,
+          "delta_recall_pct": 0.2157972386761492,
+          "delta_eval_fpr": 0.009819160854747978,
+          "delta_eval_fpr_pct": 0.9819160854747978,
+          "delta_f1_weighted": -0.003383378220110686,
+          "mae_ratio": 0.21977156894400213,
+          "decision": "REJECTED (Recall gain below 0.50% hurdle)"
+        }
+      },
+      "advancement_gates": {
+        "gate_1_wAP": {
+          "value": 0.19449384694126426,
+          "target": 0.18001144965492344,
+          "passed": true
+        },
+        "gate_2_recall_1pct": {
+          "value": 0.054808094598462996,
+          "target": 0.01770418162200251,
+          "passed": true
+        },
+        "gate_3_eval_fpr_1pct": {
+          "value": 0.01019456485397371,
+          "target": 0.011,
+          "passed": true
+        },
+        "all_gates_passed": true
+      }
+    },
+    "H3": {
+      "candidate_id": "H3",
+      "max_samples": 512,
+      "max_depth": 9,
+      "n_estimators": 100,
+      "subspace_ratio": 0.5,
+      "effective_features": 38,
+      "model_artifact_path": "C:\\Users\\User\\OneDrive\\Documents\\Explainable_AI_NIDS\\models\\experiments\\if_candidate_H3.joblib",
+      "source": "Fitted in Stage 2 Prompt 07 (New fit #3)",
+      "telemetry": {
+        "training_fit_duration_sec": 9.018895999994129,
+        "val_scoring_duration_sec": 11.21349240001291,
+        "scoring_throughput_fps": 34456.52667491487,
+        "peak_python_allocation_mb": 11.132824897766113,
+        "process_rss_mb": 1137.51953125
+      },
+      "ranking_metrics": {
+        "prevalence_adjusted_average_precision_wAP": 0.1939855989503081,
+        "unweighted_pool_average_precision": 0.31963107010516884,
+        "roc_auc_score": 0.6481680703725186,
+        "unweighted_pool_roc_auc": 0.6481680703726893
+      },
+      "multi_budget_threshold_evaluations": {
+        "budget_1.0pct": {
+          "nominal_budget_pct": 1.0,
+          "threshold_A": 0.12637454271316528,
+          "threshold_raw_S": -0.12637454271316528,
+          "cal_flagged_count": 1705,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.010001055829940991,
+          "achieved_cal_fpr_pct": 1.000105582994099,
+          "eval_flagged_count": 1689,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.00990714616706651,
+          "independent_eval_fpr_pct": 0.9907146167066511,
+          "alerts_per_100k_normal": 990.714616706651,
+          "attack_recall": 0.04144187787637901,
+          "attack_recall_pct": 4.144187787637901,
+          "prevalence_adjusted_precision": 0.3577953507092782,
+          "prevalence_adjusted_precision_pct": 35.77953507092782,
+          "unweighted_pool_precision": 0.5270232427891347,
+          "prevalence_adjusted_f1": 0.07428020318324992,
+          "unweighted_pool_f1": 0.07684141760574882,
+          "confusion_matrix_raw": {
+            "tn": 168794,
+            "fp": 1689,
+            "fn": 43531,
+            "tp": 1882
+          },
+          "confusion_matrix_weighted": {
+            "tn": 337587.00990714616,
+            "fp": 3377.9900928538327,
+            "fn": 43531.0,
+            "tp": 1882.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 1879,
+              "recall": 0.09784419912518226,
+              "recall_pct": 9.784419912518226
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 3,
+              "recall": 0.010169491525423728,
+              "recall_pct": 1.0169491525423728
+            }
+          }
+        },
+        "budget_1.5pct": {
+          "nominal_budget_pct": 1.5,
+          "threshold_A": 0.09914044290781021,
+          "threshold_raw_S": -0.09914044290781021,
+          "cal_flagged_count": 2558,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.015004516605858683,
+          "achieved_cal_fpr_pct": 1.5004516605858684,
+          "eval_flagged_count": 2551,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.014963368781638052,
+          "independent_eval_fpr_pct": 1.4963368781638053,
+          "alerts_per_100k_normal": 1496.3368781638053,
+          "attack_recall": 0.06735956664391253,
+          "attack_recall_pct": 6.735956664391253,
+          "prevalence_adjusted_precision": 0.37483220300851683,
+          "prevalence_adjusted_precision_pct": 37.483220300851684,
+          "unweighted_pool_precision": 0.5452762923351159,
+          "prevalence_adjusted_f1": 0.11419721709738082,
+          "unweighted_pool_f1": 0.11990670873919605,
+          "confusion_matrix_raw": {
+            "tn": 167932,
+            "fp": 2551,
+            "fn": 42354,
+            "tp": 3059
+          },
+          "confusion_matrix_weighted": {
+            "tn": 335863.01496336877,
+            "fp": 5101.9850366312185,
+            "fn": 42354.0,
+            "tp": 3059.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 2,
+              "recall": 8.389613658291036e-05,
+              "recall_pct": 0.008389613658291035
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 3051,
+              "recall": 0.1588731514267861,
+              "recall_pct": 15.88731514267861
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 6,
+              "recall": 0.020338983050847456,
+              "recall_pct": 2.0338983050847457
+            }
+          }
+        },
+        "budget_2.0pct": {
+          "nominal_budget_pct": 2.0,
+          "threshold_A": 0.07717912644147873,
+          "threshold_raw_S": -0.07717912644147873,
+          "cal_flagged_count": 3410,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.020002111659881982,
+          "achieved_cal_fpr_pct": 2.000211165988198,
+          "eval_flagged_count": 3367,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.0197497697717661,
+          "independent_eval_fpr_pct": 1.97497697717661,
+          "alerts_per_100k_normal": 1974.97697717661,
+          "attack_recall": 0.07031026358091295,
+          "attack_recall_pct": 7.031026358091295,
+          "prevalence_adjusted_precision": 0.3216486705436995,
+          "prevalence_adjusted_precision_pct": 32.16486705436995,
+          "unweighted_pool_precision": 0.4867378048780488,
+          "prevalence_adjusted_f1": 0.11539577663606908,
+          "unweighted_pool_f1": 0.12287149096646335,
+          "confusion_matrix_raw": {
+            "tn": 167116,
+            "fp": 3367,
+            "fn": 42220,
+            "tp": 3193
+          },
+          "confusion_matrix_weighted": {
+            "tn": 334231.01974976977,
+            "fp": 6733.980250230228,
+            "fn": 42220.0,
+            "tp": 3193.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 3,
+              "recall": 0.00012584420487436553,
+              "recall_pct": 0.012584420487436554
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 3183,
+              "recall": 0.16574671943345137,
+              "recall_pct": 16.574671943345137
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        },
+        "budget_3.0pct": {
+          "nominal_budget_pct": 3.0,
+          "threshold_A": 0.05303489416837692,
+          "threshold_raw_S": -0.05303489416837692,
+          "cal_flagged_count": 5115,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.03000316748982297,
+          "achieved_cal_fpr_pct": 3.0003167489822973,
+          "eval_flagged_count": 4991,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.02927564625211898,
+          "independent_eval_fpr_pct": 2.927564625211898,
+          "alerts_per_100k_normal": 2927.564625211898,
+          "attack_recall": 0.07200581331336842,
+          "attack_recall_pct": 7.200581331336842,
+          "prevalence_adjusted_precision": 0.24675575188155274,
+          "prevalence_adjusted_precision_pct": 24.675575188155275,
+          "unweighted_pool_precision": 0.3958358552233386,
+          "prevalence_adjusted_f1": 0.1114804954174321,
+          "unweighted_pool_f1": 0.12184670417706897,
+          "confusion_matrix_raw": {
+            "tn": 165492,
+            "fp": 4991,
+            "fn": 42143,
+            "tp": 3270
+          },
+          "confusion_matrix_weighted": {
+            "tn": 330983.02927564626,
+            "fp": 9981.970724353747,
+            "fn": 42143.0,
+            "tp": 3270.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 3,
+              "recall": 0.00012584420487436553,
+              "recall_pct": 0.012584420487436554
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 3260,
+              "recall": 0.16975630077067277,
+              "recall_pct": 16.975630077067276
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        }
+      },
+      "mae_transitions": {
+        "1.0%_to_1.5%": {
+          "from_budget_pct": 1.0,
+          "to_budget_pct": 1.5,
+          "delta_recall": 0.025917688767533517,
+          "delta_recall_pct": 2.5917688767533518,
+          "delta_eval_fpr": 0.005056222614571542,
+          "delta_eval_fpr_pct": 0.5056222614571542,
+          "delta_f1_weighted": 0.0399170139141309,
+          "mae_ratio": 5.125899459577048,
+          "decision": "REJECTED (MAE 5.13 < hurdle 10.0)"
+        },
+        "1.5%_to_2.0%": {
+          "from_budget_pct": 1.5,
+          "to_budget_pct": 2.0,
+          "delta_recall": 0.0029506969370004243,
+          "delta_recall_pct": 0.29506969370004243,
+          "delta_eval_fpr": 0.004786400990128047,
+          "delta_eval_fpr_pct": 0.4786400990128047,
+          "delta_f1_weighted": 0.0011985595386882625,
+          "mae_ratio": 0.6164750807728474,
+          "decision": "REJECTED (Recall gain below 0.50% hurdle)"
+        },
+        "2.0%_to_3.0%": {
+          "from_budget_pct": 2.0,
+          "to_budget_pct": 3.0,
+          "delta_recall": 0.001695549732455462,
+          "delta_recall_pct": 0.1695549732455462,
+          "delta_eval_fpr": 0.009525876480352882,
+          "delta_eval_fpr_pct": 0.9525876480352882,
+          "delta_f1_weighted": -0.003915281218636976,
+          "mae_ratio": 0.1779940917722934,
+          "decision": "REJECTED (Recall gain below 0.50% hurdle)"
+        }
+      },
+      "advancement_gates": {
+        "gate_1_wAP": {
+          "value": 0.1939855989503081,
+          "target": 0.18001144965492344,
+          "passed": true
+        },
+        "gate_2_recall_1pct": {
+          "value": 0.04144187787637901,
+          "target": 0.01770418162200251,
+          "passed": true
+        },
+        "gate_3_eval_fpr_1pct": {
+          "value": 0.00990714616706651,
+          "target": 0.011,
+          "passed": true
+        },
+        "all_gates_passed": true
+      }
+    },
+    "H4": {
+      "candidate_id": "H4",
+      "max_samples": 512,
+      "max_depth": 9,
+      "n_estimators": 200,
+      "subspace_ratio": 0.5,
+      "effective_features": 38,
+      "model_artifact_path": "C:\\Users\\User\\OneDrive\\Documents\\Explainable_AI_NIDS\\models\\experiments\\if_candidate_H4.joblib",
+      "source": "Fitted in Stage 2 Prompt 07 (New fit #4)",
+      "telemetry": {
+        "training_fit_duration_sec": 18.012710400042124,
+        "val_scoring_duration_sec": 21.071856700000353,
+        "scoring_throughput_fps": 18336.21049634385,
+        "peak_python_allocation_mb": 11.133511543273926,
+        "process_rss_mb": 1137.63671875
+      },
+      "ranking_metrics": {
+        "prevalence_adjusted_average_precision_wAP": 0.21235648933472762,
+        "unweighted_pool_average_precision": 0.34369624501902185,
+        "roc_auc_score": 0.6857055152354768,
+        "unweighted_pool_roc_auc": 0.6857055152354514
+      },
+      "multi_budget_threshold_evaluations": {
+        "budget_1.0pct": {
+          "nominal_budget_pct": 1.0,
+          "threshold_A": 0.11897692084312439,
+          "threshold_raw_S": -0.11897692084312439,
+          "cal_flagged_count": 1705,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.010001055829940991,
+          "achieved_cal_fpr_pct": 1.000105582994099,
+          "eval_flagged_count": 1711,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.010036191291800356,
+          "independent_eval_fpr_pct": 1.0036191291800356,
+          "alerts_per_100k_normal": 1003.6191291800357,
+          "attack_recall": 0.05652566445731398,
+          "attack_recall_pct": 5.652566445731398,
+          "prevalence_adjusted_precision": 0.4286198533496073,
+          "prevalence_adjusted_precision_pct": 42.86198533496073,
+          "unweighted_pool_precision": 0.6000467508181393,
+          "prevalence_adjusted_f1": 0.0998794016265665,
+          "unweighted_pool_f1": 0.10331850838179953,
+          "confusion_matrix_raw": {
+            "tn": 168772,
+            "fp": 1711,
+            "fn": 42846,
+            "tp": 2567
+          },
+          "confusion_matrix_weighted": {
+            "tn": 337543.01003619126,
+            "fp": 3421.989963808708,
+            "fn": 42846.0,
+            "tp": 2567.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 1,
+              "recall": 4.194806829145518e-05,
+              "recall_pct": 0.004194806829145518
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 2560,
+              "recall": 0.1333055613413872,
+              "recall_pct": 13.330556134138721
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 6,
+              "recall": 0.020338983050847456,
+              "recall_pct": 2.0338983050847457
+            }
+          }
+        },
+        "budget_1.5pct": {
+          "nominal_budget_pct": 1.5,
+          "threshold_A": 0.08831888437271118,
+          "threshold_raw_S": -0.08831888437271118,
+          "cal_flagged_count": 2558,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.015004516605858683,
+          "achieved_cal_fpr_pct": 1.5004516605858684,
+          "eval_flagged_count": 2515,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.01475220403207358,
+          "independent_eval_fpr_pct": 1.475220403207358,
+          "alerts_per_100k_normal": 1475.220403207358,
+          "attack_recall": 0.06962763966265166,
+          "attack_recall_pct": 6.962763966265166,
+          "prevalence_adjusted_precision": 0.38598702321280964,
+          "prevalence_adjusted_precision_pct": 38.59870232128097,
+          "unweighted_pool_precision": 0.5569843227056543,
+          "prevalence_adjusted_f1": 0.11797410204977203,
+          "unweighted_pool_f1": 0.12378156194950088,
+          "confusion_matrix_raw": {
+            "tn": 167968,
+            "fp": 2515,
+            "fn": 42251,
+            "tp": 3162
+          },
+          "confusion_matrix_weighted": {
+            "tn": 335935.014752204,
+            "fp": 5029.985247795968,
+            "fn": 42251.0,
+            "tp": 3162.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 3,
+              "recall": 0.00012584420487436553,
+              "recall_pct": 0.012584420487436554
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 3152,
+              "recall": 0.164132472401583,
+              "recall_pct": 16.4132472401583
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        },
+        "budget_2.0pct": {
+          "nominal_budget_pct": 2.0,
+          "threshold_A": 0.07130048424005508,
+          "threshold_raw_S": -0.07130048424005508,
+          "cal_flagged_count": 3410,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.020002111659881982,
+          "achieved_cal_fpr_pct": 2.000211165988198,
+          "eval_flagged_count": 3362,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.01972044133432659,
+          "independent_eval_fpr_pct": 1.9720441334326588,
+          "alerts_per_100k_normal": 1972.044133432659,
+          "attack_recall": 0.0709488472463832,
+          "attack_recall_pct": 7.09488472463832,
+          "prevalence_adjusted_precision": 0.32394996867448894,
+          "prevalence_adjusted_precision_pct": 32.394996867448896,
+          "unweighted_pool_precision": 0.4893681652490887,
+          "prevalence_adjusted_f1": 0.11640387824086225,
+          "unweighted_pool_f1": 0.12393022674385061,
+          "confusion_matrix_raw": {
+            "tn": 167121,
+            "fp": 3362,
+            "fn": 42191,
+            "tp": 3222
+          },
+          "confusion_matrix_weighted": {
+            "tn": 334241.0197204413,
+            "fp": 6723.980279558666,
+            "fn": 42191.0,
+            "tp": 3222.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 3,
+              "recall": 0.00012584420487436553,
+              "recall_pct": 0.012584420487436554
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 3212,
+              "recall": 0.16725682149552176,
+              "recall_pct": 16.725682149552178
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        },
+        "budget_3.0pct": {
+          "nominal_budget_pct": 3.0,
+          "threshold_A": 0.048614151775836945,
+          "threshold_raw_S": -0.048614151775836945,
+          "cal_flagged_count": 5115,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.03000316748982297,
+          "achieved_cal_fpr_pct": 3.0003167489822973,
+          "eval_flagged_count": 5047,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.02960412475144149,
+          "independent_eval_fpr_pct": 2.960412475144149,
+          "alerts_per_100k_normal": 2960.412475144149,
+          "attack_recall": 0.07330500077070443,
+          "attack_recall_pct": 7.330500077070442,
+          "prevalence_adjusted_precision": 0.2480076988788719,
+          "prevalence_adjusted_precision_pct": 24.80076988788719,
+          "unweighted_pool_precision": 0.3974450811843362,
+          "prevalence_adjusted_f1": 0.11316206659297108,
+          "unweighted_pool_f1": 0.12377995500938854,
+          "confusion_matrix_raw": {
+            "tn": 165436,
+            "fp": 5047,
+            "fn": 42084,
+            "tp": 3329
+          },
+          "confusion_matrix_weighted": {
+            "tn": 330871.0296041247,
+            "fp": 10093.970395875249,
+            "fn": 42084.0,
+            "tp": 3329.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 8,
+              "recall": 0.00033558454633164143,
+              "recall_pct": 0.03355845463316414
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 3314,
+              "recall": 0.17256821495521765,
+              "recall_pct": 17.256821495521766
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        }
+      },
+      "mae_transitions": {
+        "1.0%_to_1.5%": {
+          "from_budget_pct": 1.0,
+          "to_budget_pct": 1.5,
+          "delta_recall": 0.01310197520533768,
+          "delta_recall_pct": 1.310197520533768,
+          "delta_eval_fpr": 0.004716012740273223,
+          "delta_eval_fpr_pct": 0.4716012740273223,
+          "delta_f1_weighted": 0.01809470042320553,
+          "mae_ratio": 2.778189103148736,
+          "decision": "REJECTED (MAE 2.78 < hurdle 10.0)"
+        },
+        "1.5%_to_2.0%": {
+          "from_budget_pct": 1.5,
+          "to_budget_pct": 2.0,
+          "delta_recall": 0.0013212075837315401,
+          "delta_recall_pct": 0.132120758373154,
+          "delta_eval_fpr": 0.004968237302253009,
+          "delta_eval_fpr_pct": 0.49682373022530096,
+          "delta_f1_weighted": -0.001570223808909782,
+          "mae_ratio": 0.26593085300744296,
+          "decision": "REJECTED (Recall gain below 0.50% hurdle)"
+        },
+        "2.0%_to_3.0%": {
+          "from_budget_pct": 2.0,
+          "to_budget_pct": 3.0,
+          "delta_recall": 0.002356153524321225,
+          "delta_recall_pct": 0.2356153524321225,
+          "delta_eval_fpr": 0.009883683417114902,
+          "delta_eval_fpr_pct": 0.9883683417114902,
+          "delta_f1_weighted": -0.0032418116478911685,
+          "mae_ratio": 0.23838820254412785,
+          "decision": "REJECTED (Recall gain below 0.50% hurdle)"
+        }
+      },
+      "advancement_gates": {
+        "gate_1_wAP": {
+          "value": 0.21235648933472762,
+          "target": 0.18001144965492344,
+          "passed": true
+        },
+        "gate_2_recall_1pct": {
+          "value": 0.05652566445731398,
+          "target": 0.01770418162200251,
+          "passed": true
+        },
+        "gate_3_eval_fpr_1pct": {
+          "value": 0.010036191291800356,
+          "target": 0.011,
+          "passed": true
+        },
+        "all_gates_passed": true
+      }
+    },
+    "H5": {
+      "candidate_id": "H5",
+      "max_samples": 512,
+      "max_depth": 9,
+      "n_estimators": 300,
+      "subspace_ratio": 0.5,
+      "effective_features": 38,
+      "model_artifact_path": "C:\\Users\\User\\OneDrive\\Documents\\Explainable_AI_NIDS\\models\\experiments\\if_candidate_H5.joblib",
+      "source": "Fitted in Stage 2 Prompt 07 (New fit #5)",
+      "telemetry": {
+        "training_fit_duration_sec": 26.851117299986072,
+        "val_scoring_duration_sec": 32.81974289997015,
+        "scoring_throughput_fps": 11772.730858301495,
+        "peak_python_allocation_mb": 11.135041236877441,
+        "process_rss_mb": 1079.734375
+      },
+      "ranking_metrics": {
+        "prevalence_adjusted_average_precision_wAP": 0.20999679540403315,
+        "unweighted_pool_average_precision": 0.3400714627039289,
+        "roc_auc_score": 0.679667389090068,
+        "unweighted_pool_roc_auc": 0.6796673890900661
+      },
+      "multi_budget_threshold_evaluations": {
+        "budget_1.0pct": {
+          "nominal_budget_pct": 1.0,
+          "threshold_A": 0.1184672936797142,
+          "threshold_raw_S": -0.1184672936797142,
+          "cal_flagged_count": 1705,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.010001055829940991,
+          "achieved_cal_fpr_pct": 1.000105582994099,
+          "eval_flagged_count": 1704,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.009995131479385041,
+          "independent_eval_fpr_pct": 0.9995131479385041,
+          "alerts_per_100k_normal": 999.5131479385042,
+          "attack_recall": 0.06079756897804593,
+          "attack_recall_pct": 6.079756897804593,
+          "prevalence_adjusted_precision": 0.44756110770498836,
+          "prevalence_adjusted_precision_pct": 44.756110770498836,
+          "unweighted_pool_precision": 0.6183650615901456,
+          "prevalence_adjusted_f1": 0.10705286863649116,
+          "unweighted_pool_f1": 0.11071013272384618,
+          "confusion_matrix_raw": {
+            "tn": 168779,
+            "fp": 1704,
+            "fn": 42652,
+            "tp": 2761
+          },
+          "confusion_matrix_weighted": {
+            "tn": 337557.00999513146,
+            "fp": 3407.9900048685204,
+            "fn": 42652.0,
+            "tp": 2761.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 2,
+              "recall": 8.389613658291036e-05,
+              "recall_pct": 0.008389613658291035
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 2754,
+              "recall": 0.1434076234117892,
+              "recall_pct": 14.34076234117892
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 5,
+              "recall": 0.01694915254237288,
+              "recall_pct": 1.694915254237288
+            }
+          }
+        },
+        "budget_1.5pct": {
+          "nominal_budget_pct": 1.5,
+          "threshold_A": 0.08891790360212326,
+          "threshold_raw_S": -0.08891790360212326,
+          "cal_flagged_count": 2558,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.015004516605858683,
+          "achieved_cal_fpr_pct": 1.5004516605858684,
+          "eval_flagged_count": 2521,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.01478739815700099,
+          "independent_eval_fpr_pct": 1.478739815700099,
+          "alerts_per_100k_normal": 1478.7398157000991,
+          "attack_recall": 0.06969370004183824,
+          "attack_recall_pct": 6.969370004183824,
+          "prevalence_adjusted_precision": 0.38564709427527094,
+          "prevalence_adjusted_precision_pct": 38.56470942752709,
+          "unweighted_pool_precision": 0.5566303200844178,
+          "prevalence_adjusted_f1": 0.11805299786827096,
+          "unweighted_pool_f1": 0.12387717959255563,
+          "confusion_matrix_raw": {
+            "tn": 167962,
+            "fp": 2521,
+            "fn": 42248,
+            "tp": 3165
+          },
+          "confusion_matrix_weighted": {
+            "tn": 335923.01478739816,
+            "fp": 5041.985212601843,
+            "fn": 42248.0,
+            "tp": 3165.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 3,
+              "recall": 0.00012584420487436553,
+              "recall_pct": 0.012584420487436554
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 3155,
+              "recall": 0.16428868985627995,
+              "recall_pct": 16.428868985627997
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        },
+        "budget_2.0pct": {
+          "nominal_budget_pct": 2.0,
+          "threshold_A": 0.070892333984375,
+          "threshold_raw_S": -0.070892333984375,
+          "cal_flagged_count": 3410,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.020002111659881982,
+          "achieved_cal_fpr_pct": 2.000211165988198,
+          "eval_flagged_count": 3324,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.01949754520978631,
+          "independent_eval_fpr_pct": 1.9497545209786311,
+          "alerts_per_100k_normal": 1949.754520978631,
+          "attack_recall": 0.07068460572963689,
+          "attack_recall_pct": 7.068460572963689,
+          "prevalence_adjusted_precision": 0.32562450282801536,
+          "prevalence_adjusted_precision_pct": 32.562450282801535,
+          "unweighted_pool_precision": 0.49127640036730946,
+          "prevalence_adjusted_f1": 0.11615498660666791,
+          "unweighted_pool_f1": 0.1235875026469286,
+          "confusion_matrix_raw": {
+            "tn": 167159,
+            "fp": 3324,
+            "fn": 42203,
+            "tp": 3210
+          },
+          "confusion_matrix_weighted": {
+            "tn": 334317.0194975452,
+            "fp": 6647.98050245479,
+            "fn": 42203.0,
+            "tp": 3210.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 3,
+              "recall": 0.00012584420487436553,
+              "recall_pct": 0.012584420487436554
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 3200,
+              "recall": 0.166631951676734,
+              "recall_pct": 16.6631951676734
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        },
+        "budget_3.0pct": {
+          "nominal_budget_pct": 3.0,
+          "threshold_A": 0.04867292940616608,
+          "threshold_raw_S": -0.04867292940616608,
+          "cal_flagged_count": 5115,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.03000316748982297,
+          "achieved_cal_fpr_pct": 3.0003167489822973,
+          "eval_flagged_count": 5021,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.02945161687675604,
+          "independent_eval_fpr_pct": 2.9451616876756037,
+          "alerts_per_100k_normal": 2945.161687675604,
+          "attack_recall": 0.07288661836918944,
+          "attack_recall_pct": 7.288661836918944,
+          "prevalence_adjusted_precision": 0.24790348271110194,
+          "prevalence_adjusted_precision_pct": 24.790348271110194,
+          "unweighted_pool_precision": 0.3973112471492018,
+          "prevalence_adjusted_f1": 0.11265214528695536,
+          "unweighted_pool_f1": 0.12317654063709438,
+          "confusion_matrix_raw": {
+            "tn": 165462,
+            "fp": 5021,
+            "fn": 42103,
+            "tp": 3310
+          },
+          "confusion_matrix_weighted": {
+            "tn": 330923.02945161687,
+            "fp": 10041.970548383122,
+            "fn": 42103.0,
+            "tp": 3310.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 8,
+              "recall": 0.00033558454633164143,
+              "recall_pct": 0.03355845463316414
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 3295,
+              "recall": 0.17157883774213706,
+              "recall_pct": 17.157883774213705
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        }
+      },
+      "mae_transitions": {
+        "1.0%_to_1.5%": {
+          "from_budget_pct": 1.0,
+          "to_budget_pct": 1.5,
+          "delta_recall": 0.008896131063792306,
+          "delta_recall_pct": 0.8896131063792306,
+          "delta_eval_fpr": 0.004792266677615949,
+          "delta_eval_fpr_pct": 0.47922666776159495,
+          "delta_f1_weighted": 0.011000129231779801,
+          "mae_ratio": 1.8563514224583892,
+          "decision": "REJECTED (MAE 1.86 < hurdle 10.0)"
+        },
+        "1.5%_to_2.0%": {
+          "from_budget_pct": 1.5,
+          "to_budget_pct": 2.0,
+          "delta_recall": 0.0009909056877986516,
+          "delta_recall_pct": 0.09909056877986516,
+          "delta_eval_fpr": 0.004710147052785321,
+          "delta_eval_fpr_pct": 0.47101470527853206,
+          "delta_f1_weighted": -0.0018980112616030498,
+          "mae_ratio": 0.2103768049476682,
+          "decision": "REJECTED (Recall gain below 0.50% hurdle)"
+        },
+        "2.0%_to_3.0%": {
+          "from_budget_pct": 2.0,
+          "to_budget_pct": 3.0,
+          "delta_recall": 0.002202012639552553,
+          "delta_recall_pct": 0.2202012639552553,
+          "delta_eval_fpr": 0.009954071666969728,
+          "delta_eval_fpr_pct": 0.9954071666969728,
+          "delta_f1_weighted": -0.0035028413197125546,
+          "mae_ratio": 0.22121727803702879,
+          "decision": "REJECTED (Recall gain below 0.50% hurdle)"
+        }
+      },
+      "advancement_gates": {
+        "gate_1_wAP": {
+          "value": 0.20999679540403315,
+          "target": 0.18001144965492344,
+          "passed": true
+        },
+        "gate_2_recall_1pct": {
+          "value": 0.06079756897804593,
+          "target": 0.01770418162200251,
+          "passed": true
+        },
+        "gate_3_eval_fpr_1pct": {
+          "value": 0.009995131479385041,
+          "target": 0.011,
+          "passed": true
+        },
+        "all_gates_passed": true
+      }
+    },
+    "H6": {
+      "candidate_id": "H6",
+      "max_samples": 1024,
+      "max_depth": 10,
+      "n_estimators": 100,
+      "subspace_ratio": 0.5,
+      "effective_features": 38,
+      "model_artifact_path": "C:\\Users\\User\\OneDrive\\Documents\\Explainable_AI_NIDS\\models\\experiments\\if_candidate_H6.joblib",
+      "source": "Fitted in Stage 2 Prompt 07 (New fit #6)",
+      "telemetry": {
+        "training_fit_duration_sec": 9.114640999992844,
+        "val_scoring_duration_sec": 11.049698099959642,
+        "scoring_throughput_fps": 34967.29019242718,
+        "peak_python_allocation_mb": 11.133088111877441,
+        "process_rss_mb": 1084.05078125
+      },
+      "ranking_metrics": {
+        "prevalence_adjusted_average_precision_wAP": 0.23711735704329678,
+        "unweighted_pool_average_precision": 0.37231865000715336,
+        "roc_auc_score": 0.6927451739692537,
+        "unweighted_pool_roc_auc": 0.69274517396926
+      },
+      "multi_budget_threshold_evaluations": {
+        "budget_1.0pct": {
+          "nominal_budget_pct": 1.0,
+          "threshold_A": 0.08705371618270874,
+          "threshold_raw_S": -0.08705371618270874,
+          "cal_flagged_count": 1705,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.010001055829940991,
+          "achieved_cal_fpr_pct": 1.000105582994099,
+          "eval_flagged_count": 1710,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.010030325604312454,
+          "independent_eval_fpr_pct": 1.0030325604312453,
+          "alerts_per_100k_normal": 1003.0325604312454,
+          "attack_recall": 0.06467311122365843,
+          "attack_recall_pct": 6.467311122365843,
+          "prevalence_adjusted_precision": 0.4620111112351477,
+          "prevalence_adjusted_precision_pct": 46.20111112351477,
+          "unweighted_pool_precision": 0.632020658489348,
+          "prevalence_adjusted_f1": 0.11346341777235877,
+          "unweighted_pool_f1": 0.11733919296843788,
+          "confusion_matrix_raw": {
+            "tn": 168773,
+            "fp": 1710,
+            "fn": 42476,
+            "tp": 2937
+          },
+          "confusion_matrix_weighted": {
+            "tn": 337545.0100303256,
+            "fp": 3419.9899696743955,
+            "fn": 42476.0,
+            "tp": 2937.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 2,
+              "recall": 8.389613658291036e-05,
+              "recall_pct": 0.008389613658291035
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 2929,
+              "recall": 0.1525203082691106,
+              "recall_pct": 15.252030826911058
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 6,
+              "recall": 0.020338983050847456,
+              "recall_pct": 2.0338983050847457
+            }
+          }
+        },
+        "budget_1.5pct": {
+          "nominal_budget_pct": 1.5,
+          "threshold_A": 0.06346730142831802,
+          "threshold_raw_S": -0.06346730142831802,
+          "cal_flagged_count": 2558,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.015004516605858683,
+          "achieved_cal_fpr_pct": 1.5004516605858684,
+          "eval_flagged_count": 2570,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.01507481684390819,
+          "independent_eval_fpr_pct": 1.507481684390819,
+          "alerts_per_100k_normal": 1507.481684390819,
+          "attack_recall": 0.07171955167022659,
+          "attack_recall_pct": 7.171955167022659,
+          "prevalence_adjusted_precision": 0.38787731894480953,
+          "prevalence_adjusted_precision_pct": 38.787731894480956,
+          "unweighted_pool_precision": 0.5589497168354213,
+          "prevalence_adjusted_f1": 0.12105559979355143,
+          "unweighted_pool_f1": 0.1271272443403591,
+          "confusion_matrix_raw": {
+            "tn": 167913,
+            "fp": 2570,
+            "fn": 42156,
+            "tp": 3257
+          },
+          "confusion_matrix_weighted": {
+            "tn": 335825.0150748168,
+            "fp": 5139.984925183156,
+            "fn": 42156.0,
+            "tp": 3257.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 3,
+              "recall": 0.00012584420487436553,
+              "recall_pct": 0.012584420487436554
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 3247,
+              "recall": 0.16907935846698605,
+              "recall_pct": 16.907935846698603
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        },
+        "budget_2.0pct": {
+          "nominal_budget_pct": 2.0,
+          "threshold_A": 0.045517243444919586,
+          "threshold_raw_S": -0.045517243444919586,
+          "cal_flagged_count": 3410,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.020002111659881982,
+          "achieved_cal_fpr_pct": 2.000211165988198,
+          "eval_flagged_count": 3389,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.019878814896499945,
+          "independent_eval_fpr_pct": 1.9878814896499946,
+          "alerts_per_100k_normal": 1987.8814896499946,
+          "attack_recall": 0.0981437033448572,
+          "attack_recall_pct": 9.81437033448572,
+          "prevalence_adjusted_precision": 0.39670742199141557,
+          "prevalence_adjusted_precision_pct": 39.67074219914156,
+          "unweighted_pool_precision": 0.5680601580423146,
+          "prevalence_adjusted_f1": 0.1573577730561732,
+          "unweighted_pool_f1": 0.1673707730148895,
+          "confusion_matrix_raw": {
+            "tn": 167094,
+            "fp": 3389,
+            "fn": 40956,
+            "tp": 4457
+          },
+          "confusion_matrix_weighted": {
+            "tn": 334187.01987881487,
+            "fp": 6777.980121185104,
+            "fn": 40956.0,
+            "tp": 4457.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 3,
+              "recall": 0.00012584420487436553,
+              "recall_pct": 0.012584420487436554
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 4447,
+              "recall": 0.2315663403457613,
+              "recall_pct": 23.15663403457613
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        },
+        "budget_3.0pct": {
+          "nominal_budget_pct": 3.0,
+          "threshold_A": 0.021838724613189697,
+          "threshold_raw_S": -0.021838724613189697,
+          "cal_flagged_count": 5115,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.03000316748982297,
+          "achieved_cal_fpr_pct": 3.0003167489822973,
+          "eval_flagged_count": 5000,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.029328437439510097,
+          "independent_eval_fpr_pct": 2.9328437439510098,
+          "alerts_per_100k_normal": 2932.84374395101,
+          "attack_recall": 0.14533283421046836,
+          "attack_recall_pct": 14.533283421046836,
+          "prevalence_adjusted_precision": 0.39759106389909776,
+          "prevalence_adjusted_precision_pct": 39.759106389909775,
+          "unweighted_pool_precision": 0.5689655172413793,
+          "prevalence_adjusted_f1": 0.2128586948351655,
+          "unweighted_pool_f1": 0.23152614316033185,
+          "confusion_matrix_raw": {
+            "tn": 165483,
+            "fp": 5000,
+            "fn": 38813,
+            "tp": 6600
+          },
+          "confusion_matrix_weighted": {
+            "tn": 330965.0293284374,
+            "fp": 9999.97067156256,
+            "fn": 38813.0,
+            "tp": 6600.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 8,
+              "recall": 0.00033558454633164143,
+              "recall_pct": 0.03355845463316414
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 6585,
+              "recall": 0.3428973130597792,
+              "recall_pct": 34.289731305977924
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        }
+      },
+      "mae_transitions": {
+        "1.0%_to_1.5%": {
+          "from_budget_pct": 1.0,
+          "to_budget_pct": 1.5,
+          "delta_recall": 0.0070464404465681585,
+          "delta_recall_pct": 0.7046440446568158,
+          "delta_eval_fpr": 0.0050444912395957355,
+          "delta_eval_fpr_pct": 0.5044491239595735,
+          "delta_f1_weighted": 0.007592182021192662,
+          "mae_ratio": 1.3968584961073018,
+          "decision": "REJECTED (MAE 1.40 < hurdle 10.0)"
+        },
+        "1.5%_to_2.0%": {
+          "from_budget_pct": 1.5,
+          "to_budget_pct": 2.0,
+          "delta_recall": 0.026424151674630608,
+          "delta_recall_pct": 2.642415167463061,
+          "delta_eval_fpr": 0.004803998052591756,
+          "delta_eval_fpr_pct": 0.4803998052591756,
+          "delta_f1_weighted": 0.03630217326262178,
+          "mae_ratio": 5.5004501220342465,
+          "decision": "REJECTED (MAE 5.50 < hurdle 10.0)"
+        },
+        "2.0%_to_3.0%": {
+          "from_budget_pct": 2.0,
+          "to_budget_pct": 3.0,
+          "delta_recall": 0.04718913086561116,
+          "delta_recall_pct": 4.718913086561116,
+          "delta_eval_fpr": 0.009449622543010152,
+          "delta_eval_fpr_pct": 0.9449622543010152,
+          "delta_f1_weighted": 0.055500921778992296,
+          "mae_ratio": 4.993758285140899,
+          "decision": "REJECTED (MAE 4.99 < hurdle 15.0)"
+        }
+      },
+      "advancement_gates": {
+        "gate_1_wAP": {
+          "value": 0.23711735704329678,
+          "target": 0.18001144965492344,
+          "passed": true
+        },
+        "gate_2_recall_1pct": {
+          "value": 0.06467311122365843,
+          "target": 0.01770418162200251,
+          "passed": true
+        },
+        "gate_3_eval_fpr_1pct": {
+          "value": 0.010030325604312454,
+          "target": 0.011,
+          "passed": true
+        },
+        "all_gates_passed": true
+      }
+    },
+    "H7": {
+      "candidate_id": "H7",
+      "max_samples": 1024,
+      "max_depth": 10,
+      "n_estimators": 200,
+      "subspace_ratio": 0.5,
+      "effective_features": 38,
+      "model_artifact_path": "C:\\Users\\User\\OneDrive\\Documents\\Explainable_AI_NIDS\\models\\experiments\\if_candidate_H7.joblib",
+      "source": "Fitted in Stage 2 Prompt 07 (New fit #7)",
+      "telemetry": {
+        "training_fit_duration_sec": 18.182297300023492,
+        "val_scoring_duration_sec": 22.05639720003819,
+        "scoring_throughput_fps": 17517.729504768395,
+        "peak_python_allocation_mb": 11.133467674255371,
+        "process_rss_mb": 1085.08203125
+      },
+      "ranking_metrics": {
+        "prevalence_adjusted_average_precision_wAP": 0.23227650988399745,
+        "unweighted_pool_average_precision": 0.36804229145450307,
+        "roc_auc_score": 0.7009275638319282,
+        "unweighted_pool_roc_auc": 0.7009275638318916
+      },
+      "multi_budget_threshold_evaluations": {
+        "budget_1.0pct": {
+          "nominal_budget_pct": 1.0,
+          "threshold_A": 0.09391351789236069,
+          "threshold_raw_S": -0.09391351789236069,
+          "cal_flagged_count": 1705,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.010001055829940991,
+          "achieved_cal_fpr_pct": 1.000105582994099,
+          "eval_flagged_count": 1679,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.009848489292187491,
+          "independent_eval_fpr_pct": 0.9848489292187491,
+          "alerts_per_100k_normal": 984.8489292187492,
+          "attack_recall": 0.05579900028626164,
+          "attack_recall_pct": 5.579900028626164,
+          "prevalence_adjusted_precision": 0.43007539640069514,
+          "prevalence_adjusted_precision_pct": 43.00753964006952,
+          "unweighted_pool_precision": 0.6014716354141941,
+          "prevalence_adjusted_f1": 0.0987818141087931,
+          "unweighted_pool_f1": 0.10212388667230887,
+          "confusion_matrix_raw": {
+            "tn": 168804,
+            "fp": 1679,
+            "fn": 42879,
+            "tp": 2534
+          },
+          "confusion_matrix_weighted": {
+            "tn": 337607.0098484893,
+            "fp": 3357.9901515107076,
+            "fn": 42879.0,
+            "tp": 2534.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 2,
+              "recall": 8.389613658291036e-05,
+              "recall_pct": 0.008389613658291035
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 2526,
+              "recall": 0.13153509685482193,
+              "recall_pct": 13.153509685482193
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 6,
+              "recall": 0.020338983050847456,
+              "recall_pct": 2.0338983050847457
+            }
+          }
+        },
+        "budget_1.5pct": {
+          "nominal_budget_pct": 1.5,
+          "threshold_A": 0.06614871323108673,
+          "threshold_raw_S": -0.06614871323108673,
+          "cal_flagged_count": 2558,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.015004516605858683,
+          "achieved_cal_fpr_pct": 1.5004516605858684,
+          "eval_flagged_count": 2516,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.014758069719561482,
+          "independent_eval_fpr_pct": 1.4758069719561482,
+          "alerts_per_100k_normal": 1475.8069719561481,
+          "attack_recall": 0.06894501574439037,
+          "attack_recall_pct": 6.894501574439037,
+          "prevalence_adjusted_precision": 0.38356065914675563,
+          "prevalence_adjusted_precision_pct": 38.35606591467556,
+          "unweighted_pool_precision": 0.5544536922259606,
+          "prevalence_adjusted_f1": 0.11688072504356231,
+          "unweighted_pool_f1": 0.1226400313356835,
+          "confusion_matrix_raw": {
+            "tn": 167967,
+            "fp": 2516,
+            "fn": 42282,
+            "tp": 3131
+          },
+          "confusion_matrix_weighted": {
+            "tn": 335933.0147580697,
+            "fp": 5031.985241930281,
+            "fn": 42282.0,
+            "tp": 3131.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 3,
+              "recall": 0.00012584420487436553,
+              "recall_pct": 0.012584420487436554
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 3121,
+              "recall": 0.16251822536971464,
+              "recall_pct": 16.251822536971464
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        },
+        "budget_2.0pct": {
+          "nominal_budget_pct": 2.0,
+          "threshold_A": 0.04689859226346016,
+          "threshold_raw_S": -0.04689859226346016,
+          "cal_flagged_count": 3427,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.02010182893208667,
+          "achieved_cal_fpr_pct": 2.010182893208667,
+          "eval_flagged_count": 3432,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.02013103945847973,
+          "independent_eval_fpr_pct": 2.013103945847973,
+          "alerts_per_100k_normal": 2013.103945847973,
+          "attack_recall": 0.07469226873362253,
+          "attack_recall_pct": 7.469226873362253,
+          "prevalence_adjusted_precision": 0.33073387851178665,
+          "prevalence_adjusted_precision_pct": 33.073387851178666,
+          "unweighted_pool_precision": 0.4970691676436108,
+          "prevalence_adjusted_f1": 0.12186319950480383,
+          "unweighted_pool_f1": 0.12986963263587112,
+          "confusion_matrix_raw": {
+            "tn": 167051,
+            "fp": 3432,
+            "fn": 42021,
+            "tp": 3392
+          },
+          "confusion_matrix_weighted": {
+            "tn": 334101.02013103943,
+            "fp": 6863.979868960541,
+            "fn": 42021.0,
+            "tp": 3392.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 3,
+              "recall": 0.00012584420487436553,
+              "recall_pct": 0.012584420487436554
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 3382,
+              "recall": 0.17610914392834826,
+              "recall_pct": 17.610914392834825
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        },
+        "budget_3.0pct": {
+          "nominal_budget_pct": 3.0,
+          "threshold_A": 0.021533841267228127,
+          "threshold_raw_S": -0.021533841267228127,
+          "cal_flagged_count": 5115,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.03000316748982297,
+          "achieved_cal_fpr_pct": 3.0003167489822973,
+          "eval_flagged_count": 4993,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.029287377627094782,
+          "independent_eval_fpr_pct": 2.928737762709478,
+          "alerts_per_100k_normal": 2928.7377627094784,
+          "attack_recall": 0.14808535000990905,
+          "attack_recall_pct": 14.808535000990904,
+          "prevalence_adjusted_precision": 0.4024302427219717,
+          "prevalence_adjusted_precision_pct": 40.24302427219717,
+          "unweighted_pool_precision": 0.5739033964840417,
+          "prevalence_adjusted_f1": 0.2165025809798637,
+          "unweighted_pool_f1": 0.23542385044896816,
+          "confusion_matrix_raw": {
+            "tn": 165490,
+            "fp": 4993,
+            "fn": 38688,
+            "tp": 6725
+          },
+          "confusion_matrix_weighted": {
+            "tn": 330979.0292873776,
+            "fp": 9985.970712622373,
+            "fn": 38688.0,
+            "tp": 6725.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 8,
+              "recall": 0.00033558454633164143,
+              "recall_pct": 0.03355845463316414
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 6710,
+              "recall": 0.34940637367215166,
+              "recall_pct": 34.94063736721517
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        }
+      },
+      "mae_transitions": {
+        "1.0%_to_1.5%": {
+          "from_budget_pct": 1.0,
+          "to_budget_pct": 1.5,
+          "delta_recall": 0.013146015458128726,
+          "delta_recall_pct": 1.3146015458128726,
+          "delta_eval_fpr": 0.0049095804273739906,
+          "delta_eval_fpr_pct": 0.49095804273739907,
+          "delta_f1_weighted": 0.018098910934769216,
+          "mae_ratio": 2.677625033868769,
+          "decision": "REJECTED (MAE 2.68 < hurdle 10.0)"
+        },
+        "1.5%_to_2.0%": {
+          "from_budget_pct": 1.5,
+          "to_budget_pct": 2.0,
+          "delta_recall": 0.005747252989232163,
+          "delta_recall_pct": 0.5747252989232163,
+          "delta_eval_fpr": 0.005372969738918248,
+          "delta_eval_fpr_pct": 0.5372969738918247,
+          "delta_f1_weighted": 0.004982474461241518,
+          "mae_ratio": 1.069660405418414,
+          "decision": "REJECTED (MAE 1.07 < hurdle 10.0)"
+        },
+        "2.0%_to_3.0%": {
+          "from_budget_pct": 2.0,
+          "to_budget_pct": 3.0,
+          "delta_recall": 0.07339308127628652,
+          "delta_recall_pct": 7.339308127628652,
+          "delta_eval_fpr": 0.009156338168615052,
+          "delta_eval_fpr_pct": 0.9156338168615052,
+          "delta_f1_weighted": 0.09463938147505986,
+          "mae_ratio": 8.01554943960612,
+          "decision": "REJECTED (MAE 8.02 < hurdle 15.0)"
+        }
+      },
+      "advancement_gates": {
+        "gate_1_wAP": {
+          "value": 0.23227650988399745,
+          "target": 0.18001144965492344,
+          "passed": true
+        },
+        "gate_2_recall_1pct": {
+          "value": 0.05579900028626164,
+          "target": 0.01770418162200251,
+          "passed": true
+        },
+        "gate_3_eval_fpr_1pct": {
+          "value": 0.009848489292187491,
+          "target": 0.011,
+          "passed": true
+        },
+        "all_gates_passed": true
+      }
+    },
+    "H8": {
+      "candidate_id": "H8",
+      "max_samples": 1024,
+      "max_depth": 10,
+      "n_estimators": 300,
+      "subspace_ratio": 0.5,
+      "effective_features": 38,
+      "model_artifact_path": "C:\\Users\\User\\OneDrive\\Documents\\Explainable_AI_NIDS\\models\\experiments\\if_candidate_H8.joblib",
+      "source": "Fitted in Stage 2 Prompt 07 (New fit #8)",
+      "telemetry": {
+        "training_fit_duration_sec": 27.233374100003857,
+        "val_scoring_duration_sec": 32.55946060002316,
+        "scoring_throughput_fps": 11866.842781778922,
+        "peak_python_allocation_mb": 11.13521671295166,
+        "process_rss_mb": 1082.71484375
+      },
+      "ranking_metrics": {
+        "prevalence_adjusted_average_precision_wAP": 0.23032783887677707,
+        "unweighted_pool_average_precision": 0.3655452351063193,
+        "roc_auc_score": 0.6998621872398949,
+        "unweighted_pool_roc_auc": 0.6998621872398669
+      },
+      "multi_budget_threshold_evaluations": {
+        "budget_1.0pct": {
+          "nominal_budget_pct": 1.0,
+          "threshold_A": 0.09763540327548981,
+          "threshold_raw_S": -0.09763540327548981,
+          "cal_flagged_count": 1705,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.010001055829940991,
+          "achieved_cal_fpr_pct": 1.000105582994099,
+          "eval_flagged_count": 1691,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.009918877542042315,
+          "independent_eval_fpr_pct": 0.9918877542042315,
+          "alerts_per_100k_normal": 991.8877542042316,
+          "attack_recall": 0.0582652544425605,
+          "attack_recall_pct": 5.82652544425605,
+          "prevalence_adjusted_precision": 0.4389522816711823,
+          "prevalence_adjusted_precision_pct": 43.895228167118226,
+          "unweighted_pool_precision": 0.6100991468757205,
+          "prevalence_adjusted_f1": 0.10287515834462954,
+          "unweighted_pool_f1": 0.10637185929648241,
+          "confusion_matrix_raw": {
+            "tn": 168792,
+            "fp": 1691,
+            "fn": 42767,
+            "tp": 2646
+          },
+          "confusion_matrix_weighted": {
+            "tn": 337583.0099188775,
+            "fp": 3381.990081122458,
+            "fn": 42767.0,
+            "tp": 2646.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 3,
+              "recall": 0.00012584420487436553,
+              "recall_pct": 0.012584420487436554
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 2637,
+              "recall": 0.13731514267860861,
+              "recall_pct": 13.731514267860861
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 6,
+              "recall": 0.020338983050847456,
+              "recall_pct": 2.0338983050847457
+            }
+          }
+        },
+        "budget_1.5pct": {
+          "nominal_budget_pct": 1.5,
+          "threshold_A": 0.06935986876487732,
+          "threshold_raw_S": -0.06935986876487732,
+          "cal_flagged_count": 2558,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.015004516605858683,
+          "achieved_cal_fpr_pct": 1.5004516605858684,
+          "eval_flagged_count": 2502,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.014675950094730853,
+          "independent_eval_fpr_pct": 1.4675950094730854,
+          "alerts_per_100k_normal": 1467.5950094730854,
+          "attack_recall": 0.06962763966265166,
+          "attack_recall_pct": 6.962763966265166,
+          "prevalence_adjusted_precision": 0.3872159787855003,
+          "prevalence_adjusted_precision_pct": 38.72159787855003,
+          "unweighted_pool_precision": 0.5582627118644068,
+          "prevalence_adjusted_f1": 0.11803135057060071,
+          "unweighted_pool_f1": 0.12381306654658653,
+          "confusion_matrix_raw": {
+            "tn": 167981,
+            "fp": 2502,
+            "fn": 42251,
+            "tp": 3162
+          },
+          "confusion_matrix_weighted": {
+            "tn": 335961.0146759501,
+            "fp": 5003.985324049905,
+            "fn": 42251.0,
+            "tp": 3162.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 3,
+              "recall": 0.00012584420487436553,
+              "recall_pct": 0.012584420487436554
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 3152,
+              "recall": 0.164132472401583,
+              "recall_pct": 16.4132472401583
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        },
+        "budget_2.0pct": {
+          "nominal_budget_pct": 2.0,
+          "threshold_A": 0.04975063353776932,
+          "threshold_raw_S": -0.04975063353776932,
+          "cal_flagged_count": 3435,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.02014875470724182,
+          "achieved_cal_fpr_pct": 2.014875470724182,
+          "eval_flagged_count": 3395,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.019914009021427356,
+          "independent_eval_fpr_pct": 1.9914009021427357,
+          "alerts_per_100k_normal": 1991.4009021427357,
+          "attack_recall": 0.07178561204941317,
+          "attack_recall_pct": 7.1785612049413166,
+          "prevalence_adjusted_precision": 0.32437875220711604,
+          "prevalence_adjusted_precision_pct": 32.437875220711604,
+          "unweighted_pool_precision": 0.4898572501878287,
+          "prevalence_adjusted_f1": 0.11755589025132254,
+          "unweighted_pool_f1": 0.12522086502266266,
+          "confusion_matrix_raw": {
+            "tn": 167088,
+            "fp": 3395,
+            "fn": 42153,
+            "tp": 3260
+          },
+          "confusion_matrix_weighted": {
+            "tn": 334175.019914009,
+            "fp": 6789.980085990978,
+            "fn": 42153.0,
+            "tp": 3260.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 4,
+              "recall": 0.00016779227316582072,
+              "recall_pct": 0.01677922731658207
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 3249,
+              "recall": 0.169183503436784,
+              "recall_pct": 16.9183503436784
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        },
+        "budget_3.0pct": {
+          "nominal_budget_pct": 3.0,
+          "threshold_A": 0.025409193709492683,
+          "threshold_raw_S": -0.025409193709492683,
+          "cal_flagged_count": 5115,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.03000316748982297,
+          "achieved_cal_fpr_pct": 3.0003167489822973,
+          "eval_flagged_count": 5020,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.02944575118926814,
+          "independent_eval_fpr_pct": 2.9445751189268137,
+          "alerts_per_100k_normal": 2944.575118926814,
+          "attack_recall": 0.13485125404619822,
+          "attack_recall_pct": 13.485125404619822,
+          "prevalence_adjusted_precision": 0.37886730735169694,
+          "prevalence_adjusted_precision_pct": 37.88673073516969,
+          "unweighted_pool_precision": 0.5495333811916726,
+          "prevalence_adjusted_f1": 0.19890553058646826,
+          "unweighted_pool_f1": 0.2165602843149389,
+          "confusion_matrix_raw": {
+            "tn": 165463,
+            "fp": 5020,
+            "fn": 39289,
+            "tp": 6124
+          },
+          "confusion_matrix_weighted": {
+            "tn": 330925.02944575116,
+            "fp": 10039.97055424881,
+            "fn": 39289.0,
+            "tp": 6124.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 8,
+              "recall": 0.00033558454633164143,
+              "recall_pct": 0.03355845463316414
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 6109,
+              "recall": 0.31811081024786503,
+              "recall_pct": 31.811081024786503
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        }
+      },
+      "mae_transitions": {
+        "1.0%_to_1.5%": {
+          "from_budget_pct": 1.0,
+          "to_budget_pct": 1.5,
+          "delta_recall": 0.011362385220091163,
+          "delta_recall_pct": 1.1362385220091162,
+          "delta_eval_fpr": 0.004757072552688538,
+          "delta_eval_fpr_pct": 0.4757072552688538,
+          "delta_f1_weighted": 0.015156192225971171,
+          "mae_ratio": 2.388524684928239,
+          "decision": "REJECTED (MAE 2.39 < hurdle 10.0)"
+        },
+        "1.5%_to_2.0%": {
+          "from_budget_pct": 1.5,
+          "to_budget_pct": 2.0,
+          "delta_recall": 0.002157972386761506,
+          "delta_recall_pct": 0.21579723867615058,
+          "delta_eval_fpr": 0.005238058926696503,
+          "delta_eval_fpr_pct": 0.5238058926696503,
+          "delta_f1_weighted": -0.00047546031927817034,
+          "mae_ratio": 0.4119794024773369,
+          "decision": "REJECTED (Recall gain below 0.50% hurdle)"
+        },
+        "2.0%_to_3.0%": {
+          "from_budget_pct": 2.0,
+          "to_budget_pct": 3.0,
+          "delta_recall": 0.06306564199678505,
+          "delta_recall_pct": 6.306564199678505,
+          "delta_eval_fpr": 0.009531742167840782,
+          "delta_eval_fpr_pct": 0.9531742167840782,
+          "delta_f1_weighted": 0.08134964033514572,
+          "mae_ratio": 6.616381442792557,
+          "decision": "REJECTED (MAE 6.62 < hurdle 15.0)"
+        }
+      },
+      "advancement_gates": {
+        "gate_1_wAP": {
+          "value": 0.23032783887677707,
+          "target": 0.18001144965492344,
+          "passed": true
+        },
+        "gate_2_recall_1pct": {
+          "value": 0.0582652544425605,
+          "target": 0.01770418162200251,
+          "passed": true
+        },
+        "gate_3_eval_fpr_1pct": {
+          "value": 0.009918877542042315,
+          "target": 0.011,
+          "passed": true
+        },
+        "all_gates_passed": true
+      }
+    },
+    "H9": {
+      "candidate_id": "H9",
+      "max_samples": 2048,
+      "max_depth": 11,
+      "n_estimators": 100,
+      "subspace_ratio": 0.5,
+      "effective_features": 38,
+      "model_artifact_path": "C:\\Users\\User\\OneDrive\\Documents\\Explainable_AI_NIDS\\models\\experiments\\if_candidate_H9.joblib",
+      "source": "Fitted in Stage 2 Prompt 07 (New fit #9)",
+      "telemetry": {
+        "training_fit_duration_sec": 9.186886999988928,
+        "val_scoring_duration_sec": 13.363248499983456,
+        "scoring_throughput_fps": 28913.478635114683,
+        "peak_python_allocation_mb": 11.132956504821777,
+        "process_rss_mb": 1088.6953125
+      },
+      "ranking_metrics": {
+        "prevalence_adjusted_average_precision_wAP": 0.2695294827197927,
+        "unweighted_pool_average_precision": 0.4046297331635608,
+        "roc_auc_score": 0.7089781974347709,
+        "unweighted_pool_roc_auc": 0.7089781974346439
+      },
+      "multi_budget_threshold_evaluations": {
+        "budget_1.0pct": {
+          "nominal_budget_pct": 1.0,
+          "threshold_A": 0.07422010600566864,
+          "threshold_raw_S": -0.07422010600566864,
+          "cal_flagged_count": 1705,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.010001055829940991,
+          "achieved_cal_fpr_pct": 1.000105582994099,
+          "eval_flagged_count": 1682,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.009866086354651197,
+          "independent_eval_fpr_pct": 0.9866086354651197,
+          "alerts_per_100k_normal": 986.6086354651197,
+          "attack_recall": 0.07204985356615946,
+          "attack_recall_pct": 7.204985356615946,
+          "prevalence_adjusted_precision": 0.49306884639237053,
+          "prevalence_adjusted_precision_pct": 49.306884639237055,
+          "unweighted_pool_precision": 0.6604763827210335,
+          "prevalence_adjusted_f1": 0.12572770351861454,
+          "unweighted_pool_f1": 0.12992634065955883,
+          "confusion_matrix_raw": {
+            "tn": 168801,
+            "fp": 1682,
+            "fn": 42141,
+            "tp": 3272
+          },
+          "confusion_matrix_weighted": {
+            "tn": 337601.00986608636,
+            "fp": 3363.9901339136454,
+            "fn": 42141.0,
+            "tp": 3272.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 3,
+              "recall": 0.00012584420487436553,
+              "recall_pct": 0.012584420487436554
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 3263,
+              "recall": 0.1699125182253697,
+              "recall_pct": 16.99125182253697
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 6,
+              "recall": 0.020338983050847456,
+              "recall_pct": 2.0338983050847457
+            }
+          }
+        },
+        "budget_1.5pct": {
+          "nominal_budget_pct": 1.5,
+          "threshold_A": 0.04867234081029892,
+          "threshold_raw_S": -0.04867234081029892,
+          "cal_flagged_count": 2558,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.015004516605858683,
+          "achieved_cal_fpr_pct": 1.5004516605858684,
+          "eval_flagged_count": 2562,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.015027891344004974,
+          "independent_eval_fpr_pct": 1.5027891344004973,
+          "alerts_per_100k_normal": 1502.7891344004975,
+          "attack_recall": 0.0999493537092903,
+          "attack_recall_pct": 9.99493537092903,
+          "prevalence_adjusted_precision": 0.46973062807211713,
+          "prevalence_adjusted_precision_pct": 46.97306280721171,
+          "unweighted_pool_precision": 0.639205745669624,
+          "prevalence_adjusted_f1": 0.16482682978066124,
+          "unweighted_pool_f1": 0.17286818753094413,
+          "confusion_matrix_raw": {
+            "tn": 167921,
+            "fp": 2562,
+            "fn": 40874,
+            "tp": 4539
+          },
+          "confusion_matrix_weighted": {
+            "tn": 335841.0150278913,
+            "fp": 5123.984972108656,
+            "fn": 40874.0,
+            "tp": 4539.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 3,
+              "recall": 0.00012584420487436553,
+              "recall_pct": 0.012584420487436554
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 4529,
+              "recall": 0.23583628410747762,
+              "recall_pct": 23.58362841074776
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        },
+        "budget_2.0pct": {
+          "nominal_budget_pct": 2.0,
+          "threshold_A": 0.03410295769572258,
+          "threshold_raw_S": -0.03410295769572258,
+          "cal_flagged_count": 3410,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.020002111659881982,
+          "achieved_cal_fpr_pct": 2.000211165988198,
+          "eval_flagged_count": 3345,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.019620724647032257,
+          "independent_eval_fpr_pct": 1.9620724647032257,
+          "alerts_per_100k_normal": 1962.0724647032257,
+          "attack_recall": 0.13282540241780988,
+          "attack_recall_pct": 13.282540241780987,
+          "prevalence_adjusted_precision": 0.4741400175264025,
+          "prevalence_adjusted_precision_pct": 47.41400175264025,
+          "unweighted_pool_precision": 0.6432761010984324,
+          "prevalence_adjusted_f1": 0.2075170563625199,
+          "unweighted_pool_f1": 0.22018616535864208,
+          "confusion_matrix_raw": {
+            "tn": 167138,
+            "fp": 3345,
+            "fn": 39381,
+            "tp": 6032
+          },
+          "confusion_matrix_weighted": {
+            "tn": 334275.01962072466,
+            "fp": 6689.980379275353,
+            "fn": 39381.0,
+            "tp": 6032.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 3,
+              "recall": 0.00012584420487436553,
+              "recall_pct": 0.012584420487436554
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 6022,
+              "recall": 0.31358050406165383,
+              "recall_pct": 31.358050406165383
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        },
+        "budget_3.0pct": {
+          "nominal_budget_pct": 3.0,
+          "threshold_A": 0.004876142833381891,
+          "threshold_raw_S": -0.004876142833381891,
+          "cal_flagged_count": 5115,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.03000316748982297,
+          "achieved_cal_fpr_pct": 3.0003167489822973,
+          "eval_flagged_count": 4953,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.029052750127578703,
+          "independent_eval_fpr_pct": 2.9052750127578704,
+          "alerts_per_100k_normal": 2905.27501275787,
+          "attack_recall": 0.19505427961156496,
+          "attack_recall_pct": 19.505427961156496,
+          "prevalence_adjusted_precision": 0.47207491553373504,
+          "prevalence_adjusted_precision_pct": 47.2074915533735,
+          "unweighted_pool_precision": 0.641372818767649,
+          "prevalence_adjusted_f1": 0.27604917680770397,
+          "unweighted_pool_f1": 0.2991354856139403,
+          "confusion_matrix_raw": {
+            "tn": 165530,
+            "fp": 4953,
+            "fn": 36555,
+            "tp": 8858
+          },
+          "confusion_matrix_weighted": {
+            "tn": 331059.0290527501,
+            "fp": 9905.970947249873,
+            "fn": 36555.0,
+            "tp": 8858.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 19,
+              "recall": 0.0007970132975376484,
+              "recall_pct": 0.07970132975376484
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 8832,
+              "recall": 0.45990418662778587,
+              "recall_pct": 45.99041866277859
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        }
+      },
+      "mae_transitions": {
+        "1.0%_to_1.5%": {
+          "from_budget_pct": 1.0,
+          "to_budget_pct": 1.5,
+          "delta_recall": 0.027899500143130834,
+          "delta_recall_pct": 2.7899500143130833,
+          "delta_eval_fpr": 0.005161804989353777,
+          "delta_eval_fpr_pct": 0.5161804989353777,
+          "delta_f1_weighted": 0.0390991262620467,
+          "mae_ratio": 5.404989185115198,
+          "decision": "REJECTED (MAE 5.40 < hurdle 10.0)"
+        },
+        "1.5%_to_2.0%": {
+          "from_budget_pct": 1.5,
+          "to_budget_pct": 2.0,
+          "delta_recall": 0.03287604870851958,
+          "delta_recall_pct": 3.287604870851958,
+          "delta_eval_fpr": 0.004592833303027283,
+          "delta_eval_fpr_pct": 0.45928333030272833,
+          "delta_f1_weighted": 0.04269022658185867,
+          "mae_ratio": 7.1581193000952,
+          "decision": "REJECTED (MAE 7.16 < hurdle 10.0)"
+        },
+        "2.0%_to_3.0%": {
+          "from_budget_pct": 2.0,
+          "to_budget_pct": 3.0,
+          "delta_recall": 0.06222887719375508,
+          "delta_recall_pct": 6.2228877193755086,
+          "delta_eval_fpr": 0.009432025480546447,
+          "delta_eval_fpr_pct": 0.9432025480546447,
+          "delta_f1_weighted": 0.06853212044518406,
+          "mae_ratio": 6.597615466805316,
+          "decision": "REJECTED (MAE 6.60 < hurdle 15.0)"
+        }
+      },
+      "advancement_gates": {
+        "gate_1_wAP": {
+          "value": 0.2695294827197927,
+          "target": 0.18001144965492344,
+          "passed": true
+        },
+        "gate_2_recall_1pct": {
+          "value": 0.07204985356615946,
+          "target": 0.01770418162200251,
+          "passed": true
+        },
+        "gate_3_eval_fpr_1pct": {
+          "value": 0.009866086354651197,
+          "target": 0.011,
+          "passed": true
+        },
+        "all_gates_passed": true
+      }
+    },
+    "H10": {
+      "candidate_id": "H10",
+      "max_samples": 2048,
+      "max_depth": 11,
+      "n_estimators": 200,
+      "subspace_ratio": 0.5,
+      "effective_features": 38,
+      "model_artifact_path": "C:\\Users\\User\\OneDrive\\Documents\\Explainable_AI_NIDS\\models\\experiments\\if_candidate_H10.joblib",
+      "source": "Fitted in Stage 2 Prompt 07 (New fit #10)",
+      "telemetry": {
+        "training_fit_duration_sec": 27.024922300013714,
+        "val_scoring_duration_sec": 24.599076199985575,
+        "scoring_throughput_fps": 15707.012607255007,
+        "peak_python_allocation_mb": 11.13355541229248,
+        "process_rss_mb": 1088.08984375
+      },
+      "ranking_metrics": {
+        "prevalence_adjusted_average_precision_wAP": 0.26306372389016364,
+        "unweighted_pool_average_precision": 0.3995272297287087,
+        "roc_auc_score": 0.7146235475853476,
+        "unweighted_pool_roc_auc": 0.7146235475851807
+      },
+      "multi_budget_threshold_evaluations": {
+        "budget_1.0pct": {
+          "nominal_budget_pct": 1.0,
+          "threshold_A": 0.07664327323436737,
+          "threshold_raw_S": -0.07664327323436737,
+          "cal_flagged_count": 1705,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.010001055829940991,
+          "achieved_cal_fpr_pct": 1.000105582994099,
+          "eval_flagged_count": 1709,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.010024459916824551,
+          "independent_eval_fpr_pct": 1.002445991682455,
+          "alerts_per_100k_normal": 1002.4459916824552,
+          "attack_recall": 0.0679320899301962,
+          "attack_recall_pct": 6.79320899301962,
+          "prevalence_adjusted_precision": 0.4743971637052601,
+          "prevalence_adjusted_precision_pct": 47.43971637052601,
+          "unweighted_pool_precision": 0.6435127242386316,
+          "prevalence_adjusted_f1": 0.11884585082374328,
+          "unweighted_pool_f1": 0.12289123030653096,
+          "confusion_matrix_raw": {
+            "tn": 168774,
+            "fp": 1709,
+            "fn": 42328,
+            "tp": 3085
+          },
+          "confusion_matrix_weighted": {
+            "tn": 337547.0100244599,
+            "fp": 3417.989975540083,
+            "fn": 42328.0,
+            "tp": 3085.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 3,
+              "recall": 0.00012584420487436553,
+              "recall_pct": 0.012584420487436554
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 3076,
+              "recall": 0.16017496354926056,
+              "recall_pct": 16.017496354926056
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 6,
+              "recall": 0.020338983050847456,
+              "recall_pct": 2.0338983050847457
+            }
+          }
+        },
+        "budget_1.5pct": {
+          "nominal_budget_pct": 1.5,
+          "threshold_A": 0.04805188253521919,
+          "threshold_raw_S": -0.04805188253521919,
+          "cal_flagged_count": 2558,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.015004516605858683,
+          "achieved_cal_fpr_pct": 1.5004516605858684,
+          "eval_flagged_count": 2552,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.014969234469125955,
+          "independent_eval_fpr_pct": 1.4969234469125954,
+          "alerts_per_100k_normal": 1496.9234469125954,
+          "attack_recall": 0.09779138132252879,
+          "attack_recall_pct": 9.779138132252879,
+          "prevalence_adjusted_precision": 0.46527050442569917,
+          "prevalence_adjusted_precision_pct": 46.527050442569916,
+          "unweighted_pool_precision": 0.6350636350636351,
+          "prevalence_adjusted_f1": 0.16161436768520276,
+          "unweighted_pool_f1": 0.16948441018204022,
+          "confusion_matrix_raw": {
+            "tn": 167931,
+            "fp": 2552,
+            "fn": 40972,
+            "tp": 4441
+          },
+          "confusion_matrix_weighted": {
+            "tn": 335861.0149692345,
+            "fp": 5103.985030765531,
+            "fn": 40972.0,
+            "tp": 4441.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 3,
+              "recall": 0.00012584420487436553,
+              "recall_pct": 0.012584420487436554
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 4431,
+              "recall": 0.23073318058737763,
+              "recall_pct": 23.07331805873776
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        },
+        "budget_2.0pct": {
+          "nominal_budget_pct": 2.0,
+          "threshold_A": 0.031515784561634064,
+          "threshold_raw_S": -0.031515784561634064,
+          "cal_flagged_count": 3410,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.020002111659881982,
+          "achieved_cal_fpr_pct": 2.000211165988198,
+          "eval_flagged_count": 3389,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.019878814896499945,
+          "independent_eval_fpr_pct": 1.9878814896499946,
+          "alerts_per_100k_normal": 1987.8814896499946,
+          "attack_recall": 0.13916719881972123,
+          "attack_recall_pct": 13.916719881972123,
+          "prevalence_adjusted_precision": 0.48251714703536613,
+          "prevalence_adjusted_precision_pct": 48.251714703536614,
+          "unweighted_pool_precision": 0.650942424554537,
+          "prevalence_adjusted_f1": 0.21602782885914276,
+          "unweighted_pool_f1": 0.22930953158448533,
+          "confusion_matrix_raw": {
+            "tn": 167094,
+            "fp": 3389,
+            "fn": 39093,
+            "tp": 6320
+          },
+          "confusion_matrix_weighted": {
+            "tn": 334187.01987881487,
+            "fp": 6777.980121185104,
+            "fn": 39093.0,
+            "tp": 6320.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 3,
+              "recall": 0.00012584420487436553,
+              "recall_pct": 0.012584420487436554
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 6310,
+              "recall": 0.3285773797125599,
+              "recall_pct": 32.85773797125599
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        },
+        "budget_3.0pct": {
+          "nominal_budget_pct": 3.0,
+          "threshold_A": 0.006465320475399494,
+          "threshold_raw_S": -0.006465320475399494,
+          "cal_flagged_count": 5115,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.03000316748982297,
+          "achieved_cal_fpr_pct": 3.0003167489822973,
+          "eval_flagged_count": 5005,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.029357765876949608,
+          "independent_eval_fpr_pct": 2.935776587694961,
+          "alerts_per_100k_normal": 2935.7765876949607,
+          "attack_recall": 0.18459471957369036,
+          "attack_recall_pct": 18.459471957369036,
+          "prevalence_adjusted_precision": 0.4557719447858687,
+          "prevalence_adjusted_precision_pct": 45.57719447858687,
+          "unweighted_pool_precision": 0.6261577532118315,
+          "prevalence_adjusted_f1": 0.262765378086774,
+          "unweighted_pool_f1": 0.28513120525161134,
+          "confusion_matrix_raw": {
+            "tn": 165478,
+            "fp": 5005,
+            "fn": 37030,
+            "tp": 8383
+          },
+          "confusion_matrix_weighted": {
+            "tn": 330955.02935776586,
+            "fp": 10009.970642234122,
+            "fn": 37030.0,
+            "tp": 8383.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 19,
+              "recall": 0.0007970132975376484,
+              "recall_pct": 0.07970132975376484
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 8357,
+              "recall": 0.43516975630077065,
+              "recall_pct": 43.51697563007706
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        }
+      },
+      "mae_transitions": {
+        "1.0%_to_1.5%": {
+          "from_budget_pct": 1.0,
+          "to_budget_pct": 1.5,
+          "delta_recall": 0.029859291392332593,
+          "delta_recall_pct": 2.985929139233259,
+          "delta_eval_fpr": 0.004944774552301403,
+          "delta_eval_fpr_pct": 0.4944774552301403,
+          "delta_f1_weighted": 0.04276851686145948,
+          "mae_ratio": 6.038554655325073,
+          "decision": "REJECTED (MAE 6.04 < hurdle 10.0)"
+        },
+        "1.5%_to_2.0%": {
+          "from_budget_pct": 1.5,
+          "to_budget_pct": 2.0,
+          "delta_recall": 0.041375817497192435,
+          "delta_recall_pct": 4.137581749719244,
+          "delta_eval_fpr": 0.0049095804273739906,
+          "delta_eval_fpr_pct": 0.49095804273739907,
+          "delta_f1_weighted": 0.05441346117394,
+          "mae_ratio": 8.427566898893497,
+          "decision": "REJECTED (MAE 8.43 < hurdle 10.0)"
+        },
+        "2.0%_to_3.0%": {
+          "from_budget_pct": 2.0,
+          "to_budget_pct": 3.0,
+          "delta_recall": 0.045427520753969136,
+          "delta_recall_pct": 4.542752075396914,
+          "delta_eval_fpr": 0.009478950980449662,
+          "delta_eval_fpr_pct": 0.9478950980449662,
+          "delta_f1_weighted": 0.046737549227631264,
+          "mae_ratio": 4.792462884095867,
+          "decision": "REJECTED (MAE 4.79 < hurdle 15.0)"
+        }
+      },
+      "advancement_gates": {
+        "gate_1_wAP": {
+          "value": 0.26306372389016364,
+          "target": 0.18001144965492344,
+          "passed": true
+        },
+        "gate_2_recall_1pct": {
+          "value": 0.0679320899301962,
+          "target": 0.01770418162200251,
+          "passed": true
+        },
+        "gate_3_eval_fpr_1pct": {
+          "value": 0.010024459916824551,
+          "target": 0.011,
+          "passed": true
+        },
+        "all_gates_passed": true
+      }
+    },
+    "H11": {
+      "candidate_id": "H11",
+      "max_samples": 2048,
+      "max_depth": 11,
+      "n_estimators": 300,
+      "subspace_ratio": 0.5,
+      "effective_features": 38,
+      "model_artifact_path": "C:\\Users\\User\\OneDrive\\Documents\\Explainable_AI_NIDS\\models\\experiments\\if_candidate_H11.joblib",
+      "source": "Fitted in Stage 2 Prompt 07 (New fit #11)",
+      "telemetry": {
+        "training_fit_duration_sec": 28.959706499997992,
+        "val_scoring_duration_sec": 34.99938330001896,
+        "scoring_throughput_fps": 11039.565945717412,
+        "peak_python_allocation_mb": 11.134778022766113,
+        "process_rss_mb": 1091.20703125
+      },
+      "ranking_metrics": {
+        "prevalence_adjusted_average_precision_wAP": 0.25152219375305984,
+        "unweighted_pool_average_precision": 0.38809490335544394,
+        "roc_auc_score": 0.7113322253852602,
+        "unweighted_pool_roc_auc": 0.7113322253850953
+      },
+      "multi_budget_threshold_evaluations": {
+        "budget_1.0pct": {
+          "nominal_budget_pct": 1.0,
+          "threshold_A": 0.07757066190242767,
+          "threshold_raw_S": -0.07757066190242767,
+          "cal_flagged_count": 1705,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.010001055829940991,
+          "achieved_cal_fpr_pct": 1.000105582994099,
+          "eval_flagged_count": 1703,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.009989265791897139,
+          "independent_eval_fpr_pct": 0.9989265791897138,
+          "alerts_per_100k_normal": 998.9265791897138,
+          "attack_recall": 0.0657741175434347,
+          "attack_recall_pct": 6.577411754343469,
+          "prevalence_adjusted_precision": 0.46723051263721754,
+          "prevalence_adjusted_precision_pct": 46.72305126372176,
+          "unweighted_pool_precision": 0.6368869936034115,
+          "prevalence_adjusted_f1": 0.11531485063333748,
+          "unweighted_pool_f1": 0.11923437718300302,
+          "confusion_matrix_raw": {
+            "tn": 168780,
+            "fp": 1703,
+            "fn": 42426,
+            "tp": 2987
+          },
+          "confusion_matrix_weighted": {
+            "tn": 337559.00998926576,
+            "fp": 3405.990010734208,
+            "fn": 42426.0,
+            "tp": 2987.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 3,
+              "recall": 0.00012584420487436553,
+              "recall_pct": 0.012584420487436554
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 2978,
+              "recall": 0.1550718600291606,
+              "recall_pct": 15.50718600291606
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 6,
+              "recall": 0.020338983050847456,
+              "recall_pct": 2.0338983050847457
+            }
+          }
+        },
+        "budget_1.5pct": {
+          "nominal_budget_pct": 1.5,
+          "threshold_A": 0.049141377210617065,
+          "threshold_raw_S": -0.049141377210617065,
+          "cal_flagged_count": 2558,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.015004516605858683,
+          "achieved_cal_fpr_pct": 1.5004516605858684,
+          "eval_flagged_count": 2519,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.014775666782025187,
+          "independent_eval_fpr_pct": 1.4775666782025187,
+          "alerts_per_100k_normal": 1477.5666782025187,
+          "attack_recall": 0.0732829806443089,
+          "attack_recall_pct": 7.328298064430889,
+          "prevalence_adjusted_precision": 0.3978013241429391,
+          "prevalence_adjusted_precision_pct": 39.78013241429391,
+          "unweighted_pool_precision": 0.5691807764665641,
+          "prevalence_adjusted_f1": 0.12376581618703332,
+          "unweighted_pool_f1": 0.12984783456886462,
+          "confusion_matrix_raw": {
+            "tn": 167964,
+            "fp": 2519,
+            "fn": 42085,
+            "tp": 3328
+          },
+          "confusion_matrix_weighted": {
+            "tn": 335927.01477566676,
+            "fp": 5037.985224333218,
+            "fn": 42085.0,
+            "tp": 3328.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 3,
+              "recall": 0.00012584420487436553,
+              "recall_pct": 0.012584420487436554
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 3318,
+              "recall": 0.17277650489481358,
+              "recall_pct": 17.27765048948136
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        },
+        "budget_2.0pct": {
+          "nominal_budget_pct": 2.0,
+          "threshold_A": 0.033929407596588135,
+          "threshold_raw_S": -0.033929407596588135,
+          "cal_flagged_count": 3410,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.020002111659881982,
+          "achieved_cal_fpr_pct": 2.000211165988198,
+          "eval_flagged_count": 3388,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.01987294920901204,
+          "independent_eval_fpr_pct": 1.987294920901204,
+          "alerts_per_100k_normal": 1987.294920901204,
+          "attack_recall": 0.09836390460881246,
+          "attack_recall_pct": 9.836390460881246,
+          "prevalence_adjusted_precision": 0.39731458648161,
+          "prevalence_adjusted_precision_pct": 39.731458648161,
+          "unweighted_pool_precision": 0.5686823679185232,
+          "prevalence_adjusted_f1": 0.15768856138338092,
+          "unweighted_pool_f1": 0.16771795449425547,
+          "confusion_matrix_raw": {
+            "tn": 167095,
+            "fp": 3388,
+            "fn": 40946,
+            "tp": 4467
+          },
+          "confusion_matrix_weighted": {
+            "tn": 334189.0198729492,
+            "fp": 6775.9801270507905,
+            "fn": 40946.0,
+            "tp": 4467.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 3,
+              "recall": 0.00012584420487436553,
+              "recall_pct": 0.012584420487436554
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 4457,
+              "recall": 0.23208706519475109,
+              "recall_pct": 23.208706519475108
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        },
+        "budget_3.0pct": {
+          "nominal_budget_pct": 3.0,
+          "threshold_A": 0.00839012861251831,
+          "threshold_raw_S": -0.00839012861251831,
+          "cal_flagged_count": 5115,
+          "cal_total_normal": 170482,
+          "achieved_cal_fpr": 0.03000316748982297,
+          "achieved_cal_fpr_pct": 3.0003167489822973,
+          "eval_flagged_count": 4990,
+          "eval_total_normal": 170483,
+          "independent_eval_fpr": 0.029269780564631077,
+          "independent_eval_fpr_pct": 2.9269780564631076,
+          "alerts_per_100k_normal": 2926.978056463108,
+          "attack_recall": 0.1549336093189175,
+          "attack_recall_pct": 15.49336093189175,
+          "prevalence_adjusted_precision": 0.41349389415114823,
+          "prevalence_adjusted_precision_pct": 41.34938941511482,
+          "unweighted_pool_precision": 0.5850656910028272,
+          "prevalence_adjusted_f1": 0.22540816924262547,
+          "unweighted_pool_f1": 0.2449903375755149,
+          "confusion_matrix_raw": {
+            "tn": 165493,
+            "fp": 4990,
+            "fn": 38377,
+            "tp": 7036
+          },
+          "confusion_matrix_weighted": {
+            "tn": 330985.02926978056,
+            "fp": 9979.970730219435,
+            "fn": 38377.0,
+            "tp": 7036.0
+          },
+          "per_class_attack_recall": {
+            "Port Scan": {
+              "support": 23839,
+              "detected": 16,
+              "recall": 0.0006711690926632829,
+              "recall_pct": 0.06711690926632828
+            },
+            "DDoS": {
+              "support": 19204,
+              "detected": 7013,
+              "recall": 0.36518433659654237,
+              "recall_pct": 36.518433659654235
+            },
+            "Brute Force": {
+              "support": 2075,
+              "detected": 0,
+              "recall": 0.0,
+              "recall_pct": 0.0
+            },
+            "Botnet": {
+              "support": 295,
+              "detected": 7,
+              "recall": 0.023728813559322035,
+              "recall_pct": 2.3728813559322033
+            }
+          }
+        }
+      },
+      "mae_transitions": {
+        "1.0%_to_1.5%": {
+          "from_budget_pct": 1.0,
+          "to_budget_pct": 1.5,
+          "delta_recall": 0.007508863100874202,
+          "delta_recall_pct": 0.7508863100874202,
+          "delta_eval_fpr": 0.004786400990128049,
+          "delta_eval_fpr_pct": 0.47864009901280485,
+          "delta_f1_weighted": 0.008450965553695844,
+          "mae_ratio": 1.5687910637577653,
+          "decision": "REJECTED (MAE 1.57 < hurdle 10.0)"
+        },
+        "1.5%_to_2.0%": {
+          "from_budget_pct": 1.5,
+          "to_budget_pct": 2.0,
+          "delta_recall": 0.025080923964503565,
+          "delta_recall_pct": 2.5080923964503565,
+          "delta_eval_fpr": 0.005097282426986854,
+          "delta_eval_fpr_pct": 0.5097282426986853,
+          "delta_f1_weighted": 0.033922745196347595,
+          "mae_ratio": 4.92045012685899,
+          "decision": "REJECTED (MAE 4.92 < hurdle 10.0)"
+        },
+        "2.0%_to_3.0%": {
+          "from_budget_pct": 2.0,
+          "to_budget_pct": 3.0,
+          "delta_recall": 0.05656970471010504,
+          "delta_recall_pct": 5.656970471010505,
+          "delta_eval_fpr": 0.009396831355619036,
+          "delta_eval_fpr_pct": 0.9396831355619035,
+          "delta_f1_weighted": 0.06771960785924455,
+          "mae_ratio": 6.02008300130639,
+          "decision": "REJECTED (MAE 6.02 < hurdle 15.0)"
+        }
+      },
+      "advancement_gates": {
+        "gate_1_wAP": {
+          "value": 0.25152219375305984,
+          "target": 0.18001144965492344,
+          "passed": true
+        },
+        "gate_2_recall_1pct": {
+          "value": 0.0657741175434347,
+          "target": 0.01770418162200251,
+          "passed": true
+        },
+        "gate_3_eval_fpr_1pct": {
+          "value": 0.009989265791897139,
+          "target": 0.011,
+          "passed": true
+        },
+        "all_gates_passed": true
+      }
+    }
+  }
+}

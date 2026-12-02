@@ -1,0 +1,34 @@
+flowchart TD
+    subgraph T1["Tier 1: Offline CSV Ingestion & Hygiene"]
+        CSV["Uploaded / Sample Netflow CSV\n(<= 50,000 rows)"] --> VAL["Schema Validation & Coercion\n(dashboard/inference.py)"]
+        VAL --> META["7 Metadata Cols + Optional Label\n(Quarantined for SOC UI Only)"]
+        VAL --> CLEAN["sanitize_infinities + Frozen SimpleImputer\n(models/preprocessor.joblib)"]
+    end
+
+    subgraph T2["Tier 2: 76-Feature Canonical Matrix"]
+        CLEAN --> X76["76 Statistical Netflow Features (float32, 5,000-row chunks)"]
+    end
+
+    subgraph T3["Tier 3: Decoupled Dual-Engine Core"]
+        X76 --> DT["Engine 1: Active Decision Tree\n(decision_tree.joblib, depth=20)"]
+        X76 --> IF["Engine 2: Active Baseline Isolation Forest\n(isolation_forest.joblib, tau=-0.134832)"]
+        X76 -. "Offline Benchmarks Only (Page 6)" .-> RF_H9["Random Forest (30 trees) & Candidate H9"]
+    end
+
+    subgraph T4["Tier 4: Post-Hoc Multi-Perspective XAI Core"]
+        X76 --> RULES["DT Rule Extraction\n(src/rule_extraction.py)"]
+        X76 --> SHAP["SHAP TreeExplainer\n(models/shap_explainer.joblib)"]
+        X76 --> PATH["IF Leaf-Corrected Path Deviation\n(src/anomaly_detection.py)"]
+        RULES & SHAP & PATH --> SVC["Unified Payload Service & SHA-256 Cache\n(src/explainability_services.py)"]
+    end
+
+    subgraph T5["Tier 5: SOC Operational Analytics (In-Memory)"]
+        DT & IF --> TRI["4-State Triage & Piecewise Risk Engine\n(dashboard/risk_scoring.py)"]
+        META & TRI --> ALERT["Cumulative AlertStore & Audit History\n(dashboard/alerts.py)"]
+        META & TRI --> SRC["SourceTracker (RFC 1918 vs WAN)\n(dashboard/source_analysis.py)"]
+        META & TRI --> TOPO["3-Stage Logical Sankey Topology\n(dashboard/topology.py)"]
+    end
+
+    subgraph T6["Tier 6: Six-Page Modern Dark SOC UI (dashboard/views/*.py)"]
+        TRI & ALERT & SRC & TOPO & SVC & RF_H9 --> UI["1. Security Overview\n2. Traffic Analysis\n3. AI Detection & Explainability\n4. Network Intelligence\n5. Security Alerts\n6. Model Performance\n+ Technical Settings & Documentation Drawer"]
+    end

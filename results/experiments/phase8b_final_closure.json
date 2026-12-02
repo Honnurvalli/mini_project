@@ -1,0 +1,112 @@
+{
+  "closure_timestamp_utc": "2026-11-27T15:40:00+00:00",
+  "phase": "Phase 8B",
+  "status": "PHASE 8B COMPLETE WITH DOCUMENTED LIMITATIONS",
+  "cascade_promotion_decision": {
+    "verdict": "CASCADE PROMOTION CRITERIA SATISFIED",
+    "recommended_for_future_promotion": true,
+    "production_model_replaced": false,
+    "active_production_classifier_retained": "models/decision_tree.joblib",
+    "active_production_anomaly_detector_retained": "models/isolation_forest.joblib",
+    "primary_cascade_configuration": {
+      "stage1_model": "models/decision_tree.joblib",
+      "stage2_model": "models/experiments/hgbc_regdeep_g0.5.joblib",
+      "routing_rule": "max_prob < 1.0 - 1e-12",
+      "stage2_hyperparameters": {
+        "max_iter": 300,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 30,
+        "l2_regularization": 2.0,
+        "learning_rate": 0.06,
+        "sample_weight_gamma": 0.5,
+        "n_iter_": 85
+      }
+    },
+    "best_standalone_hgbc": {
+      "candidate_id": "hgbc_regdeep_g0.0",
+      "artifact_path": "models/experiments/hgbc_regdeep_g0.0.joblib",
+      "gamma": 0.0,
+      "n_iter_": 147
+    }
+  },
+  "verified_artifact_hashes_sha256": {
+    "models/decision_tree.joblib": "af8fab2fa6b4f0384627ad6a9d7d9232e0607153f92fd2f537765fb013240cc5",
+    "models/random_forest.joblib": "130d38413c4627606470e419079d343f12a7942292c637490bc1518e5490158a",
+    "models/isolation_forest.joblib": "2dc28c0f547d74391f69f56f199ceaa7e4768673db06278dc94a2b2ea67c5e87",
+    "models/experiments/hgbc_regdeep_g0.0.joblib": "5940cb55f4cf711937c5931105d81eed25d29f3b09ec10fd60b01db6597279b3",
+    "models/experiments/hgbc_regdeep_g0.5.joblib": "d47529493af014f8902bd66c56931339a748e132ee345bb5856414adf1913bf8"
+  },
+  "experimental_completion_audit": {
+    "step_1_dt_confidence_feasibility": true,
+    "step_2_and_3_six_hgbc_candidates_trained": true,
+    "step_4_validation_candidate_selection": true,
+    "step_4b_candidate_selection_audit": true,
+    "step_5_locked_full_test_386379": true,
+    "step_5b_non_overlapping_test_297293": true,
+    "step_6_mcnemar_and_stratified_bootstrap_2000": true,
+    "step_7_all_six_promotion_gates_verified": true,
+    "json_markdown_consistency_verified": true,
+    "dataset_c_untouched_in_phase8b": true
+  },
+  "reconciled_test_metrics_summary": {
+    "full_test_386379": {
+      "decision_tree": {"accuracy": 0.9986489948987911, "f1_macro": 0.943335571531448, "f1_weighted": 0.99870067040896, "normal_false_alarms": 483, "normal_fpr": 0.0014165676829000044, "botnet_f1": 0.7537414965986394, "latency_sec": 0.095111, "throughput_fps": 4062379.0},
+      "random_forest": {"accuracy": 0.9890366712476609, "f1_macro": 0.8050415746710045, "f1_weighted": 0.9929759286298921, "normal_false_alarms": 4207, "normal_fpr": 0.012338509817723227, "botnet_f1": 0.14122230338446554, "latency_sec": 1.499878, "throughput_fps": 257607.0},
+      "standalone_hgbc_g0.0": {"accuracy": 0.9992287365514172, "f1_macro": 0.9552719198636609, "f1_weighted": 0.9992152622030577, "normal_false_alarms": 198, "normal_fpr": 0.0005807047644186353, "botnet_f1": 0.7814814814814814, "latency_sec": 29.041582, "throughput_fps": 13304.0},
+      "primary_cascade_g0.5": {"accuracy": 0.9991174468591719, "f1_macro": 0.9553249787623843, "f1_weighted": 0.9991479938973808, "normal_false_alarms": 298, "normal_fpr": 0.0008739899989735017, "botnet_f1": 0.7833572453371592, "latency_sec": 0.901027, "throughput_fps": 428821.0, "routed_pct": 4.232114}
+    },
+    "non_overlapping_test_297293": {
+      "decision_tree": {"accuracy": 0.9988496197354126, "f1_macro": 0.9240697687009352, "f1_weighted": 0.9989245776414775, "normal_false_alarms": 303, "normal_fpr": 0.0010965269409069689, "botnet_f1": 0.7005444646098004, "latency_sec": 0.074739, "throughput_fps": 3977739.0},
+      "random_forest": {"accuracy": 0.9936460007467381, "f1_macro": 0.819578364582434, "f1_weighted": 0.9958295823907583, "normal_false_alarms": 1862, "normal_fpr": 0.006738393280424999, "botnet_f1": 0.2019607843137255, "latency_sec": 1.125688, "throughput_fps": 264099.0},
+      "standalone_hgbc_g0.0": {"accuracy": 0.9995728119733731, "f1_macro": 0.9379870456574289, "f1_weighted": 0.9995450117887523, "normal_false_alarms": 29, "normal_fpr": 0.00010494812305710264, "botnet_f1": 0.7049180327868853, "latency_sec": 21.072536, "throughput_fps": 14108.0},
+      "primary_cascade_g0.5": {"accuracy": 0.9994315372376747, "f1_macro": 0.9420850860486153, "f1_weighted": 0.9994750888392891, "normal_false_alarms": 126, "normal_fpr": 0.0004559815001791356, "botnet_f1": 0.7297297297297297, "latency_sec": 0.280145, "throughput_fps": 1061211.0, "routed_pct": 1.532831}
+    }
+  },
+  "statistical_p_value_audit_corrections": {
+    "bootstrap_replicates": 2000,
+    "audit_rule": "Monte Carlo empirical two-sided p == 0.0 (0/2000 sign crossings) reconciled to bounded notation p < 0.0005 (one-sided resolution 1/2000; continuity-corrected (0+1)/(2000+1) = 0.0004998); McNemar float64 underflows (< 1e-308) reconciled to p < 1e-300.",
+    "full_test_cascade_vs_dt": {
+      "mcnemar_chi2": 167.87564766839378,
+      "mcnemar_p_reported": "1.09e-47",
+      "delta_macro_f1_pp": 1.1989,
+      "delta_macro_f1_ci95_pp": [0.9084, 1.4782],
+      "delta_macro_f1_p_bound": "p < 0.0005",
+      "delta_botnet_f1_pp": 2.9616,
+      "delta_botnet_f1_ci95_pp": [1.6320, 4.3354],
+      "delta_botnet_f1_p_bound": "p < 0.0005",
+      "delta_normal_fpr_pp": -0.0543,
+      "delta_normal_fpr_ci95_pp": [-0.0622, -0.0463],
+      "delta_normal_fpr_p_bound": "p < 0.0005"
+    },
+    "non_overlapping_test_cascade_vs_dt": {
+      "mcnemar_chi2": 159.91351351351352,
+      "mcnemar_p_reported": "2.16e-45",
+      "delta_macro_f1_pp": 1.8015,
+      "delta_macro_f1_ci95_pp": [1.3804, 2.2309],
+      "delta_macro_f1_p_bound": "p < 0.0005",
+      "delta_botnet_f1_pp": 2.9185,
+      "delta_botnet_f1_ci95_pp": [1.2057, 4.6507],
+      "delta_botnet_f1_p_exact": 0.001,
+      "delta_normal_fpr_pp": -0.0641,
+      "delta_normal_fpr_ci95_pp": [-0.0735, -0.0550],
+      "delta_normal_fpr_p_bound": "p < 0.0005"
+    }
+  },
+  "requirement_reconciliation": {
+    "guide_1_hybrid_algorithms": "COMPLETED (Experimentally Validated & Promotion-Qualified; Operational Promotion Separate)",
+    "guide_2_isolation_forest_improvement": "COMPLETED (Offline Benchmark Candidate H9 Validated; Baseline Retained Live)",
+    "guide_3_unknown_attack_identification": "PARTIALLY COMPLETED",
+    "guide_4_preloaded_samples_unknown_attacks": "PARTIALLY COMPLETED",
+    "guide_5_external_csv_uploads": "PARTIALLY COMPLETED",
+    "user_1_professional_frontend": "COMPLETED",
+    "user_2_navigation_and_visualization": "COMPLETED",
+    "user_3_relevant_info_no_clutter": "COMPLETED",
+    "user_4_preserve_backend": "COMPLETED",
+    "user_5_testing_docs_release": "PARTIALLY COMPLETED"
+  },
+  "preservation_verification": {
+    "staged_git_entries": 76,
+    "unstaged_modified_tracked_files": 0,
+    "head_commit_count": 1
+  }
+}

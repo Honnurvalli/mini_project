@@ -1,0 +1,6 @@
+# Development, testing, and notebook dependencies for XAI-NIDS
+# Supported Python version: 3.13 (verified on Python 3.13.7)
+-r requirements.txt
+pytest==9.2.0
+jupyter==1.1.1
+ipykernel==7.4.0

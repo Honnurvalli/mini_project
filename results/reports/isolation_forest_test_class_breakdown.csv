@@ -1,0 +1,6 @@
+Class,total_records,anomalies_flagged,anomaly_rate,anomaly_rate_pct,role
+Normal,340965,3238,0.009496575894886571,0.9496575894886571,False Positive Rate (FPR)
+Port Scan,23840,5,0.00020973154362416107,0.02097315436241611,Anomaly Detection Rate
+DDoS,19204,754,0.03926265361383045,3.926265361383045,Anomaly Detection Rate
+Brute Force,2075,0,0.0,0.0,Anomaly Detection Rate
+Botnet,295,0,0.0,0.0,Anomaly Detection Rate
